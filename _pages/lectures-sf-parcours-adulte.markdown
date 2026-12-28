@@ -12,12 +12,13 @@ excerpt: "Se remettre à la lecture de SF : des page-turners aux grandes fresque
 
 *Le principe : relancer la machine avec des livres impossibles à lâcher, réapprendre le plaisir du format court entre deux romans, puis remonter vers les sommets et les grands cycles, sans jamais enchaîner deux pavés. Si vous avez déjà lu les monuments (Dune, Hypérion, la trilogie de Mars…), le niveau n'a jamais été le problème : c'est le rythme qui se reconstruit.*
 
-## Phase 1 · Réamorcer la pompe (quatre lectures rapides, deux ou trois soirées chacune)
+## Phase 1 · Réamorcer la pompe (cinq lectures au rythme soutenu)
 
 - [x] **Projet Dernière Chance** · Andy Weir · Ryland Grace se réveille amnésique dans un vaisseau, seul survivant d'une mission qui doit sauver le Soleil ; et il n'est pas seul à bord. Le page-turner parfait pour se remettre en selle : si vous avez aimé Seul sur Mars, c'est encore meilleur.
 - [/] **Défaillances systèmes (AssaSynth t. 1)** · Martha Wells · Un robot de sécurité a piraté son module de contrôle ; il préférerait regarder ses séries plutôt que sauver ses humains, mais il fait les deux. 150 pages drôles et tendres ; une IA qui vous ressemblera les soirs de fatigue.
 - [ ] **Des fleurs pour Algernon** · Daniel Keyes · Opéré comme la souris Algernon, Charlie Gordon, simple d'esprit, devient génie, puis voit venir la régression. Son journal, dont l'orthographe fleurit puis se défait avec lui, rappelle pourquoi la SF peut briser un cœur.
 - [ ] **Replay** · Ken Grimwood · Jeff Winston meurt en 1988 et se réveille en 1963, dix-huit ans, mémoire intacte ; que feriez-vous mieux, encore et encore ? Le genre de livre qu'on finit à 2 h du matin.
+- [ ] **Le Vieil Homme et la Guerre** · John Scalzi · À 75 ans, John Perry quitte la Terre pour rejoindre une armée interstellaire et retrouver sa jeunesse. De la SF militaire qui ne manque pas d'humour ; le premier tome se suffit à lui-même, idéal entre deux lectures exigeantes.
 
 ## Phase 2 · Le réflexe du format court (à intercaler en permanence)
 
