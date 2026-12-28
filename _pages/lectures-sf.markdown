@@ -10,7 +10,7 @@ excerpt: "Romans, cycles et recueils de SF et fantasy disponibles en français, 
 
 *English readers: this page is in French. It lists the French editions of over 350 science fiction classics, with three guided reading paths. The story behind it is in [this post](/2026/07/10/a-science-fiction-reading-list/).*
 
-Cette page rassemble 405 romans, cycles et recueils de nouvelles de science-fiction, plus un peu de fantasy de frontière et quelques incontournables du genre voisin ; la liste est née avec 330 entrées et **compte désormais 405 œuvres**, continue de grandir au fil des découvertes. Toutes les œuvres sont disponibles en français, mais certains cycles ne sont pas intégralement traduits. La sélection s'appuie sur les grands prix (Hugo, Nebula, Locus, Arthur C. Clarke, Grand Prix de l'Imaginaire…), sur la critique et sur deux plébiscites de lecteurs : le classement [SF-Fantasy : les mieux notés de Babelio](https://www.babelio.com/liste/12944/SF-Fantasy-les-mieux-notes) et le [sondage NPR de 2011](https://www.npr.org/2011/08/11/139085843/your-picks-top-100-science-fiction-fantasy-books).
+Cette page rassemble 408 romans, cycles et recueils de nouvelles de science-fiction, plus un peu de fantasy de frontière et quelques incontournables du genre voisin ; la liste est née avec 330 entrées et **compte désormais 408 œuvres**, continue de grandir au fil des découvertes. Toutes les œuvres sont disponibles en français, mais certains cycles ne sont pas intégralement traduits. La sélection s'appuie sur les grands prix (Hugo, Nebula, Locus, Arthur C. Clarke, Grand Prix de l'Imaginaire…), sur la critique et sur deux plébiscites de lecteurs : le classement [SF-Fantasy : les mieux notés de Babelio](https://www.babelio.com/liste/12944/SF-Fantasy-les-mieux-notes) et le [sondage NPR de 2011](https://www.npr.org/2011/08/11/139085843/your-picks-top-100-science-fiction-fantasy-books).
 
 Chaque entrée donne l'auteur, la date, le thème et un résumé en une ligne. Les cycles et séries comptent pour une seule entrée, avec le nombre de tomes indiqué. Le symbole 🚪 signale une porte d'entrée : une œuvre accessible, idéale pour un adolescent ou pour découvrir le genre. Le marqueur 🎬 signale une adaptation marquante au cinéma ou en série TV.
 
@@ -342,7 +342,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ---
 
-## V. SF contemporaine (2000-aujourd'hui) · 127 œuvres
+## V. SF contemporaine (2000-aujourd'hui) · 131 œuvres
 
 ### Space opera contemporain
 
@@ -384,6 +384,13 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Expiration** · Ted Chiang (2019, nouvelles) · *libre arbitre et mémoire* · Un anatomiste robot dissèque son propre cerveau ; un gadget prouve que le libre arbitre n'existe pas ; la SF la plus intelligente du siècle. 🚪
 - **La Ménagerie de papier** · Ken Liu (2015, nouvelles) · *mémoire et déracinement* · La nouvelle-titre ; des origamis animés par l'amour d'une mère ; a raflé Hugo, Nebula et World Fantasy ; l'autre grand recueil contemporain. 🚪
 - **Protectorats** · Ray Nayler (2023, nouvelles) · *uchronie de la soucoupe* · Quatorze nouvelles dans un monde où une soucoupe s'est écrasée aux États-Unis en 1938, rebattant guerre mondiale et Guerre froide ; IA conscientes, corps interchangeables, espionnage mélancolique ; recueil composé pour le lectorat français ; GPI 2024.
+
+### Thrillers spéculatifs
+
+- **Wayward Pines** · Blake Crouch (trilogie, 2012-2014, 3 tomes) · *ville énigmatique* · Un agent des services secrets reprend connaissance dans une petite ville de l'Idaho dont personne ne semble pouvoir sortir ; un thriller dont il vaut mieux ignorer les révélations. 🚪 🎬
+- **Dark Matter** · Blake Crouch (2016) · *réalités parallèles* · Un physicien se retrouve dans un monde où il a fait d'autres choix de vie ; comment retrouver sa famille parmi les possibles ? Un thriller quantique. 🚪 🎬
+- **Récursion** · Blake Crouch (2019) · *mémoire et réalité* · Des gens se souviennent soudain de vies qu'ils n'ont jamais vécues ; un policier et une neuroscientifique enquêtent sur ce phénomène qui remet en cause jusqu'à la réalité. 🚪
+- **Upgrade** · Blake Crouch (2022, fr 2023) · *thriller génétique* · Logan Ramsay, agent chargé de contrôler les manipulations génétiques, voit son propre ADN modifié ; ses nouvelles capacités posent la question de l'avenir de l'espèce humaine. 🚪
 
 ### Dystopies, post-apocalyptique et climat
 
@@ -494,7 +501,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ---
 
-## VI. 2020-2026 : Nouvelles voix et œuvres majeures · 41 œuvres
+## VI. 2020-2026 : Nouvelles voix et œuvres majeures · 40 œuvres
 
 ### 2007–2019
 
@@ -528,7 +535,6 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ### 2023
 
-- **Upgrade** · Blake Crouch (2023, 🏆 Locus 2024) · *thriller génétique* · Une modification ADN transformant son porteur en surhomme déclenche une course mortelle ; exploration des limites de l'évolution humaine.
 - **The Golden Enclaves** · Naomi Novik (2023, 🏆 Locus 2023, Schomance, t. 3) · *magie systémique* · Conclusion de la trilogie : El et ses alliés doivent sauver leur école de magie d'une menace existentielle.
 - **The Will of the Many** · James Islington (2023, The Age of Bronze, t. 1) · *fantasy philosophique* · Dans une école de magie où les élèves apprennent à manipuler la réalité, un jeune homme découvre des vérités troublantes sur le pouvoir et la morale.
 - **The Adventures of Amina al-Sirafi** · Shannon Chakraborty (2023, The Daevabad Trilogy, suite) · *fantasy aventure* · Une capitaine pirate à la retraite est rappelée pour une dernière quête ; une aventure pleine de magie, de trahisons et de rédemption.
