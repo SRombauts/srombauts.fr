@@ -47,6 +47,7 @@ excerpt: "Se remettre à la lecture de SF : des page-turners aux grandes fresque
 
 *Pour prolonger en fiction les questions que posent les essais sur l'intelligence artificielle :*
 
+- [/] **Les Chroniques du Radch** · Ann Leckie (trilogie) · Breq, ancienne intelligence de vaisseau réduite à un seul corps, poursuit sa vengeance. La conscience distribuée et l'identité au cœur d'un empire où le féminin est le genre générique ; une lecture exigeante dès les premières pages.
 - [ ] **Vision aveugle** · Peter Watts · L'équipage envoyé au contact de l'artefact Rorschach comprend peu à peu que l'intelligence n'a pas besoin de conscience, et que c'est nous l'anomalie. Le roman le plus stimulant écrit sur le sujet ; hard SF radicale.
 - [ ] **La Cité des permutants** · Greg Egan · Des copies numériques de milliardaires s'offrent un univers auto-cohérent où survivre à la fin du monde réel. La conscience simulée poussée au bout de sa logique ; à lire après Watts.
 - [ ] **Klara et le Soleil** · Kazuo Ishiguro · Klara, Amie Artificielle solaire, observe le monde depuis sa vitrine puis se dévoue tout entière à l'enfant malade qui l'a choisie. La foi d'une machine ; la même question que les précédents, par la douceur.
@@ -71,6 +72,7 @@ excerpt: "Se remettre à la lecture de SF : des page-turners aux grandes fresque
 - [ ] **Dans la toile du temps** · Adrian Tchaikovsky (trilogie) · Un virus d'élévation raté fait d'araignées les héritières d'une planète terraformée, pendant que la dernière arche humaine approche. L'évolution comme personnage principal ; le tome 1 se suffit.
 - [ ] **Un souvenir nommé empire** · Arkady Martine (2 tomes) · L'ambassadrice Mahit arrive au cœur de l'empire avec, dans le crâne, l'implant défaillant de son prédécesseur assassiné. Empire, langue et mémoire ; le meilleur cycle court récent.
 - [ ] **L'Étoile de Pandore** · Peter F. Hamilton (intégrale) · Une étoile disparaît derrière une barrière artificielle ; le Commonwealth des trains à trous de ver part voir, et libère l'ennemi absolu. Le grand bain maximaliste, pour un été entier.
+- [ ] **Le Dévoreur de soleil** · Christopher Ruocchio (7 tomes, dont 4 traduits) · Hadrian Marlowe raconte sa fuite et les événements qui feront de lui une figure controversée de l'Empire galactique. Une fresque à la première personne, entre Dune et la fantasy épique ; le premier tome prend son temps.
 - [ ] **Terra Ignota** · Ada Palmer · Un XXVe siècle sans nations ni genres affichés, gouverné par sept Ruches et raconté par un criminel repenti au style XVIIIe. Le cycle le plus ambitieux de la décennie ; à garder pour quand le rythme d'avant sera revenu.
 
 *Trois règles de reprise : jamais deux pavés d'affilée ; toujours un recueil en parallèle ; et si un livre ne prend pas en 50 pages, on passe sans culpabiliser, la liste est assez riche pour ne plus jamais se forcer.*
