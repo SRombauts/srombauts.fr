@@ -10,7 +10,7 @@ excerpt: "Romans, cycles et recueils de SF et fantasy disponibles en français, 
 
 *English readers: this page is in French. It lists the French editions of over 350 science fiction classics, with three guided reading paths. The story behind it is in [this post](/2026/07/10/a-science-fiction-reading-list/).*
 
-Cette page rassemble 402 romans, cycles et recueils de nouvelles de science-fiction, plus un peu de fantasy de frontière et quelques incontournables du genre voisin ; la liste est née avec 330 entrées et **compte désormais 402 œuvres**, continue de grandir au fil des découvertes. Tout est disponible en français. La sélection s'appuie sur les grands prix (Hugo, Nebula, Locus, Arthur C. Clarke, Grand Prix de l'Imaginaire…), sur la critique et sur deux plébiscites de lecteurs : le classement [SF-Fantasy : les mieux notés de Babelio](https://www.babelio.com/liste/12944/SF-Fantasy-les-mieux-notes) et le [sondage NPR de 2011](https://www.npr.org/2011/08/11/139085843/your-picks-top-100-science-fiction-fantasy-books).
+Cette page rassemble 403 romans, cycles et recueils de nouvelles de science-fiction, plus un peu de fantasy de frontière et quelques incontournables du genre voisin ; la liste est née avec 330 entrées et **compte désormais 403 œuvres**, continue de grandir au fil des découvertes. Toutes les œuvres sont disponibles en français, mais certains cycles ne sont pas intégralement traduits. La sélection s'appuie sur les grands prix (Hugo, Nebula, Locus, Arthur C. Clarke, Grand Prix de l'Imaginaire…), sur la critique et sur deux plébiscites de lecteurs : le classement [SF-Fantasy : les mieux notés de Babelio](https://www.babelio.com/liste/12944/SF-Fantasy-les-mieux-notes) et le [sondage NPR de 2011](https://www.npr.org/2011/08/11/139085843/your-picks-top-100-science-fiction-fantasy-books).
 
 Chaque entrée donne l'auteur, la date, le thème et un résumé en une ligne. Les cycles et séries comptent pour une seule entrée, avec le nombre de tomes indiqué. Le symbole 🚪 signale une porte d'entrée : une œuvre accessible, idéale pour un adolescent ou pour découvrir le genre. Le marqueur 🎬 signale une adaptation marquante au cinéma ou en série TV.
 
@@ -342,7 +342,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ---
 
-## V. SF contemporaine (2000-aujourd'hui) · 125 œuvres
+## V. SF contemporaine (2000-aujourd'hui) · 126 œuvres
 
 ### Space opera contemporain
 
@@ -356,7 +356,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Lumière** · M. John Harrison (2002) · *space opera quantique* · Un tueur en série physicien, une pilote fusionnée à son vaisseau et un accro à la réalité virtuelle convergent vers le Tract de Kefahuchi ; le space opera littéraire.
 - **L'Éveil du Léviathan (The Expanse)** · James S.A. Corey (2011-2021, 9 tomes) · *guerre froide solaire* · Un transporteur de glace découvre le vaisseau fantôme qui mettra Terre, Mars et Ceinture au bord de la guerre ; adapté en série. 🚪 🎬
 - **Le Vieil Homme et la guerre** · John Scalzi (cycle, 2005-2015, 6 tomes) · *SF militaire malicieuse* · À 75 ans, on peut s'engager : corps neuf, guerres stellaires, aller simple ; Heinlein revisité avec humour. 🚪
-- **La Justice de l'ancillaire** · Ann Leckie (trilogie du Radch, 2013-2015, 3 tomes) · *IA amputée* · Breq était un vaisseau aux mille corps ; il n'en reste qu'un, décidé à se venger du maître de l'empire ; Hugo, Nebula et Clarke.
+- **Les Chroniques du Radch (La Justice de l'ancillaire)** · Ann Leckie (trilogie, 2013-2015, 3 tomes) · *IA amputée* · Breq était un vaisseau aux mille corps ; il n'en reste qu'un, décidé à se venger du maître de l'empire. Une société où le féminin tient lieu de genre générique ; prix Hugo, Nebula et Arthur C. Clarke pour le premier tome.
 - **Un souvenir nommé empire** · Arkady Martine (Teixcalaan, 2019-2021, 2 tomes, complet) · *empire et mémoire* · L'ambassadrice Mahit arrive au cœur de l'empire avec l'implant défaillant de son prédécesseur assassiné ; 2× prix Hugo.
 - **L'Espace d'un an** · Becky Chambers (Voyageurs, 2014-2021, 4 tomes, complet) · *vaisseau-famille* · L'équipage bigarré du Voyageur creuse des tunnels spatiaux et apprend surtout à vivre ensemble ; le space opera qui fait du bien. 🚪
 - **Journal d'un AssaSynth** · Martha Wells (2017-2023, 7 tomes) · *robot introverti* · Un SecUnit qui a piraté son module de contrôle préférerait regarder ses séries plutôt que sauver ses humains ; il fait les deux ; Hugo et Nebula. 🚪 🎬
@@ -367,6 +367,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Carbone modifié** · Richard Morgan (trilogie Kovacs, 2002-2005, 3 tomes, complet) · *conscience téléchargeable* · Les riches changent de corps comme de costume ; Takeshi Kovacs enquête sur le suicide d'un homme qui ne pouvait pas vouloir mourir. 🎬
 - **Les Étoiles sont légion** · Kameron Hurley (2017) · *mondes organiques* · Zan se réveille amnésique dans une flotte de vaisseaux-utérus en décomposition ; guerre, mémoire et chair ; radical.
 - **Red Rising** · Pierce Brown (2014-, saga complète, 7 vol. fr) · *dystopie martienne* · Darrow, mineur de la caste rouge, s'infiltre chez les Ors pour détruire leur société de l'intérieur ; Hunger Games croisé avec Dune, nerveux et addictif.
+- **Le Dévoreur de soleil** · Christopher Ruocchio (Sun Eater, 2018-2025, 7 tomes dont 4 traduits) · *empire et guerre interstellaire* · Hadrian Marlowe fuit le destin imposé par son père et raconte comment il est devenu à la fois le sauveur et le fléau de l'humanité ; une fresque à la croisée de Dune et de la fantasy épique, prix Hellfest Inferno pour le premier tome.
 - **Latium** · Romain Lucazeau (2016, 2 tomes) · *IA orphelines* · L'humanité éteinte, ses vaisseaux-IA shakespeariens tournent à vide, ligotés par leur programmation ; que faire de la liberté ? Space opera philosophique français.
 
 ### Hard SF et premier contact
