@@ -12,12 +12,14 @@ excerpt: "Se remettre à la lecture de SF : des page-turners aux grandes fresque
 
 *Le principe : relancer la machine avec des livres impossibles à lâcher, réapprendre le plaisir du format court entre deux romans, puis remonter vers les sommets et les grands cycles, sans jamais enchaîner deux pavés. Si vous avez déjà lu les monuments (Dune, Hypérion, la trilogie de Mars…), le niveau n'a jamais été le problème : c'est le rythme qui se reconstruit.*
 
-## Phase 1 · Réamorcer la pompe (quatre lectures rapides, deux ou trois soirées chacune)
+## Phase 1 · Réamorcer la pompe (six lectures au rythme soutenu)
 
 - [x] **Projet Dernière Chance** · Andy Weir · Ryland Grace se réveille amnésique dans un vaisseau, seul survivant d'une mission qui doit sauver le Soleil ; et il n'est pas seul à bord. Le page-turner parfait pour se remettre en selle : si vous avez aimé Seul sur Mars, c'est encore meilleur.
 - [/] **Défaillances systèmes (AssaSynth t. 1)** · Martha Wells · Un robot de sécurité a piraté son module de contrôle ; il préférerait regarder ses séries plutôt que sauver ses humains, mais il fait les deux. 150 pages drôles et tendres ; une IA qui vous ressemblera les soirs de fatigue.
 - [ ] **Des fleurs pour Algernon** · Daniel Keyes · Opéré comme la souris Algernon, Charlie Gordon, simple d'esprit, devient génie, puis voit venir la régression. Son journal, dont l'orthographe fleurit puis se défait avec lui, rappelle pourquoi la SF peut briser un cœur.
 - [ ] **Replay** · Ken Grimwood · Jeff Winston meurt en 1988 et se réveille en 1963, dix-huit ans, mémoire intacte ; que feriez-vous mieux, encore et encore ? Le genre de livre qu'on finit à 2 h du matin.
+- [ ] **Dark Matter** · Blake Crouch · Un physicien se réveille dans une vie qu'il n'a jamais connue, où sa famille n'existe pas. Comment retrouver ceux qu'il aime parmi les réalités possibles ? Un thriller quantique qui se lit d'une traite.
+- [ ] **Le Vieil Homme et la Guerre** · John Scalzi · À 75 ans, John Perry quitte la Terre pour rejoindre une armée interstellaire et retrouver sa jeunesse. De la SF militaire qui ne manque pas d'humour ; le premier tome se suffit à lui-même, idéal entre deux lectures exigeantes.
 
 ## Phase 2 · Le réflexe du format court (à intercaler en permanence)
 
@@ -39,6 +41,7 @@ excerpt: "Se remettre à la lecture de SF : des page-turners aux grandes fresque
 
 - [ ] **Le Problème à trois corps** · Liu Cixin · Depuis la Révolution culturelle, un signal est parti vers Trisolaris ; la réponse engage quatre siècles de stratégie cosmique. Le grand frisson moderne du contact ; commencez par le tome 1, la trilogie peut attendre.
 - [ ] **Spin** · Robert Charles Wilson · Une membrane enferme la Terre : dehors, le temps passe cent millions de fois plus vite et les étoiles ont disparu. Trois amis d'enfance vivent l'apocalypse au ralenti ; le vertige cosmique à hauteur d'homme.
+- [ ] **Récursion** · Blake Crouch · Un policier enquête sur une vague de souvenirs impossibles tandis qu'une neuroscientifique étudie la mémoire. Peu à peu, le temps lui-même devient incertain ; le vertige des possibles à l'échelle d'une vie.
 - [ ] **La Grande Porte** · Frederik Pohl · Sur un astéroïde truffé de vaisseaux extraterrestres préprogrammés, on embarque sans savoir si l'on reviendra riche ou mort. Loterie spatiale, culpabilité et psychanalyse ; le tome 1 se suffit.
 - [ ] **Un feu sur l'abîme** · Vernor Vinge · La galaxie est stratifiée en zones de pensée : plus on s'éloigne du centre, plus l'intelligence devient possible. Une Puissance maligne s'éveille et deux enfants naufragés détiennent l'antidote ; du space opera à idées comme on n'en fait plus.
 - [x] **Rendez-vous avec Rama** · Arthur C. Clarke · Un cylindre de cinquante kilomètres traverse le système solaire ; l'humanité a quelques semaines pour l'explorer avant qu'il reparte. L'artefact pur, l'exploration pour elle-même.
@@ -47,6 +50,7 @@ excerpt: "Se remettre à la lecture de SF : des page-turners aux grandes fresque
 
 *Pour prolonger en fiction les questions que posent les essais sur l'intelligence artificielle :*
 
+- [/] **Les Chroniques du Radch** · Ann Leckie (trilogie) · Breq, ancienne intelligence de vaisseau réduite à un seul corps, poursuit sa vengeance. La conscience distribuée et l'identité au cœur d'un empire où le féminin est le genre générique ; une lecture exigeante dès les premières pages.
 - [ ] **Vision aveugle** · Peter Watts · L'équipage envoyé au contact de l'artefact Rorschach comprend peu à peu que l'intelligence n'a pas besoin de conscience, et que c'est nous l'anomalie. Le roman le plus stimulant écrit sur le sujet ; hard SF radicale.
 - [ ] **La Cité des permutants** · Greg Egan · Des copies numériques de milliardaires s'offrent un univers auto-cohérent où survivre à la fin du monde réel. La conscience simulée poussée au bout de sa logique ; à lire après Watts.
 - [ ] **Klara et le Soleil** · Kazuo Ishiguro · Klara, Amie Artificielle solaire, observe le monde depuis sa vitrine puis se dévoue tout entière à l'enfant malade qui l'a choisie. La foi d'une machine ; la même question que les précédents, par la douceur.
@@ -71,6 +75,17 @@ excerpt: "Se remettre à la lecture de SF : des page-turners aux grandes fresque
 - [ ] **Dans la toile du temps** · Adrian Tchaikovsky (trilogie) · Un virus d'élévation raté fait d'araignées les héritières d'une planète terraformée, pendant que la dernière arche humaine approche. L'évolution comme personnage principal ; le tome 1 se suffit.
 - [ ] **Un souvenir nommé empire** · Arkady Martine (2 tomes) · L'ambassadrice Mahit arrive au cœur de l'empire avec, dans le crâne, l'implant défaillant de son prédécesseur assassiné. Empire, langue et mémoire ; le meilleur cycle court récent.
 - [ ] **L'Étoile de Pandore** · Peter F. Hamilton (intégrale) · Une étoile disparaît derrière une barrière artificielle ; le Commonwealth des trains à trous de ver part voir, et libère l'ennemi absolu. Le grand bain maximaliste, pour un été entier.
+- [ ] **Le Dévoreur de soleil** · Christopher Ruocchio (7 tomes, dont 4 traduits) · Hadrian Marlowe raconte sa fuite et les événements qui feront de lui une figure controversée de l'Empire galactique. Une fresque à la première personne, entre Dune et la fantasy épique ; le premier tome prend son temps.
+- [ ] **Red Rising** · Pierce Brown (6 romans parus, 7e à paraître) · Darrow, mineur de la caste rouge sur Mars, infiltre les Ors qui dominent la société. De la révolte à la guerre interplanétaire ; la première trilogie forme un arc complet, à lire avant de décider de poursuivre.
 - [ ] **Terra Ignota** · Ada Palmer · Un XXVe siècle sans nations ni genres affichés, gouverné par sept Ruches et raconté par un criminel repenti au style XVIIIe. Le cycle le plus ambitieux de la décennie ; à garder pour quand le rythme d'avant sera revenu.
 
 *Trois règles de reprise : jamais deux pavés d'affilée ; toujours un recueil en parallèle ; et si un livre ne prend pas en 50 pages, on passe sans culpabiliser, la liste est assez riche pour ne plus jamais se forcer.*
+
+## En parallèle · Explorer d'autres imaginaires
+
+*À intercaler à n'importe quelle phase, pour sortir de la SF habituelle, découvrir d'autres genres de l'imaginaire ou d'autres façons de raconter une histoire.*
+
+- [ ] **La Dernière Tentation de Judas** · Philippe Battaglia · Judas, condamné à l'immortalité, parcourt le monde à la recherche des trente deniers pour retrouver Jésus, son ancien amant. Un thriller fantastique qui détourne les Évangiles avec humour ; pour changer radicalement de registre entre deux cycles de SF.
+- [ ] **Illuminae** · Amie Kaufman & Jay Kristoff (trilogie) · Kady et Ezra tentent de survivre à l'attaque de leur planète alors qu'un virus se propage dans leur flotte et que son IA devient inquiétante. Le récit prend la forme de rapports, de conversations et de schémas ; à lire de préférence sur papier pour profiter de la mise en page.
+
+- [ ] **Dungeon Crawler Carl** · Matt Dinniman · Carl et sa chatte Princesse Donut se retrouvent dans un donjon extraterrestre diffusé comme une émission de téléréalité. De la LitRPG, où les personnages progressent selon des règles de jeu vidéo ; humour noir, IA sarcastique et satire du spectacle. À essayer pour découvrir le genre.

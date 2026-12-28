@@ -10,7 +10,7 @@ excerpt: "Romans, cycles et recueils de SF et fantasy disponibles en français, 
 
 *English readers: this page is in French. It lists the French editions of over 350 science fiction classics, with three guided reading paths. The story behind it is in [this post](/2026/07/10/a-science-fiction-reading-list/).*
 
-Cette page rassemble 402 romans, cycles et recueils de nouvelles de science-fiction, plus un peu de fantasy de frontière et quelques incontournables du genre voisin ; la liste est née avec 330 entrées et **compte désormais 402 œuvres**, continue de grandir au fil des découvertes. Tout est disponible en français. La sélection s'appuie sur les grands prix (Hugo, Nebula, Locus, Arthur C. Clarke, Grand Prix de l'Imaginaire…), sur la critique et sur deux plébiscites de lecteurs : le classement [SF-Fantasy : les mieux notés de Babelio](https://www.babelio.com/liste/12944/SF-Fantasy-les-mieux-notes) et le [sondage NPR de 2011](https://www.npr.org/2011/08/11/139085843/your-picks-top-100-science-fiction-fantasy-books).
+Cette page rassemble 409 romans, cycles et recueils de nouvelles de science-fiction, plus un peu de fantasy de frontière et quelques incontournables du genre voisin ; la liste est née avec 330 entrées et **compte désormais 409 œuvres**, continue de grandir au fil des découvertes. Toutes les œuvres sont disponibles en français, mais certains cycles ne sont pas intégralement traduits. La sélection s'appuie sur les grands prix (Hugo, Nebula, Locus, Arthur C. Clarke, Grand Prix de l'Imaginaire…), sur la critique et sur deux plébiscites de lecteurs : le classement [SF-Fantasy : les mieux notés de Babelio](https://www.babelio.com/liste/12944/SF-Fantasy-les-mieux-notes) et le [sondage NPR de 2011](https://www.npr.org/2011/08/11/139085843/your-picks-top-100-science-fiction-fantasy-books).
 
 Chaque entrée donne l'auteur, la date, le thème et un résumé en une ligne. Les cycles et séries comptent pour une seule entrée, avec le nombre de tomes indiqué. Le symbole 🚪 signale une porte d'entrée : une œuvre accessible, idéale pour un adolescent ou pour découvrir le genre. Le marqueur 🎬 signale une adaptation marquante au cinéma ou en série TV.
 
@@ -325,7 +325,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Charlie** · Stephen King (1980) · *pyrokinésie* · Une fillette capable d'embraser ce qu'elle regarde fuit avec son père l'agence qui les a créés ; frontière SF/fantastique.
 - **La Tour sombre** · Stephen King (1982-2012, 8 tomes) · *quête entre les mondes* · Roland, dernier pistolero, poursuit l'homme en noir vers la Tour qui soutient tous les univers ; l'œuvre-monde de King.
 - **La Ligne verte** · Stephen King (1996) · *miracle dans le couloir de la mort* · En 1932, un colosse noir condamné pour le meurtre de deux fillettes guérit par les mains ; les gardiens comprennent trop tard. Feuilleton devenu le film de Darabont (1999). 🎬
-- **Les Annales du Disque-monde** · Terry Pratchett (1983-2015, 35+ tomes) · *fantasy satirique* · Sur un disque porté par quatre éléphants et une tortue, Pratchett démonte un à un tous nos travers ; la satire la plus drôle du genre. 🚪
+- **Les Annales du Disque-monde** · Terry Pratchett (1983-2015, 41 romans) · *fantasy satirique* · Sur un disque porté par quatre éléphants et une tortue, Pratchett démonte un à un tous nos travers ; la satire la plus drôle du genre. 🚪
 - **De bons présages** · Terry Pratchett & Neil Gaiman (1990) · *apocalypse cordiale* · Un démon et un ange, très attachés au confort terrestre, sabotent ensemble la fin du monde ; mais on a égaré l'Antéchrist. Le duo rêvé, devenu la série *Good Omens* (2019). 🚪 🎬
 - **La Compagnie noire** · Glen Cook (cycle, 1984-2000, ~10 tomes) · *mercenaires en zone grise* · La Compagnie sert la Dame, tyrans ou rebelles, tant que le contrat tient ; la matrice de la dark fantasy, racontée par son médecin-archiviste.
 - **Les Brumes d'Avalon** · Marion Zimmer Bradley (1983, 2 vol. fr) · *Arthur au féminin* · La légende arthurienne racontée par Morgane et les prêtresses d'Avalon, entre paganisme mourant et christianisme conquérant ; la relecture qui a marqué le genre.
@@ -342,7 +342,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ---
 
-## V. SF contemporaine (2000-aujourd'hui) · 125 œuvres
+## V. SF contemporaine (2000-aujourd'hui) · 132 œuvres
 
 ### Space opera contemporain
 
@@ -355,8 +355,8 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Ilium / Olympos** · Dan Simmons (2003-2005, 2 tomes) · *Iliade rejouée* · Sur Mars, des post-humains devenus dieux grecs font rejouer la guerre de Troie sous l'œil d'un professeur ressuscité ; prix Locus.
 - **Lumière** · M. John Harrison (2002) · *space opera quantique* · Un tueur en série physicien, une pilote fusionnée à son vaisseau et un accro à la réalité virtuelle convergent vers le Tract de Kefahuchi ; le space opera littéraire.
 - **L'Éveil du Léviathan (The Expanse)** · James S.A. Corey (2011-2021, 9 tomes) · *guerre froide solaire* · Un transporteur de glace découvre le vaisseau fantôme qui mettra Terre, Mars et Ceinture au bord de la guerre ; adapté en série. 🚪 🎬
-- **Le Vieil Homme et la guerre** · John Scalzi (cycle, 2005-2015, 6 tomes) · *SF militaire malicieuse* · À 75 ans, on peut s'engager : corps neuf, guerres stellaires, aller simple ; Heinlein revisité avec humour. 🚪
-- **La Justice de l'ancillaire** · Ann Leckie (trilogie du Radch, 2013-2015, 3 tomes) · *IA amputée* · Breq était un vaisseau aux mille corps ; il n'en reste qu'un, décidé à se venger du maître de l'empire ; Hugo, Nebula et Clarke.
+- **Le Vieil Homme et la guerre** · John Scalzi (cycle, depuis 2005, 7 tomes traduits) · *SF militaire malicieuse* · À 75 ans, on peut s'engager : corps neuf, guerres stellaires, aller simple ; Heinlein revisité avec humour. 🚪
+- **Les Chroniques du Radch (La Justice de l'ancillaire)** · Ann Leckie (trilogie, 2013-2015, 3 tomes) · *IA amputée* · Breq était un vaisseau aux mille corps ; il n'en reste qu'un, décidé à se venger du maître de l'empire. Une société où le féminin tient lieu de genre générique ; prix Hugo, Nebula et Arthur C. Clarke pour le premier tome.
 - **Un souvenir nommé empire** · Arkady Martine (Teixcalaan, 2019-2021, 2 tomes, complet) · *empire et mémoire* · L'ambassadrice Mahit arrive au cœur de l'empire avec l'implant défaillant de son prédécesseur assassiné ; 2× prix Hugo.
 - **L'Espace d'un an** · Becky Chambers (Voyageurs, 2014-2021, 4 tomes, complet) · *vaisseau-famille* · L'équipage bigarré du Voyageur creuse des tunnels spatiaux et apprend surtout à vivre ensemble ; le space opera qui fait du bien. 🚪
 - **Journal d'un AssaSynth** · Martha Wells (2017-2023, 7 tomes) · *robot introverti* · Un SecUnit qui a piraté son module de contrôle préférerait regarder ses séries plutôt que sauver ses humains ; il fait les deux ; Hugo et Nebula. 🚪 🎬
@@ -366,7 +366,8 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Accelerando** · Charles Stross (2005) · *Singularité en direct* · Manfred Macx, sa fille et son chat robot traversent l'émergence des IA et le démontage du système solaire ; dense et halluciné.
 - **Carbone modifié** · Richard Morgan (trilogie Kovacs, 2002-2005, 3 tomes, complet) · *conscience téléchargeable* · Les riches changent de corps comme de costume ; Takeshi Kovacs enquête sur le suicide d'un homme qui ne pouvait pas vouloir mourir. 🎬
 - **Les Étoiles sont légion** · Kameron Hurley (2017) · *mondes organiques* · Zan se réveille amnésique dans une flotte de vaisseaux-utérus en décomposition ; guerre, mémoire et chair ; radical.
-- **Red Rising** · Pierce Brown (2014-, saga complète, 7 vol. fr) · *dystopie martienne* · Darrow, mineur de la caste rouge, s'infiltre chez les Ors pour détruire leur société de l'intérieur ; Hunger Games croisé avec Dune, nerveux et addictif.
+- **Red Rising** · Pierce Brown (2014-en cours, 6 romans parus, dont 5 traduits en 7 vol. fr ; 7e roman à paraître) · *dystopie martienne* · Darrow, mineur de la caste rouge, s'infiltre chez les Ors pour détruire leur société de l'intérieur ; Hunger Games croisé avec Dune ; dès le deuxième tome, le récit prend l'ampleur d'un space opera militaire et politique.
+- **Le Dévoreur de soleil** · Christopher Ruocchio (Sun Eater, 2018-2025, 7 tomes dont 4 traduits) · *empire et guerre interstellaire* · Hadrian Marlowe fuit le destin imposé par son père et raconte comment il est devenu à la fois le sauveur et le fléau de l'humanité ; une fresque à la croisée de Dune et de la fantasy épique, prix Hellfest Inferno pour le premier tome.
 - **Latium** · Romain Lucazeau (2016, 2 tomes) · *IA orphelines* · L'humanité éteinte, ses vaisseaux-IA shakespeariens tournent à vide, ligotés par leur programmation ; que faire de la liberté ? Space opera philosophique français.
 
 ### Hard SF et premier contact
@@ -383,6 +384,13 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Expiration** · Ted Chiang (2019, nouvelles) · *libre arbitre et mémoire* · Un anatomiste robot dissèque son propre cerveau ; un gadget prouve que le libre arbitre n'existe pas ; la SF la plus intelligente du siècle. 🚪
 - **La Ménagerie de papier** · Ken Liu (2015, nouvelles) · *mémoire et déracinement* · La nouvelle-titre ; des origamis animés par l'amour d'une mère ; a raflé Hugo, Nebula et World Fantasy ; l'autre grand recueil contemporain. 🚪
 - **Protectorats** · Ray Nayler (2023, nouvelles) · *uchronie de la soucoupe* · Quatorze nouvelles dans un monde où une soucoupe s'est écrasée aux États-Unis en 1938, rebattant guerre mondiale et Guerre froide ; IA conscientes, corps interchangeables, espionnage mélancolique ; recueil composé pour le lectorat français ; GPI 2024.
+
+### Thrillers spéculatifs
+
+- **Wayward Pines** · Blake Crouch (trilogie, 2012-2014, 3 tomes) · *ville énigmatique* · Un agent des services secrets reprend connaissance dans une petite ville de l'Idaho dont personne ne semble pouvoir sortir ; un thriller dont il vaut mieux ignorer les révélations. 🚪 🎬
+- **Dark Matter** · Blake Crouch (2016) · *réalités parallèles* · Un physicien se retrouve dans un monde où il a fait d'autres choix de vie ; comment retrouver sa famille parmi les possibles ? Un thriller quantique. 🚪 🎬
+- **Récursion** · Blake Crouch (2019) · *mémoire et réalité* · Des gens se souviennent soudain de vies qu'ils n'ont jamais vécues ; un policier et une neuroscientifique enquêtent sur ce phénomène qui remet en cause jusqu'à la réalité. 🚪
+- **Upgrade** · Blake Crouch (2022, fr 2023) · *thriller génétique* · Logan Ramsay, agent chargé de contrôler les manipulations génétiques, voit son propre ADN modifié ; ses nouvelles capacités posent la question de l'avenir de l'espèce humaine. 🚪
 
 ### Dystopies, post-apocalyptique et climat
 
@@ -412,6 +420,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Vita Nostra** · Marina & Sergueï Diatchenko (2007) · *école impitoyable* · Sacha est recrutée de force dans un institut où rater un exercice tue les siens ; et où l'on apprend à devenir Verbe ; frontière SF/fantasy, unique.
 - **Les Quinze Premières Vies d'Harry August** · Claire North (2014) · *vies en boucle* · À chaque mort, Harry renaît en 1919, mémoire intacte ; un message d'enfant lui apprend que la fin du monde avance ; duel à travers les siècles. 🚪
 - **All You Need Is Kill** · Hiroshi Sakurazaka (2004) · *boucle temporelle militaire* · Un bleu meurt à sa première bataille contre les Mimics ; et se réveille la veille, encore et encore ; chaque mort l'améliore. La base d'*Edge of Tomorrow* (2014), plus sombre que le film. 🎬
+- **Dungeon Crawler Carl** · Matt Dinniman (2020-en cours, 8 tomes parus, dont au moins 6 traduits) · *LitRPG et satire* · Des extraterrestres transforment la Terre en donjon télévisé ; Carl et sa chatte Princesse Donut doivent survivre à ses règles de jeu et à son IA. Humour noir et critique du spectacle.
 - **Un psaume pour les recyclés sauvages** · Becky Chambers (2021, 2 novellas) · *SF apaisée* · Un moine du thé et un robot revenu des forêts cherchent ensemble « ce dont les gens ont besoin » ; prix Hugo, réconfortant sans mièvrerie. 🚪
 - **Semiosis** · Sue Burke (2018) · *premier contact végétal* · Les colons de Pax découvrent que l'intelligence dominante de leur planète est une plante ; la symbiose se négocie sur des générations.
 - **Les Oiseaux du temps** · Amal El-Mohtar & Max Gladstone (2019, novella) · *guerre temporelle épistolaire* · Deux agentes de factions ennemies s'écrivent à travers les trames du temps, de provocation en amour ; Hugo et Nebula.
@@ -478,6 +487,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Le Chaos en marche** · Patrick Ness (trilogie, 2008-2010, 3 tomes) · *pensées audibles* · Sur un monde où l'on entend le Bruit des pensées des hommes, Todd fuit avec une fille au silence inexplicable. 🚪
 - **Little Brother** · Cory Doctorow (2008) · *surveillance et hacking* · Après un attentat, Marcus, 17 ans, est broyé par la sécurité intérieure et riposte au clavier ; manuel de désobéissance numérique. 🚪
 - **Illuminae** · Amie Kaufman & Jay Kristoff (trilogie, 2015-2018, 3 tomes) · *dossier de guerre spatial* · Une attaque de mégacorporation, une IA défaillante et un virus mutant, racontés en rapports, chats et schémas ; visuellement unique. 🚪
+- **Aurora Squad** · Amie Kaufman & Jay Kristoff (trilogie, 2019-2021, 3 tomes) · *escadron et mystère cosmique* · De jeunes recrues recueillent Aurora, sortie d'un sommeil cryogénique de deux siècles ; space opera pour adolescents, entre aventures d'équipage et romances. 🚪
 - **Méto** · Yves Grevet (trilogie, 2008-2010, 3 tomes) · *maison-prison* · Dans la Maison, 64 garçons obéissent à des règles absurdes ; ceux qui grandissent trop disparaissent ; dystopie jeunesse française. 🚪
 - **Phobos** · Victor Dixen (2015-2018, 4 tomes) · *télé-réalité martienne* · Douze prétendants partent coloniser Mars en direct, speed-dating orbital compris ; le vice est dans les coulisses. 🚪
 - **U4** · collectif Hinckel/Grevet/Trébor/Villeminot (2015, 4 tomes + Contagion) · *pandémie adolescente* · Le virus U4 a tué 90 % des humains, épargnant les 15-18 ans ; quatre survivants, quatre romans croisés. 🚪
@@ -526,7 +536,6 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ### 2023
 
-- **Upgrade** · Blake Crouch (2023, 🏆 Locus 2024) · *thriller génétique* · Une modification ADN transformant son porteur en surhomme déclenche une course mortelle ; exploration des limites de l'évolution humaine.
 - **The Golden Enclaves** · Naomi Novik (2023, 🏆 Locus 2023, Schomance, t. 3) · *magie systémique* · Conclusion de la trilogie : El et ses alliés doivent sauver leur école de magie d'une menace existentielle.
 - **The Will of the Many** · James Islington (2023, The Age of Bronze, t. 1) · *fantasy philosophique* · Dans une école de magie où les élèves apprennent à manipuler la réalité, un jeune homme découvre des vérités troublantes sur le pouvoir et la morale.
 - **The Adventures of Amina al-Sirafi** · Shannon Chakraborty (2023, The Daevabad Trilogy, suite) · *fantasy aventure* · Une capitaine pirate à la retraite est rappelée pour une dernière quête ; une aventure pleine de magie, de trahisons et de rédemption.
@@ -541,6 +550,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ### 2025
 
+- **La Dernière Tentation de Judas** · Philippe Battaglia (2025) · *fantastique biblique* · Immortel depuis deux mille ans, Judas recherche les trente deniers de sa trahison pour retrouver Jésus, son ancien amant ; une réécriture irrévérencieuse des Évangiles, prix Utopiales et Gargantua 2025.
 - **Death of the Author** · Nnedi Okorafor (2025, 🏆 Nebula 2026, Locus 2026) · *SF africaine et métanarratif* · Une écrivaine nigériane découvre que son roman peut changer la réalité ; une réflexion sur le pouvoir des histoires.
 - **The Everlasting** · Alix E. Harrow (2025, 🏆 Locus 2026) · *fantasy littéraire et immortalité* · Quatre destins entrelacés sur mille ans, de l'Empire romain à un futur post-apocalyptique, liés par un mystérieux manuscrit.
 - **Aatea** · Anouck Faure (2025) · *odyssée océanienne* · GPI 2026 du roman francophone ; Navigateur paria né sans le filament qui lie son peuple aux îles vivantes, Aatea fuit sur les océans suspendus de la Nuée, sur les traces de sa grand-mère exploratrice.
