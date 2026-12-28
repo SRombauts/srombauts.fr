@@ -10,7 +10,7 @@ excerpt: "Romans, cycles et recueils de SF et fantasy disponibles en français, 
 
 *English readers: this page is in French. It lists the French editions of over 350 science fiction classics, with three guided reading paths. The story behind it is in [this post](/2026/07/10/a-science-fiction-reading-list/).*
 
-Cette page rassemble 404 romans, cycles et recueils de nouvelles de science-fiction, plus un peu de fantasy de frontière et quelques incontournables du genre voisin ; la liste est née avec 330 entrées et **compte désormais 404 œuvres**, continue de grandir au fil des découvertes. Toutes les œuvres sont disponibles en français, mais certains cycles ne sont pas intégralement traduits. La sélection s'appuie sur les grands prix (Hugo, Nebula, Locus, Arthur C. Clarke, Grand Prix de l'Imaginaire…), sur la critique et sur deux plébiscites de lecteurs : le classement [SF-Fantasy : les mieux notés de Babelio](https://www.babelio.com/liste/12944/SF-Fantasy-les-mieux-notes) et le [sondage NPR de 2011](https://www.npr.org/2011/08/11/139085843/your-picks-top-100-science-fiction-fantasy-books).
+Cette page rassemble 405 romans, cycles et recueils de nouvelles de science-fiction, plus un peu de fantasy de frontière et quelques incontournables du genre voisin ; la liste est née avec 330 entrées et **compte désormais 405 œuvres**, continue de grandir au fil des découvertes. Toutes les œuvres sont disponibles en français, mais certains cycles ne sont pas intégralement traduits. La sélection s'appuie sur les grands prix (Hugo, Nebula, Locus, Arthur C. Clarke, Grand Prix de l'Imaginaire…), sur la critique et sur deux plébiscites de lecteurs : le classement [SF-Fantasy : les mieux notés de Babelio](https://www.babelio.com/liste/12944/SF-Fantasy-les-mieux-notes) et le [sondage NPR de 2011](https://www.npr.org/2011/08/11/139085843/your-picks-top-100-science-fiction-fantasy-books).
 
 Chaque entrée donne l'auteur, la date, le thème et un résumé en une ligne. Les cycles et séries comptent pour une seule entrée, avec le nombre de tomes indiqué. Le symbole 🚪 signale une porte d'entrée : une œuvre accessible, idéale pour un adolescent ou pour découvrir le genre. Le marqueur 🎬 signale une adaptation marquante au cinéma ou en série TV.
 
@@ -342,7 +342,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ---
 
-## V. SF contemporaine (2000-aujourd'hui) · 126 œuvres
+## V. SF contemporaine (2000-aujourd'hui) · 127 œuvres
 
 ### Space opera contemporain
 
@@ -479,6 +479,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Le Chaos en marche** · Patrick Ness (trilogie, 2008-2010, 3 tomes) · *pensées audibles* · Sur un monde où l'on entend le Bruit des pensées des hommes, Todd fuit avec une fille au silence inexplicable. 🚪
 - **Little Brother** · Cory Doctorow (2008) · *surveillance et hacking* · Après un attentat, Marcus, 17 ans, est broyé par la sécurité intérieure et riposte au clavier ; manuel de désobéissance numérique. 🚪
 - **Illuminae** · Amie Kaufman & Jay Kristoff (trilogie, 2015-2018, 3 tomes) · *dossier de guerre spatial* · Une attaque de mégacorporation, une IA défaillante et un virus mutant, racontés en rapports, chats et schémas ; visuellement unique. 🚪
+- **Aurora Squad** · Amie Kaufman & Jay Kristoff (trilogie, 2019-2021, 3 tomes) · *escadron et mystère cosmique* · De jeunes recrues recueillent Aurora, sortie d'un sommeil cryogénique de deux siècles ; space opera pour adolescents, entre aventures d'équipage et romances. 🚪
 - **Méto** · Yves Grevet (trilogie, 2008-2010, 3 tomes) · *maison-prison* · Dans la Maison, 64 garçons obéissent à des règles absurdes ; ceux qui grandissent trop disparaissent ; dystopie jeunesse française. 🚪
 - **Phobos** · Victor Dixen (2015-2018, 4 tomes) · *télé-réalité martienne* · Douze prétendants partent coloniser Mars en direct, speed-dating orbital compris ; le vice est dans les coulisses. 🚪
 - **U4** · collectif Hinckel/Grevet/Trébor/Villeminot (2015, 4 tomes + Contagion) · *pandémie adolescente* · Le virus U4 a tué 90 % des humains, épargnant les 15-18 ans ; quatre survivants, quatre romans croisés. 🚪
