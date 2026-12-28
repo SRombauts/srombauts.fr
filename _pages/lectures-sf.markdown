@@ -10,7 +10,7 @@ excerpt: "Romans, cycles et recueils de SF et fantasy disponibles en français, 
 
 *English readers: this page is in French. It lists the French editions of over 350 science fiction classics, with three guided reading paths. The story behind it is in [this post](/2026/07/10/a-science-fiction-reading-list/).*
 
-Cette page rassemble 408 romans, cycles et recueils de nouvelles de science-fiction, plus un peu de fantasy de frontière et quelques incontournables du genre voisin ; la liste est née avec 330 entrées et **compte désormais 408 œuvres**, continue de grandir au fil des découvertes. Toutes les œuvres sont disponibles en français, mais certains cycles ne sont pas intégralement traduits. La sélection s'appuie sur les grands prix (Hugo, Nebula, Locus, Arthur C. Clarke, Grand Prix de l'Imaginaire…), sur la critique et sur deux plébiscites de lecteurs : le classement [SF-Fantasy : les mieux notés de Babelio](https://www.babelio.com/liste/12944/SF-Fantasy-les-mieux-notes) et le [sondage NPR de 2011](https://www.npr.org/2011/08/11/139085843/your-picks-top-100-science-fiction-fantasy-books).
+Cette page rassemble 409 romans, cycles et recueils de nouvelles de science-fiction, plus un peu de fantasy de frontière et quelques incontournables du genre voisin ; la liste est née avec 330 entrées et **compte désormais 409 œuvres**, continue de grandir au fil des découvertes. Toutes les œuvres sont disponibles en français, mais certains cycles ne sont pas intégralement traduits. La sélection s'appuie sur les grands prix (Hugo, Nebula, Locus, Arthur C. Clarke, Grand Prix de l'Imaginaire…), sur la critique et sur deux plébiscites de lecteurs : le classement [SF-Fantasy : les mieux notés de Babelio](https://www.babelio.com/liste/12944/SF-Fantasy-les-mieux-notes) et le [sondage NPR de 2011](https://www.npr.org/2011/08/11/139085843/your-picks-top-100-science-fiction-fantasy-books).
 
 Chaque entrée donne l'auteur, la date, le thème et un résumé en une ligne. Les cycles et séries comptent pour une seule entrée, avec le nombre de tomes indiqué. Le symbole 🚪 signale une porte d'entrée : une œuvre accessible, idéale pour un adolescent ou pour découvrir le genre. Le marqueur 🎬 signale une adaptation marquante au cinéma ou en série TV.
 
@@ -342,7 +342,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ---
 
-## V. SF contemporaine (2000-aujourd'hui) · 131 œuvres
+## V. SF contemporaine (2000-aujourd'hui) · 132 œuvres
 
 ### Space opera contemporain
 
@@ -420,6 +420,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Vita Nostra** · Marina & Sergueï Diatchenko (2007) · *école impitoyable* · Sacha est recrutée de force dans un institut où rater un exercice tue les siens ; et où l'on apprend à devenir Verbe ; frontière SF/fantasy, unique.
 - **Les Quinze Premières Vies d'Harry August** · Claire North (2014) · *vies en boucle* · À chaque mort, Harry renaît en 1919, mémoire intacte ; un message d'enfant lui apprend que la fin du monde avance ; duel à travers les siècles. 🚪
 - **All You Need Is Kill** · Hiroshi Sakurazaka (2004) · *boucle temporelle militaire* · Un bleu meurt à sa première bataille contre les Mimics ; et se réveille la veille, encore et encore ; chaque mort l'améliore. La base d'*Edge of Tomorrow* (2014), plus sombre que le film. 🎬
+- **Dungeon Crawler Carl** · Matt Dinniman (2020-en cours, 8 tomes parus, dont au moins 6 traduits) · *LitRPG et satire* · Des extraterrestres transforment la Terre en donjon télévisé ; Carl et sa chatte Princesse Donut doivent survivre à ses règles de jeu et à son IA. Humour noir et critique du spectacle.
 - **Un psaume pour les recyclés sauvages** · Becky Chambers (2021, 2 novellas) · *SF apaisée* · Un moine du thé et un robot revenu des forêts cherchent ensemble « ce dont les gens ont besoin » ; prix Hugo, réconfortant sans mièvrerie. 🚪
 - **Semiosis** · Sue Burke (2018) · *premier contact végétal* · Les colons de Pax découvrent que l'intelligence dominante de leur planète est une plante ; la symbiose se négocie sur des générations.
 - **Les Oiseaux du temps** · Amal El-Mohtar & Max Gladstone (2019, novella) · *guerre temporelle épistolaire* · Deux agentes de factions ennemies s'écrivent à travers les trames du temps, de provocation en amour ; Hugo et Nebula.
