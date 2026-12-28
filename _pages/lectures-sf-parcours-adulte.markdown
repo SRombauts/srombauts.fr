@@ -76,3 +76,9 @@ excerpt: "Se remettre à la lecture de SF : des page-turners aux grandes fresque
 - [ ] **Terra Ignota** · Ada Palmer · Un XXVe siècle sans nations ni genres affichés, gouverné par sept Ruches et raconté par un criminel repenti au style XVIIIe. Le cycle le plus ambitieux de la décennie ; à garder pour quand le rythme d'avant sera revenu.
 
 *Trois règles de reprise : jamais deux pavés d'affilée ; toujours un recueil en parallèle ; et si un livre ne prend pas en 50 pages, on passe sans culpabiliser, la liste est assez riche pour ne plus jamais se forcer.*
+
+## En parallèle · Explorer d'autres imaginaires
+
+*À intercaler à n'importe quelle phase, pour sortir de la SF habituelle et découvrir d'autres genres de l'imaginaire.*
+
+- [ ] **La Dernière Tentation de Judas** · Philippe Battaglia · Judas, condamné à l'immortalité, parcourt le monde à la recherche des trente deniers pour retrouver Jésus, son ancien amant. Un thriller fantastique qui détourne les Évangiles avec humour ; pour changer radicalement de registre entre deux cycles de SF.
