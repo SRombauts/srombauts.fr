@@ -10,7 +10,7 @@ excerpt: "Romans, cycles et recueils de SF et fantasy disponibles en français, 
 
 *English readers: this page is in French. It lists the French editions of over 350 science fiction classics, with three guided reading paths. The story behind it is in [this post](/2026/07/10/a-science-fiction-reading-list/).*
 
-Cette page rassemble 403 romans, cycles et recueils de nouvelles de science-fiction, plus un peu de fantasy de frontière et quelques incontournables du genre voisin ; la liste est née avec 330 entrées et **compte désormais 403 œuvres**, continue de grandir au fil des découvertes. Toutes les œuvres sont disponibles en français, mais certains cycles ne sont pas intégralement traduits. La sélection s'appuie sur les grands prix (Hugo, Nebula, Locus, Arthur C. Clarke, Grand Prix de l'Imaginaire…), sur la critique et sur deux plébiscites de lecteurs : le classement [SF-Fantasy : les mieux notés de Babelio](https://www.babelio.com/liste/12944/SF-Fantasy-les-mieux-notes) et le [sondage NPR de 2011](https://www.npr.org/2011/08/11/139085843/your-picks-top-100-science-fiction-fantasy-books).
+Cette page rassemble 404 romans, cycles et recueils de nouvelles de science-fiction, plus un peu de fantasy de frontière et quelques incontournables du genre voisin ; la liste est née avec 330 entrées et **compte désormais 404 œuvres**, continue de grandir au fil des découvertes. Toutes les œuvres sont disponibles en français, mais certains cycles ne sont pas intégralement traduits. La sélection s'appuie sur les grands prix (Hugo, Nebula, Locus, Arthur C. Clarke, Grand Prix de l'Imaginaire…), sur la critique et sur deux plébiscites de lecteurs : le classement [SF-Fantasy : les mieux notés de Babelio](https://www.babelio.com/liste/12944/SF-Fantasy-les-mieux-notes) et le [sondage NPR de 2011](https://www.npr.org/2011/08/11/139085843/your-picks-top-100-science-fiction-fantasy-books).
 
 Chaque entrée donne l'auteur, la date, le thème et un résumé en une ligne. Les cycles et séries comptent pour une seule entrée, avec le nombre de tomes indiqué. Le symbole 🚪 signale une porte d'entrée : une œuvre accessible, idéale pour un adolescent ou pour découvrir le genre. Le marqueur 🎬 signale une adaptation marquante au cinéma ou en série TV.
 
@@ -493,7 +493,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ---
 
-## VI. 2020-2026 : Nouvelles voix et œuvres majeures · 40 œuvres
+## VI. 2020-2026 : Nouvelles voix et œuvres majeures · 41 œuvres
 
 ### 2007–2019
 
@@ -542,6 +542,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ### 2025
 
+- **La Dernière Tentation de Judas** · Philippe Battaglia (2025) · *fantastique biblique* · Immortel depuis deux mille ans, Judas recherche les trente deniers de sa trahison pour retrouver Jésus, son ancien amant ; une réécriture irrévérencieuse des Évangiles, prix Utopiales et Gargantua 2025.
 - **Death of the Author** · Nnedi Okorafor (2025, 🏆 Nebula 2026, Locus 2026) · *SF africaine et métanarratif* · Une écrivaine nigériane découvre que son roman peut changer la réalité ; une réflexion sur le pouvoir des histoires.
 - **The Everlasting** · Alix E. Harrow (2025, 🏆 Locus 2026) · *fantasy littéraire et immortalité* · Quatre destins entrelacés sur mille ans, de l'Empire romain à un futur post-apocalyptique, liés par un mystérieux manuscrit.
 - **Aatea** · Anouck Faure (2025) · *odyssée océanienne* · GPI 2026 du roman francophone ; Navigateur paria né sans le filament qui lie son peuple aux îles vivantes, Aatea fuit sur les océans suspendus de la Nuée, sur les traces de sa grand-mère exploratrice.
