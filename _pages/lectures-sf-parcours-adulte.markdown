@@ -86,5 +86,6 @@ excerpt: "Se remettre à la lecture de SF : des page-turners aux grandes fresque
 *À intercaler à n'importe quelle phase, pour sortir de la SF habituelle, découvrir d'autres genres de l'imaginaire ou d'autres façons de raconter une histoire.*
 
 - [ ] **La Dernière Tentation de Judas** · Philippe Battaglia · Judas, condamné à l'immortalité, parcourt le monde à la recherche des trente deniers pour retrouver Jésus, son ancien amant. Un thriller fantastique qui détourne les Évangiles avec humour ; pour changer radicalement de registre entre deux cycles de SF.
-
 - [ ] **Illuminae** · Amie Kaufman & Jay Kristoff (trilogie) · Kady et Ezra tentent de survivre à l'attaque de leur planète alors qu'un virus se propage dans leur flotte et que son IA devient inquiétante. Le récit prend la forme de rapports, de conversations et de schémas ; à lire de préférence sur papier pour profiter de la mise en page.
+
+- [ ] **Dungeon Crawler Carl** · Matt Dinniman · Carl et sa chatte Princesse Donut se retrouvent dans un donjon extraterrestre diffusé comme une émission de téléréalité. De la LitRPG, où les personnages progressent selon des règles de jeu vidéo ; humour noir, IA sarcastique et satire du spectacle. À essayer pour découvrir le genre.
