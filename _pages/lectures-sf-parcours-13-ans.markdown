@@ -57,6 +57,7 @@ excerpt: "De la romantasy vers la SF : un parcours pour une lectrice de 13 ans q
 - [ ] **Aurora Squad** · Amie Kaufman & Jay Kristoff (trilogie) · Tyler et son escadron accueillent Aurora, une jeune femme réveillée après deux siècles de sommeil cryogénique. Secrets, amitiés et coups de cœur à bord d'un vaisseau, par les auteurs d'Illuminae.
 - [ ] **La Faucheuse** · Neal Shusterman (trilogie) · Dans un monde sans mort naturelle gouverné par une IA bienveillante, deux ados apprennent le métier de faucheur, liés par ce qu'ils refusent de devenir. De quoi débattre en famille.
 - [ ] **La Vie invisible d'Addie LaRue** · V.E. Schwab · En 1714, Addie échange son âme contre l'immortalité : tout le monde l'oublie aussitôt, jusqu'au jour, trois siècles plus tard, où un libraire se souvient d'elle. Romantique et mélancolique, très aimé des grandes lectrices.
+- [ ] **Fêlures bleues** · Jérôme Leroy · Une expérience de voyage dans le temps sépare Anna et Tristan, amoureux depuis l'enfance. Il cherche à la retrouver au-delà des brèches temporelles ; une romance où le concept de SF fait toute l'histoire.
 
 ## Phase 5 · Lus hors parcours
 
@@ -72,6 +73,9 @@ excerpt: "De la romantasy vers la SF : un parcours pour une lectrice de 13 ans q
 - [ ] **Le Passeur** · Lois Lowry · Jonas reçoit les souvenirs que sa communauté a effacés pour vivre sans douleur ni conflit ; il découvre aussi ce que cette tranquillité coûte aux habitants. Court, avec des décisions qui donnent matière à discussion après Hunger Games et Divergente.
 - [ ] **La Stratégie Ender** · Orson Scott Card · Ender, enfant recruté pour une guerre spatiale, apprend à commander dans une école où les adultes manipulent les élèves. Compétition, amitiés et responsabilité ; pour comparer leurs réactions à la manière dont on traite les enfants. Violence et pression psychologique, malgré le jeune âge des personnages.
 - [ ] **Ready Player One** · Ernest Cline · Wade cherche les indices laissés par le créateur de l'OASIS, un monde virtuel où la victoire vaut une fortune. Jeux vidéo, énigmes et course contre une entreprise prête à tout ; une histoire d'amour accompagne la chasse au trésor. Les références aux années 80 peuvent aussi lancer des échanges avec les parents.
+- [ ] **Nous** · Christelle Dabos · Dans une société régie par les Instincts, deux adolescents s'interrogent sur leur place et les secrets du système. À essayer si La Passe-miroir a plu.
+- [ ] **Au large des Vîles** · Lucie Pierrat-Pajot (diptyque) · Bunny vient d'une île-décharge et Adam d'une cité flottante de riches ; l'enlèvement de la famille de l'une et le piratage de l'implant de l'autre les rapprochent. Aventure, écologie et monde virtuel.
+- [ ] **Absolu** · Margot Dessenne (trilogie) · De jeunes recrues sont envoyées dans une Zone interdite pour combattre une créature ; les secrets de leur nation se dévoilent peu à peu. Une dystopie à partager avec son frère, assez violente.
 
 ## Phase 7 · Fantasy d'aventure à découvrir à deux
 
@@ -86,5 +90,7 @@ excerpt: "De la romantasy vers la SF : un parcours pour une lectrice de 13 ans q
 - [ ] **Princess Bride** · William Goldman · Amour vrai, duels parfaits, géants et vengeances : le conte de fées qui se moque des contes de fées en les surpassant. Drôle, tendre, culte.
 - [ ] **Le Temps n'est rien** · Audrey Niffenegger · Clare aime Henry, qui voyage dans le temps malgré lui : il disparaît sans prévenir et revient à des âges différents de leur histoire. Le grand mélo SF, pour dans deux ans.
 - [ ] **Les Brumes d'Avalon** · Marion Zimmer Bradley · La légende arthurienne racontée par Morgane et les prêtresses d'Avalon, entre paganisme mourant et christianisme conquérant. Ample et romanesque.
+- [ ] **Une nuit infinie** · Eliot Schrefer · Deux jeunes astronautes découvrent que leur mission et l'ordinateur de bord leur dissimulent des secrets. Huis clos spatial et romance entre les deux garçons ; à garder pour plus tard à cause des scènes de violence et des thèmes de mort.
+- [ ] **Dissidentes** · Tosca Noury (diptyque) · Dans une France où naître femme est devenu rare, des fugitifs affrontent une société tenue par une milice. Une dystopie plus dure, conseillée par l'éditeur à partir de 15 ans.
 
 *Trois repères : commencer par La Passe-miroir (c'est du sur-mesure) ; laisser lire les romantasy populaires sans jugement, c'est la porte d'entrée, pas la destination ; et glisser Entre chiens et loups ou La Nuit des temps entre deux tomes de fae pour élargir l'horizon sans en avoir l'air.*
