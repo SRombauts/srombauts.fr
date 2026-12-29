@@ -12,7 +12,7 @@ excerpt: "Se remettre à la lecture de SF : des page-turners aux grandes fresque
 
 *Le principe : relancer la machine avec des livres impossibles à lâcher, réapprendre le plaisir du format court entre deux romans, puis remonter vers les sommets et les grands cycles, sans jamais enchaîner deux pavés. Si vous avez déjà lu les monuments (Dune, Hypérion, la trilogie de Mars…), le niveau n'a jamais été le problème : c'est le rythme qui se reconstruit.*
 
-## Phase 1 · Réamorcer la pompe (six lectures au rythme soutenu)
+## Phase 1 · Réamorcer la pompe (sept lectures au rythme soutenu)
 
 - [x] **Projet Dernière Chance** · Andy Weir · Ryland Grace se réveille amnésique dans un vaisseau, seul survivant d'une mission qui doit sauver le Soleil ; et il n'est pas seul à bord. Le page-turner parfait pour se remettre en selle : si vous avez aimé Seul sur Mars, c'est encore meilleur.
 - [/] **Défaillances systèmes (AssaSynth t. 1)** · Martha Wells · Un robot de sécurité a piraté son module de contrôle ; il préférerait regarder ses séries plutôt que sauver ses humains, mais il fait les deux. 150 pages drôles et tendres ; une IA qui vous ressemblera les soirs de fatigue.
@@ -20,6 +20,7 @@ excerpt: "Se remettre à la lecture de SF : des page-turners aux grandes fresque
 - [ ] **Replay** · Ken Grimwood · Jeff Winston meurt en 1988 et se réveille en 1963, dix-huit ans, mémoire intacte ; que feriez-vous mieux, encore et encore ? Le genre de livre qu'on finit à 2 h du matin.
 - [ ] **Dark Matter** · Blake Crouch · Un physicien se réveille dans une vie qu'il n'a jamais connue, où sa famille n'existe pas. Comment retrouver ceux qu'il aime parmi les réalités possibles ? Un thriller quantique qui se lit d'une traite.
 - [ ] **Le Vieil Homme et la Guerre** · John Scalzi · À 75 ans, John Perry quitte la Terre pour rejoindre une armée interstellaire et retrouver sa jeunesse. De la SF militaire qui ne manque pas d'humour ; le premier tome se suffit à lui-même, idéal entre deux lectures exigeantes.
+- [ ] **La division antimémétique n'existe pas** · qntm · Des entités échappent à toute surveillance parce qu'elles effacent leur souvenir chez ceux qui les observent. Un thriller où chaque indice est lui-même menacé ; pour retrouver le plaisir de l'énigme après Crouch.
 
 ## Phase 2 · Le réflexe du format court (à intercaler en permanence)
 
@@ -36,6 +37,8 @@ excerpt: "Se remettre à la lecture de SF : des page-turners aux grandes fresque
 - [ ] **Kirinyaga** · Mike Resnick · Sur son habitat orbital kikuyu, le sorcier Koriba refuse toute modernité, y compris celle qui sauverait les siens ; utopie traditionaliste et dilemmes déchirants. Le récit le plus primé de la SF courte.
 - [ ] **Gravé sur chrome** · William Gibson · Johnny Mnemonic, hôtels capsules et cowboys de la console : la matrice du cyberpunk en dix nouvelles nerveuses. Pour retrouver le goût du néon entre deux classiques.
 - [ ] **L'Homme illustré** · Ray Bradbury · Chaque tatouage d'un vagabond s'anime et raconte une histoire, souvent cruelle ; le pendant sombre des Chroniques martiennes, plébiscité par les lecteurs de NPR.
+- [ ] **Défense d'extinction** · Ray Nayler · Des mammouths clonés ont perdu le savoir de leurs ancêtres ; une conscience humaine pourrait suppléer cette mémoire. 160 pages sur l'intelligence animale, Hugo 2025.
+- [ ] **Rossignol** · Audrey Pleynet · Une station spatiale accueille des espèces dont les génomes se mêlent au fil des générations. Une novella française sur les identités hybrides, prix Utopiales 2023.
 
 ## Phase 3 · L'émerveillement retrouvé (le sense of wonder)
 
@@ -45,6 +48,8 @@ excerpt: "Se remettre à la lecture de SF : des page-turners aux grandes fresque
 - [ ] **La Grande Porte** · Frederik Pohl · Sur un astéroïde truffé de vaisseaux extraterrestres préprogrammés, on embarque sans savoir si l'on reviendra riche ou mort. Loterie spatiale, culpabilité et psychanalyse ; le tome 1 se suffit.
 - [ ] **Un feu sur l'abîme** · Vernor Vinge · La galaxie est stratifiée en zones de pensée : plus on s'éloigne du centre, plus l'intelligence devient possible. Une Puissance maligne s'éveille et deux enfants naufragés détiennent l'antidote ; du space opera à idées comme on n'en fait plus.
 - [x] **Rendez-vous avec Rama** · Arthur C. Clarke · Un cylindre de cinquante kilomètres traverse le système solaire ; l'humanité a quelques semaines pour l'explorer avant qu'il reparte. L'artefact pur, l'exploration pour elle-même.
+- [ ] **Alien Clay** · Adrian Tchaikovsky · Un biologiste déporté sur une planète pénitentiaire découvre un vivant qui ne se plie pas à ses catégories. À lire pour l'exobiologie et le plaisir d'explorer un monde.
+- [ ] **La Maison des Soleils** · Alastair Reynolds · Des clones parcourent la galaxie depuis six millions d'années et se retrouvent pour échanger leurs souvenirs tous les deux cent mille ans ; une embuscade brise le rituel. Le vertige du temps long.
 
 ## Phase 4 · Un fil rouge : l'esprit, l'IA, la conscience
 
@@ -56,6 +61,8 @@ excerpt: "Se remettre à la lecture de SF : des page-turners aux grandes fresque
 - [ ] **Klara et le Soleil** · Kazuo Ishiguro · Klara, Amie Artificielle solaire, observe le monde depuis sa vitrine puis se dévoue tout entière à l'enfant malade qui l'a choisie. La foi d'une machine ; la même question que les précédents, par la douceur.
 - [ ] **Le Goût de l'immortalité** · Catherine Dufour · Depuis un Harbin du XXIIIe siècle, une très vieille « immortelle » écrit à un inconnu la vérité de sa longue vie. Mémoires post-humaines d'une noirceur somptueuse ; le grand roman français sur le sujet.
 - [ ] **Latium** · Romain Lucazeau · L'humanité éteinte, ses vaisseaux-IA shakespeariens tournent à vide, ligotés par leur programmation : que faire de la liberté ? Space opera philosophique français, exigeant et somptueux.
+- [ ] **La Montagne dans la mer** · Ray Nayler · Une biologiste et un androïde conscient tentent de comprendre la société des poulpes d'un archipel vietnamien. À rapprocher du Radch et de Vision aveugle pour leurs conceptions de l'intelligence non humaine.
+- [ ] **Mademoiselle Robot** · Sierra Greer · Une compagne artificielle acquiert une intelligence émotionnelle qui va bouleverser sa relation avec son propriétaire. Conscience, autonomie et consentement ; un roman à lire en regard de Klara et le Soleil.
 
 ## Phase 5 · Les sommets à conquérir (un par saison suffit)
 
@@ -65,6 +72,8 @@ excerpt: "Se remettre à la lecture de SF : des page-turners aux grandes fresque
 - [ ] **Un cantique pour Leibowitz** · Walter M. Miller Jr. · Après l'apocalypse nucléaire, des moines recopient des schémas techniques devenus reliques, pendant que l'humanité recommence son cycle. La mémoire, la foi et la rechute.
 - [ ] **Stalker** · Arkadi & Boris Strougatski · Dans la Zone laissée par des visiteurs indifférents, les stalkers ramassent des miracles incompréhensibles que la science ne s'explique pas. Court, culte (adapté par Tarkovski), parfait entre deux gros morceaux.
 - [ ] **La Nuit du faune** · Romain Lucazeau · Sur sa montagne, une petite fille immortelle reçoit un faune venu lui montrer l'univers, du système solaire à la mort des étoiles. Toute la cosmologie en un conte philosophique.
+- [ ] **Les Dieux lents** · Claire North · Un pilote meurt et revient transformé, capable de percevoir quelque chose dans l'espace interstellaire. Une fresque philosophique qui joue avec le temps, l'identité et la langue ; à lire sans se presser.
+- [ ] **Ascension** · Martin MacInnes · Une microbiologiste découvre dans les fonds océaniques un phénomène qui l'entraîne vers l'exploration du cosmos. Un roman contemplatif où la science et l'intime comptent autant.
 
 ## Phase 6 · Les grandes fresques (quand le rythme est bien repris)
 
@@ -78,6 +87,8 @@ excerpt: "Se remettre à la lecture de SF : des page-turners aux grandes fresque
 - [ ] **Le Dévoreur de soleil** · Christopher Ruocchio (7 tomes, dont 4 traduits) · Hadrian Marlowe raconte sa fuite et les événements qui feront de lui une figure controversée de l'Empire galactique. Une fresque à la première personne, entre Dune et la fantasy épique ; le premier tome prend son temps.
 - [ ] **Red Rising** · Pierce Brown (6 romans parus, 7e à paraître) · Darrow, mineur de la caste rouge sur Mars, infiltre les Ors qui dominent la société. De la révolte à la guerre interplanétaire ; la première trilogie forme un arc complet, à lire avant de décider de poursuivre.
 - [ ] **Terra Ignota** · Ada Palmer · Un XXVe siècle sans nations ni genres affichés, gouverné par sept Ruches et raconté par un criminel repenti au style XVIIIe. Le cycle le plus ambitieux de la décennie ; à garder pour quand le rythme d'avant sera revenu.
+- [ ] **La Clémence des dieux (La Guerre des captifs, t. 1)** · James S.A. Corey · L'humanité est asservie par un empire extraterrestre ; un scientifique cherche à comprendre les règles de ses maîtres. Un nouveau cycle des auteurs de The Expanse, encore en cours.
+- [ ] **Sintonia** · Audrey Pleynet · Dans la Venise aérienne de 2354, des guildes de nanotechnologie luttent pour le pouvoir ; une famille d'assassins se retrouve pourchassée. Une fresque française à l'univers baroque, prix Rosny aîné 2026.
 
 *Trois règles de reprise : jamais deux pavés d'affilée ; toujours un recueil en parallèle ; et si un livre ne prend pas en 50 pages, on passe sans culpabiliser, la liste est assez riche pour ne plus jamais se forcer.*
 
@@ -89,3 +100,5 @@ excerpt: "Se remettre à la lecture de SF : des page-turners aux grandes fresque
 - [ ] **Illuminae** · Amie Kaufman & Jay Kristoff (trilogie) · Kady et Ezra tentent de survivre à l'attaque de leur planète alors qu'un virus se propage dans leur flotte et que son IA devient inquiétante. Le récit prend la forme de rapports, de conversations et de schémas ; à lire de préférence sur papier pour profiter de la mise en page.
 
 - [ ] **Dungeon Crawler Carl** · Matt Dinniman · Carl et sa chatte Princesse Donut se retrouvent dans un donjon extraterrestre diffusé comme une émission de téléréalité. De la LitRPG, où les personnages progressent selon des règles de jeu vidéo ; humour noir, IA sarcastique et satire du spectacle. À essayer pour découvrir le genre.
+- [ ] **La Mort de l'auteur (Death of the Author)** · Nnedi Okorafor · Une écrivaine américano-nigériane connaît enfin le succès avec un roman sur les robots de l'après-humanité ; sa propre existence se mêle à sa fiction. Afrofuturisme et métarécit, prix Locus SF 2026.
+- [ ] **Poisson poison** · Ned Beauman · Une biologiste étudie l'intelligence animale ; un cadre d'une compagnie minière risque gros si une espèce de poisson est déclarée éteinte. Tous deux partent à sa recherche. Une satire noire du commerce de la biodiversité.
