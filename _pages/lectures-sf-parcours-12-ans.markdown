@@ -8,9 +8,9 @@ toc_sticky: true
 excerpt: "De Niourk à Dune : un parcours SF et fantasy pour un bon lecteur de 12 ans."
 ---
 
-*Ce parcours accompagne [la liste des meilleurs livres de science-fiction et fantasy](/lectures-sf/), où chaque œuvre est résumée en une ligne.*
+*Ce parcours accompagne [la liste des meilleurs livres de science-fiction et fantasy](/lectures-sf/), où les œuvres de la sélection principale sont résumées en une ligne.*
 
-*Limité aux œuvres adaptées à cet âge : pas de violence gratuite, pas de contenu adulte. Mais un bon lecteur peut encaisser de l'émotion forte et des idées complexes, alors le parcours monte vite. L'ordre à l'intérieur de chaque étape est une suggestion.*
+*Les premières étapes privilégient des œuvres accessibles à cet âge ; les romans plus violents ou aux thèmes adultes sont signalés ou réservés aux phases ultérieures. Mais un bon lecteur peut encaisser de l'émotion forte et des idées complexes, alors le parcours monte vite. L'ordre à l'intérieur de chaque étape est une suggestion.*
 
 ## Phase 1 · Confirmer l'appétit (le plaisir immédiat)
 
@@ -23,7 +23,7 @@ excerpt: "De Niourk à Dune : un parcours SF et fantasy pour un bon lecteur de 1
 
 ## Phase 2 · Les formats courts à picorer
 
-- [ ] **Chroniques martiennes** · Ray Bradbury · Les hommes débarquent sur Mars avec leurs rêves et leurs ravages. Des nouvelles à picorer.
+- [ ] **Chroniques martiennes** · Ray Bradbury · Les hommes débarquent sur Mars avec leurs rêves et leurs ravages. Mars comme miroir poétique et mélancolique de l'Amérique. Des nouvelles à picorer.
 - [ ] **Demain les chiens** · Clifford D. Simak · Autour du feu, les chiens se racontent la légende de l'humanité disparue ; huit contes d'une douceur déchirante.
 - [ ] **La Ménagerie de papier** · Ken Liu · Des origamis animés par l'amour d'une mère ; a raflé Hugo, Nebula et World Fantasy.
 - [ ] **Les Robots** · Isaac Asimov · Susan Calvin, robopsychologue, démêle les paradoxes de machines coincées entre les Trois Lois de la robotique.
@@ -33,7 +33,8 @@ excerpt: "De Niourk à Dune : un parcours SF et fantasy pour un bon lecteur de 1
 - [ ] **Méto** · Yves Grevet (3 tomes) · Dans la Maison, 64 garçons obéissent à des règles absurdes ; ceux qui grandissent trop disparaissent, et Méto veut savoir où. Impossible à lâcher.
 - [ ] **U4** · collectif (4 tomes + Contagion) · Le virus U4 a tué 90 % des humains en épargnant les 15-18 ans ; quatre survivants traversent la France en ruine, chacun dans son roman. À lire dans n'importe quel ordre.
 - [ ] **Phobos** · Victor Dixen (4 tomes) · Douze prétendants partent coloniser Mars en direct à la télévision, speed-dating orbital compris ; le vice est dans les coulisses. Cliffhangers redoutables.
-- [x] **Hunger Games** · Suzanne Collins (3 tomes + préquelle) · Katniss se porte volontaire pour mourir à la place de sa sœur dans l'arène télévisée du Capitole. Violent mais jamais complaisant ; pour un lecteur solide, c'est le bon âge.
+- [x] **Hunger Games** · Suzanne Collins (3 tomes + 1 préquelle lue) · Katniss se porte volontaire pour mourir à la place de sa sœur dans l'arène télévisée du Capitole. Violent mais jamais complaisant ; pour un lecteur solide, c'est le bon âge.
+- [ ] **Hunger Games : Lever de soleil sur la moisson** · Suzanne Collins · Cette deuxième préquelle raconte les Jeux d'Haymitch Abernathy, bien avant ceux de Katniss ; elle montre la violence du Capitole et les origines de la révolte.
 - [x] **Divergente** · Veronica Roth (trilogie) · À Chicago, on choisit à seize ans la faction qui correspond à sa personnalité ; Tris est divergente, donc dangereuse, donc traquée. L'engrenage parfait pour enchaîner les tomes.
 - [ ] **Seul sur Mars** · Andy Weir · Abandonné pour mort sur Mars, Mark Watney fait pousser des pommes de terre dans ses propres déjections et « science » sa survie jour après jour. L'humour et la débrouille scientifique ; attention, ça donne des envies de potager.
 - [ ] **Le Labyrinthe (L'Épreuve)** · James Dashner · Thomas se réveille sans souvenirs au milieu d'un groupe d'adolescents, enfermé derrière les murs d'un labyrinthe qui change chaque nuit. Entraide, pièges et fuite ; pour prolonger Hunger Games et Divergente. La survie reste violente, avec des morts parmi les jeunes personnages.
@@ -47,7 +48,6 @@ excerpt: "De Niourk à Dune : un parcours SF et fantasy pour un bon lecteur de 1
 - [ ] **Le Monde perdu** · Arthur Conan Doyle · L'irascible professeur Challenger guide une expédition vers un plateau sud-américain où le temps s'est arrêté au jurassique. Dinosaures garantis.
 - [ ] **La Guerre du feu** · J.-H. Rosny aîné · La horde des Oulhamr a perdu le feu ; trois hommes partent le reconquérir parmi les fauves, les mammouths et les tribus ennemies. La préhistoire épique.
 - [ ] **Oms en série** · Stefan Wul · Sur Ygam, les hommes sont les animaux de compagnie des Draags géants, jusqu'à ce qu'un Om savant s'échappe et organise les siens. Le film La Planète sauvage en bonus après lecture.
-- [ ] **Chroniques martiennes** · Ray Bradbury · Les hommes débarquent sur Mars avec leurs rêves et leurs ravages ; Mars comme miroir poétique et mélancolique de l'Amérique. Des nouvelles à picorer.
 - [ ] **Fahrenheit 451** · Ray Bradbury · Le pompier Montag brûle les livres pour le compte de l'État, jusqu'au jour où il en ouvre un. Court et inoubliable.
 
 ## Phase 5 · Les premiers grands romans
@@ -57,7 +57,6 @@ excerpt: "De Niourk à Dune : un parcours SF et fantasy pour un bon lecteur de 1
 - [ ] **Ravage** puis [ ] **La Nuit des temps** · René Barjavel · L'électricité disparaît d'un coup et Paris meurt de soif ; puis, sous l'Antarctique, une sphère vieille de 900 000 ans révèle Éléa, endormie, dont le monde entier écoute l'histoire. L'effondrement, puis la plus belle histoire d'amour de la SF française.
 - [ ] **Le Guide du voyageur galactique (H2G2)** · Douglas Adams (5 tomes + le 6e) · La Terre est détruite pour faire passer une rocade ; Arthur Dent, en robe de chambre, découvre l'auto-stop galactique et la réponse « 42 ». L'humour absurde absolu ; qui rit à la page 10 rira jusqu'au bout.
 - [ ] **Une porte sur l'été** · Robert A. Heinlein · Trahi, congelé et spolié, un inventeur remonte le temps pour tout reconstruire, avec son chat. Voyage temporel et vengeance douce ; le Heinlein le plus attachant.
-- [ ] **Demain les chiens** · Clifford D. Simak · Autour du feu, les chiens se racontent la légende d'une espèce disparue appelée l'Homme, qui leur a légué la Terre. Huit contes d'une douceur déchirante.
 - [ ] **Ready Player One** · Ernest Cline · Dans l'OASIS, refuge virtuel d'un monde épuisé, la chasse aux easter eggs laissée par le fondateur vaut une fortune, et Wade compte bien la gagner. Chasse au trésor et nostalgie geek des années 80.
 
 ## Phase 6 · La fantasy en parallèle
