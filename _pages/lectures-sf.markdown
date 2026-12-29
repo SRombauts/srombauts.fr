@@ -143,7 +143,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Dune** · Frank Herbert (cycle, 1965-1985, 6 tomes) · *écologie, religion et pouvoir* · Sur Arrakis, seule source de l'épice, Paul Atreides devient le messie des Fremen ; le monument du genre, prix Hugo et Nebula. 🚪 🎬
 - **Seigneur de lumière** · Roger Zelazny (1967) · *dieux technologiques* · Sur une planète colonisée, l'équipage originel s'est fait panthéon hindou ; Sam, rebelle, ressuscite le bouddhisme comme arme ; prix Hugo, flamboyant.
 - **Le Cycle des Princes d'Ambre** · Roger Zelazny (1970-1991, 10 tomes) · *mondes-reflets* · Corwin, amnésique sur Terre, redécouvre qu'il est prince d'Ambre, la seule vraie réalité dont tout le reste n'est qu'ombre ; frontière SF/fantasy. 🚪
-- **La Main gauche de la nuit** · Ursula K. Le Guin (1969) · *genre et altérité* · L'envoyé Genly Ai négocie avec la planète Gethen, dont les habitants n'ont de sexe que quelques jours par mois ; prix Hugo et Nebula, un sommet d'intelligence.
+- **La Main gauche de la nuit** · Ursula K. Le Guin (1969) · *genre et altérité* · L'envoyé Genly Ai négocie avec la planète Gethen, dont les habitants sont sexuellement indifférenciés hors de leur période de kemmer ; prix Hugo et Nebula, un sommet d'intelligence.
 - **Les Dépossédés** · Ursula K. Le Guin (1974) · *utopie anarchiste* · Le physicien Shevek quitte sa lune anarchiste pour la planète capitaliste d'en face ; deux mondes imparfaits en miroir ; prix Hugo et Nebula.
 - **Terremer** · Ursula K. Le Guin (cycle, 1968-2001, 6 tomes) · *magie des noms* · Ged, gamin doué et orgueilleux, lâche une ombre sur le monde et passera sa vie à la rattraper ; la fantasy la plus sage qui soit. 🚪
 - **2001, l'odyssée de l'espace** · Arthur C. Clarke (1968 ; cycle des Odyssées, 4 tomes) · *évolution guidée* · Du monolithe des origines à l'Enfant des étoiles, en passant par HAL 9000 ; écrit avec le film de Kubrick, prolongé sur trois suites. 🚪 🎬
@@ -245,7 +245,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Le Samouraï virtuel (Snow Crash)** · Neal Stephenson (1992) · *métavers* · Hiro Protagonist, livreur de pizzas et hacker d'élite, affronte un virus qui plante les cerveaux dans le Métavers qu'il a inventé ; ironie totale. 🚪
 - **L'Âge de diamant** · Neal Stephenson (1995) · *nanotechnologies* · Un manuel interactif volé éduque en secret une petite fille des bas-fonds ; l'éducation comme arme subversive ; prix Hugo.
 - **Cryptonomicon** · Neal Stephenson (1999, 3 vol. fr) · *cryptographie* · Des briseurs de codes de 1942 aux startuppers du data haven, deux générations autour d'un trésor chiffré ; borderline SF, totalement Stephenson.
-- **La Cité des permutants** · Greg Egan (1994) · *conscience simulée* · Des copies numériques de milliardaires s'offrent un univers auto-cohérent où survivre à la fin du monde réel ; la hard SF la plus radicale.
+- **La Cité des permutants** · Greg Egan (1994) · *conscience simulée* · Paul Durham, qui expérimente sur ses propres copies numériques, cherche à créer un univers virtuel capable d'exister sans support matériel ; la hard SF la plus radicale.
 - **Diaspora** · Greg Egan (1997) · *posthumanité intégrale* · Quand une catastrophe cosmique menace, les consciences numériques de la polis Konishi partent explorer les dimensions supérieures ; Egan sans filet.
 - **Axiomatique** · Greg Egan (1995, nouvelles) · *implants et identité* · Que reste-t-il de « moi » quand un implant peut réécrire mes convictions ? Dix-huit expériences de pensée en fiction.
 
