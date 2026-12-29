@@ -74,7 +74,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ---
 
-## II. L'âge d'or (1940-1966) · 46 œuvres
+## II. L'âge d'or (1940-1966) · 47 œuvres
 
 ### Robots, empires galactiques et space opera
 
@@ -103,6 +103,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Demain les chiens** · Clifford D. Simak (1952, nouvelles) · *légende posthume* · Autour du feu, les chiens se racontent la légende d'une espèce disparue appelée l'Homme ; huit contes d'une douceur déchirante. 🚪
 - **Au carrefour des étoiles** · Clifford D. Simak (1963) · *SF pastorale* · Enoch Wallace, vétéran de la guerre de Sécession, tient une gare intergalactique secrète dans sa ferme du Wisconsin ; prix Hugo, l'humanisme fait roman.
 - **Le Jour des Triffides** · John Wyndham (1951) · *catastrophe végétale* · Une pluie de météores rend l'humanité aveugle, et les plantes carnivores mobiles n'attendaient que ça ; le modèle du « cosy catastrophe » anglais. 🚪
+- **Le Monde vert** · Brian Aldiss (1962) · *Terre végétale* · Sous un soleil gonflé, un banian unique couvre un hémisphère et l'humanité, redevenue minuscule, y grimpe pour survivre ; prix Hugo 1962 pour la série de nouvelles à l'origine du roman.
 - **Je suis une légende** · Richard Matheson (1954) · *dernier homme* · Robert Neville, seul survivant d'une pandémie vampirique, barricade ses nuits ; jusqu'au retournement final qui donne son sens au titre. 🚪 🎬
 - **L'Invasion des profanateurs** · Jack Finney (1955) · *paranoïa et conformisme* · À Mill Valley, les proches ne sont plus tout à fait eux-mêmes : des cosses venues de l'espace les remplacent pendant leur sommeil. Quatre adaptations, dont les classiques de Don Siegel (1956) et Philip Kaufman (1978). 🎬
 - **Nouvelles de l'anti-monde (La Mouche)** · George Langelaan (1962, recueil) · *temps, espace et fantastique* · Treize nouvelles explorent les failles de la réalité et les dangers de la science, dont La Mouche (1957), où une expérience de téléportation tourne au cauchemar ; adaptée par Kurt Neumann et David Cronenberg. 🎬
@@ -136,7 +137,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ---
 
-## III. New Wave et renouveau (1965-1980) · 76 œuvres
+## III. New Wave et renouveau (1965-1980) · 75 œuvres
 
 ### Planet opera et space opera
 
@@ -202,7 +203,6 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Le Monde englouti** · J.G. Ballard (1962) · *catastrophe intérieure* · Sous un soleil dément, Londres noyée redevient lagune triasique et le biologiste Kerans descend, fasciné, vers son propre passé reptilien.
 - **Crash !** · J.G. Ballard (1973) · *technologie et désir* · Autour de Vaughan, prophète balafré, une secte érotise l'accident de voiture ; radical, dérangeant, inclassable. 🎬
 - **I.G.H.** · J.G. Ballard (1975) · *jungle verticale* · Une tour de standing coupe tout lien avec l'extérieur et régresse étage par étage vers la tribu ; la violence sociale à l'état pur.
-- **Le Monde vert** · Brian Aldiss (1962) · *Terre végétale* · Sous un soleil gonflé, un banian unique couvre un hémisphère et l'humanité, redevenue minuscule, y grimpe pour survivre ; prix Hugo 1962 pour la série de nouvelles à l'origine du roman.
 - **Persistance de la vision** · John Varley (1978, nouvelles) · *corps modifiables* · Les Huit Mondes du clonage et des sexes interchangeables, et la communauté aveugle et sourde de la nouvelle-titre ; Hugo et Nebula.
 - **Titan** · John Varley (trilogie de Gaïa, 1979-1984, 3 tomes) · *monde-anneau vivant* · Un satellite artificiel de Saturne se révèle être une créature consciente et démiurge ; l'exploration en délire contrôlé.
 - **Par-delà les murs du monde** · James Tiptree Jr. (1978) · *identité minée* · Télépathie, espionnage et corps étrangers par Alice Sheldon, qui écrivit dix ans sous masque masculin sans être démasquée.
@@ -480,7 +480,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ### Jeunesse et young adult · portes d'entrée idéales
 
-- **Hunger Games** · Suzanne Collins (2008-2025, 5 tomes dont 2 préquelles) · *jeux du cirque télévisés* · Katniss se porte volontaire pour mourir à la place de sa sœur dans l'arène télévisée du Capitole ; trilogie complétée par La Ballade du serpent et de l'oiseau chanteur et Lever de soleil sur la moisson. 🚪 🎬
+- **Hunger Games** · Suzanne Collins (2008-2025, 5 tomes dont 2 préquelles) · *jeux du cirque télévisés* · Katniss se porte volontaire pour prendre la place de sa sœur dans l'arène télévisée du Capitole ; trilogie complétée par La Ballade du serpent et de l'oiseau chanteur et Lever de soleil sur la moisson. 🚪 🎬
 - **Le Labyrinthe** · James Dashner (L'Épreuve, 2009-2016, trilogie principale et 2 préquelles ; trilogie de suite Le Rivage des survivants, 2022-2025) · *piège mouvant* · Thomas se réveille amnésique au centre d'un labyrinthe peuplé de monstres, avec d'autres garçons ; puis une fille arrive, dernière de la liste. 🚪 🎬
 - **Divergente** · Veronica Roth (trilogie, 2011-2013, 3 tomes, complet) · *castes psychologiques* · À Chicago, on choisit sa faction à seize ans ; Tris est divergente, donc dangereuse, donc traquée. 🚪 🎬
 - **La 5e Vague** · Rick Yancey (trilogie, 2013-2016, 3 tomes) · *invasion par vagues* · Quatre vagues ont presque tout tué ; Cassie survit seule et la 5e vague a un visage humain. 🚪
@@ -525,7 +525,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Daevabad (La Cité de laiton)** · S.A. Chakraborty (trilogie, 2017-2020) · *fantasy historique et djinns* · Nahri, une voleuse du Caire, invoque un djinn et gagne la cité légendaire de Daevabad, où rivalités dynastiques et antagonismes entre peuples menacent sa vie. 🚪
 - **Le Prieuré de l'oranger** · Samantha Shannon (2019 ; préquelle Un jour de nuit tombée, 2023) · *fantasy épique et dragons* · Une reine sans héritière, une mage secrète et une apprentie dragonnière voient leurs destins converger tandis qu'un dragon destructeur menace de se réveiller.
 - **La Mer sans étoiles** · Erin Morgenstern (2019) · *fantasy onirique* · Zachary Ezra Rawlins découvre dans un livre un épisode de sa propre enfance ; l'enquête le mène vers un monde souterrain de récits, de passages secrets et de destins entrelacés.
-- **Les Dix Mille Portes de January** · Alix E. Harrow (2019, fr 2021) · *fantasy de portails* · January Scaller découvre un livre qui révèle l'existence de portes vers d'autres mondes et l'histoire de sa propre famille ; une aventure sur la liberté et le pouvoir des récits.
+- **Les Dix Mille Portes de January** · Alix E. Harrow (2019, fr 2021) · *fantasy de portails* · January découvre un livre qui révèle l'existence de portes vers d'autres mondes et l'histoire de sa propre famille ; une aventure sur la liberté et le pouvoir des récits.
 - **Le Livre des passages** · Alex Landragin (2019, fr 2025) · *âmes migrantes* · GPI 2026 du roman étranger ; trois récits enchâssés, de Baudelaire à la Seconde Guerre mondiale, liés par des âmes qui changent de corps ; le livre propose deux ordres de lecture.
 
 ### 2020
@@ -549,7 +549,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ### 2023
 
-- **Hiérarchie (The Will of the Many)** · James Islington (2023-en cours, 2 tomes traduits, fr depuis 2025) · *fantasy politique* · Vis dissimule son passé au sein d'une république dont les dominants absorbent la force vitale de leurs subordonnés ; infiltré dans une académie d'élite, il cherche à percer les secrets du système.
+- **Hiérarchie (The Will of the Many)** · James Islington (2023-en cours, 2 tomes traduits, fr depuis 2025) · *fantasy politique* · Vis dissimule son passé au sein d'une république dont les dominants tirent leurs pouvoirs de la Volonté, l'énergie mentale prélevée sur les castes inférieures ; infiltré dans une académie d'élite, il cherche à percer les secrets du système.
 - **Les Aventures d'Amina al-Sirafi** · S.A. Chakraborty (2023, fr 2025) · *piraterie et fantasy historique* · Une capitaine autrefois redoutée reprend la mer pour secourir une jeune disparue ; sur les routes de l'océan Indien, magie et menaces surnaturelles compliquent le retour à sa vie de pirate.
 - **La Gloire à tout prix** · Emily Tesh (2023, fr 2024) · *endoctrinement et vengeance* · prix Hugo 2024 ; Kyr a grandi sur la station Gaïa, entraînée pour venger la Terre détruite ; sa loyauté fanatique va se fissurer face à la vérité ; space opera coup de poing.
 - **Ascension** · Martin MacInnes (2023, fr 2024) · *origines du vivant* · Une microbiologiste explore une fosse atlantique dont les anomalies la conduisent jusqu'à l'exploration spatiale ; SF contemplative, prix Arthur C. Clarke 2024.
