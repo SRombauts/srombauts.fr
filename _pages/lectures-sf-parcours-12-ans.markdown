@@ -18,6 +18,8 @@ excerpt: "De Niourk à Dune : un parcours SF et fantasy pour un bon lecteur de 1
 - [ ] **Virus L.I.V.3 ou la mort des livres** · Christian Grenier · Les Lettrés répliquent à la dictature des écrans par un virus qui efface les textes à mesure qu'on les lit ; une jeune hackeuse part comprendre le mal de l'intérieur. La guerre des livres et des écrans, écrite exactement pour cet âge.
 - [ ] **Le Passeur** · Lois Lowry · Dans une communauté sans couleurs, sans souvenirs et sans douleur, Jonas est choisi pour recevoir la mémoire du monde d'avant, et tout vacille. Le premier grand frisson dystopique ; la suite (3 tomes) attend si ça accroche.
 - [ ] **La Machine à explorer le temps** · H.G. Wells · En l'an 802 701, l'humanité s'est scindée en Eloïs oisifs et en Morlocks souterrains ; l'Explorateur doit comprendre ce monde pour espérer rentrer. Le classique le plus court et le plus accessible ; parfait premier « vieux » livre.
+- [ ] **Cor Serpentis** · Romain Benassaya · Jay se réveille après cinq siècles de sommeil dans un vaisseau dont les autres adolescents ont disparu. Une IA suspecte et une planète à explorer ; du suspense spatial dès 12 ans.
+- [ ] **Station Symbiose** · Noëmie Lemos · Sur une station extraterrestre où les humains occupent les tâches les plus ingrates, Myrina enquête sur l'arrestation de sa mère. Une aventure à hauteur d'enfant dans une société d'aliens.
 
 ## Phase 2 · Les formats courts à picorer
 
@@ -36,6 +38,7 @@ excerpt: "De Niourk à Dune : un parcours SF et fantasy pour un bon lecteur de 1
 - [ ] **Seul sur Mars** · Andy Weir · Abandonné pour mort sur Mars, Mark Watney fait pousser des pommes de terre dans ses propres déjections et « science » sa survie jour après jour. L'humour et la débrouille scientifique ; attention, ça donne des envies de potager.
 - [ ] **Le Labyrinthe (L'Épreuve)** · James Dashner · Thomas se réveille sans souvenirs au milieu d'un groupe d'adolescents, enfermé derrière les murs d'un labyrinthe qui change chaque nuit. Entraide, pièges et fuite ; pour prolonger Hunger Games et Divergente. La survie reste violente, avec des morts parmi les jeunes personnages.
 - [ ] **Legend** · Marie Lu · June, prodige de l'armée, traque Day, jeune fugitif accusé d'avoir tué son frère ; leur rencontre met à l'épreuve ce qu'ils croient savoir de leur pays. Une dystopie où l'enquête et la rébellion avancent avec l'histoire d'amour.
+- [ ] **Skyward (Vers les étoiles)** · Brandon Sanderson (4 romans principaux) · Spensa rêve de piloter pour sauver les siens ; la découverte d'un vaisseau à l'IA bavarde change le cours de sa vie. Des combats spatiaux et des secrets à déchiffrer.
 
 ## Phase 4 · Les classiques qui n'ont pas vieilli
 
@@ -99,5 +102,8 @@ excerpt: "De Niourk à Dune : un parcours SF et fantasy pour un bon lecteur de 1
 - [ ] **Fondation** · Isaac Asimov · Hari Seldon a calculé la chute de l'Empire galactique et fondé une colonie de savants pour abréger la barbarie à venir. Quand les idées passionneront autant que l'action.
 - [ ] **Je suis une légende** · Richard Matheson · Robert Neville, seul survivant d'une pandémie vampirique, barricade ses nuits, jusqu'au retournement final qui donne son sens au titre. Sombre et excellent ; rien ne presse.
 - [ ] **Le Problème à trois corps** · Liu Cixin · Depuis la Révolution culturelle, un signal est parti vers les étoiles ; la réponse engagera l'humanité entière. Le grand frisson cosmique, à partager en famille.
+- [ ] **Absolu** · Margot Dessenne (trilogie) · De jeunes recrues franchissent le Mur pour affronter une créature née de la science humaine. À essayer après Hunger Games et Divergente, plutôt à partir de 13 ans en raison de la violence.
+- [ ] **Intuition Nexus** · Mélody Gornet · Quatre jeunes gamers mettent au point un jeu capable de matérialiser les peurs de chacun ; des inconnus convoitent le programme. Une enquête sur le pouvoir de la réalité virtuelle, à envisager à 13 ans.
+- [ ] **Oxcean** · Nicolas Michel · Floée, une adolescente mutante adaptée au milieu aquatique, affronte d'autres candidats pour rejoindre une cité sous-marine. Aventure, écologie radicale et manipulation ; une lecture plus longue à garder pour 13-14 ans.
 
 *Règle d'or : si un livre cale, on passe au suivant sans culpabiliser, on y reviendra. Et le plus efficace pour donner envie reste de lire le même livre en même temps, pour pouvoir en parler à table.*
