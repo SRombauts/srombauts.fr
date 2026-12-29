@@ -8,9 +8,9 @@ toc_sticky: true
 excerpt: "Romans, cycles et recueils de SF et fantasy disponibles en français, avec trois parcours de lecture guidés."
 ---
 
-*English readers: this page is in French. It lists the French editions of over 350 science fiction classics, with three guided reading paths. The story behind it is in [this post](/2026/07/10/a-science-fiction-reading-list/).*
+*English readers: this page is in French. It lists over 400 works of science fiction and fantasy available in French, with three guided reading paths. The story behind it is in [this post](/2026/07/10/a-science-fiction-reading-list/).*
 
-Cette page rassemble 409 romans, cycles et recueils de nouvelles de science-fiction, plus un peu de fantasy de frontière et quelques incontournables du genre voisin ; la liste est née avec 330 entrées et **compte désormais 409 œuvres**, continue de grandir au fil des découvertes. Toutes les œuvres sont disponibles en français, mais certains cycles ne sont pas intégralement traduits. La sélection s'appuie sur les grands prix (Hugo, Nebula, Locus, Arthur C. Clarke, Grand Prix de l'Imaginaire…), sur la critique et sur deux plébiscites de lecteurs : le classement [SF-Fantasy : les mieux notés de Babelio](https://www.babelio.com/liste/12944/SF-Fantasy-les-mieux-notes) et le [sondage NPR de 2011](https://www.npr.org/2011/08/11/139085843/your-picks-top-100-science-fiction-fantasy-books).
+Cette page rassemble **441 œuvres** : romans, cycles et recueils de nouvelles de science-fiction, ainsi qu'un peu de fantasy. Née avec 330 entrées, la liste continue de grandir au fil des découvertes. Toutes les œuvres sont disponibles en français, mais certains cycles ne sont pas intégralement traduits. La sélection s'appuie sur les grands prix (Hugo, Nebula, Locus, Arthur C. Clarke, [Grand Prix de l'Imaginaire](https://gpi.noosfere.org/), [Utopiales](https://www.utopiales.org/), Rosny aîné…), sur la critique (dont les bilans annuels de [L'Épaule d'Orion](https://lepauledorion.com/)) et sur deux plébiscites de lecteurs : le classement [SF-Fantasy : les mieux notés de Babelio](https://www.babelio.com/liste/12944/SF-Fantasy-les-mieux-notes) et le [sondage NPR de 2011](https://www.npr.org/2011/08/11/139085843/your-picks-top-100-science-fiction-fantasy-books).
 
 Chaque entrée donne l'auteur, la date, le thème et un résumé en une ligne. Les cycles et séries comptent pour une seule entrée, avec le nombre de tomes indiqué. Le symbole 🚪 signale une porte d'entrée : une œuvre accessible, idéale pour un adolescent ou pour découvrir le genre. Le marqueur 🎬 signale une adaptation marquante au cinéma ou en série TV.
 
@@ -342,7 +342,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ---
 
-## V. SF contemporaine (2000-aujourd'hui) · 132 œuvres
+## V. SF contemporaine (2000-aujourd'hui) · 146 œuvres
 
 ### Space opera contemporain
 
@@ -499,10 +499,24 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **La Sélection** · Kiera Cass (2012-2016, 5 tomes) · *dystopie et bal des prétendantes* · Dans l'Illéa d'après-guerre, 35 jeunes filles tirées au sort concourent devant les caméras pour épouser le prince Maxon ; America Singer y entre à contrecœur, le cœur déjà pris. La télé-réalité royale croisée avec la dystopie de castes ; un phénomène chez les lectrices. 🚪
 - **La Passe-miroir** · Christelle Dabos (2013-2019, 4 tomes) · *arches et illusions* · Ophélie, liseuse d'objets maladroite, est fiancée de force au glacial Thorn sur l'arche du Pôle ; GPI, phénomène français. 🚪
 - **Coraline** · Neil Gaiman (2002) · *l'autre famille* · Derrière une porte condamnée, Coraline trouve des parents « améliorés » aux yeux en boutons, qui veulent la garder. Frisson parfait, porté à l'écran par Laika (2009). 🚪 🎬
+- **Cor Serpentis** · Romain Benassaya (2025) · *colonisation et vaisseau mystérieux* · Jay sort de cinq siècles d'hibernation ; ses compagnons ont disparu, l'IA semble altérée et la planète recèle une présence hostile ; Utopiales jeunesse 2026. 🚪
+- **Station Symbiose** · Noëmie Lemos (2025) · *coexistence extraterrestre* · Myrina, jeune humaine d'une station où son espèce est méprisée, enquête sur l'arrestation de sa mère avec l'aide d'un alien ; GPI jeunesse 2026. 🚪
+- **Nous** · Christelle Dabos (2024) · *instinct et conformisme* · Chacun doit mettre son Instinct au service de la société ; Goliath, protecteur, et Claire, confidente, découvrent des failles dans le système ; Utopiales jeunesse 2025. 🚪
+- **Oxcean** · Nicolas Michel (2023) · *humanité aquatique* · Des humains naissent avec des mutations adaptées à la vie maritime ; Floée participe à une compétition pour rejoindre une cité sous-marine fondée par un gourou écologiste ; Pépite Fiction ados 2023 et Utopiales jeunesse 2024.
+- **Fêlures bleues** · Jérôme Leroy (2024) · *amour et voyage temporel* · Une expérimentation ouvre des brèches temporelles qui séparent Tristan et Anna ; il tente de la retrouver dans un monde bouleversé par la catastrophe. 🚪
+- **Skyward (Vers les étoiles)** · Brandon Sanderson (2018-2023, 4 romans principaux, fr complet en 2024) · *pilote et mystères spatiaux* · Spensa rêve de piloter un chasseur pour défendre les derniers humains sur une planète assiégée ; elle découvre un vaisseau abandonné à l'IA bavarde. 🚪
+- **Absolu** · Margot Dessenne (2023-2024, trilogie complète) · *survie et dystopie* · Trois jeunes recrues sont envoyées dans une Zone interdite pour combattre une créature née de l'expérimentation humaine ; prix des Halliennales 2023 pour le premier tome.
+- **Au large des Vîles** · Lucie Pierrat-Pajot (2024-2026, diptyque) · *cités flottantes et monde virtuel* · Bunny vit sur une île-décharge et Adam dans une cité flottante de privilégiés ; un enlèvement et un piratage d'implant rapprochent leurs destins. 🚪
+- **Entrer dans le monde** · Claire Duvivier (2024) · *société close* · Xabi et vingt-cinq autres adolescents vivent dans un domaine souterrain où tout est réglé à l'avance ; une visite inattendue bouleverse leur préparation au monde extérieur ; finaliste Utopiales jeunesse 2025. 🚪
+- **Intuition Nexus** · Mélody Gornet (2024) · *jeu vidéo et inconscient* · Quatre jeunes gamers créent un programme qui matérialise les peurs de ses utilisateurs ; leur invention suscite des convoitises ; finaliste Utopiales jeunesse 2025.
+- **Une nuit infinie** · Eliot Schrefer (2021, fr 2024) · *huis clos spatial et romance* · Ambrose se réveille sans souvenir du décollage à bord d'un vaisseau avec un autre astronaute ; l'ordinateur de bord semble leur cacher quelque chose.
+- **Dissidentes** · Tosca Noury (2025-2026, diptyque complet) · *dystopie et oppression* · Après une extinction qui a rendu les naissances féminines rares, une milice asservit les femmes ; des fugitifs rejoignent la résistance ; prix des Halliennales 2025 et Babelio Jeune Adulte 2026, à partir de 15 ans.
+- **Chroniques lunaires (Cinder)** · Marissa Meyer (2012-2015, 4 romans principaux et la préquelle Levana) · *contes et cyborgs* · Cinder, mécanicienne cyborg de Nouvelle-Pékin, se retrouve mêlée aux intrigues de la reine de la Lune ; les contes de fées revisités en SF, avec romances et rébellion. 🚪
+- **Legend** · Marie Lu (2011-2013, trilogie principale) · *dystopie et rébellion* · June, jeune prodige de l'armée, traque Day, un fugitif accusé de meurtre ; leur rencontre révèle les mensonges de la République. 🚪
 
 ---
 
-## VI. 2020-2026 : Nouvelles voix et œuvres majeures · 40 œuvres
+## VI. 2020-2026 : Nouvelles voix et œuvres majeures · 58 œuvres
 
 ### 2007–2019
 
@@ -529,10 +543,13 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 - **Babel, or The Necessity of Violence** · R.F. Kuang (2022, 🏆 Nebula 2023) · *fantasy historique* · À Oxford, dans un XIXe siècle où la magie du langage est réelle, un étudiant chinois se rebelle contre le colonialisme britannique.
 - **A Master of Djinn** · P. Djèlí Clark (2022, 🏆 Nebula 2022, Dead Djinn Universe, t. 1) · *fantasy steampunk* · Dans un Caire alternatif des années 1910, une enquêtrice et un djinn affrontent un mystérieux meurtrier ; premier volet de la trilogie.
+- **La Migration annuelle des nuages / Ce qui se dit par la montagne** · Premee Mohamed (2021-2024, fr 2025, deux novellas) · *reconstruction post-apocalyptique* · Dans les ruines du Canada, Reid hésite entre sa communauté et une université abritée sous un dôme ; un parasite semi-conscient l'accompagne ; prix Julia Verlanger 2025 et GPI 2026 des novellas étrangères.
 
 ### 2022
 
 - **The Kaiju Preservation Society** · John Scalzi (2022, 🏆 Hugo 2024, Locus 2024) · *kaijus et écologie* · Dans un monde où les monstres géants sont protégés, un homme découvre que leur survie menace l'humanité. 🚪
+- **La Montagne dans la mer** · Ray Nayler (2022, fr 2024) · *intelligence animale* · Au large du Vietnam, une biologiste et un androïde tentent de déchiffrer le langage d'une communauté de poulpes ; le premier contact à deux pas de chez nous ; Locus 2023 du premier roman.
+- **Poisson poison** · Ned Beauman (2022, fr 2025) · *marché de l'extinction* · Une biologiste et un cadre d'une compagnie minière cherchent un poisson que l'on croit disparu, dans une Europe où l'extinction se monnaye ; satire écologique, prix Arthur C. Clarke 2023.
 
 ### 2023
 
@@ -540,6 +557,8 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **The Will of the Many** · James Islington (2023, The Age of Bronze, t. 1) · *fantasy philosophique* · Dans une école de magie où les élèves apprennent à manipuler la réalité, un jeune homme découvre des vérités troublantes sur le pouvoir et la morale.
 - **The Adventures of Amina al-Sirafi** · Shannon Chakraborty (2023, The Daevabad Trilogy, suite) · *fantasy aventure* · Une capitaine pirate à la retraite est rappelée pour une dernière quête ; une aventure pleine de magie, de trahisons et de rédemption.
 - **La gloire à tout prix** · Emily Tesh (2023, fr 2024) · *endoctrinement et vengeance* · prix Hugo 2024 ; Kyr a grandi sur la station Gaea, entraînée pour venger la Terre détruite ; sa loyauté fanatique va se fissurer face à la vérité ; space opera coup de poing.
+- **Ascension** · Martin MacInnes (2023, fr 2024) · *origines du vivant* · Une microbiologiste explore une fosse atlantique dont les anomalies la conduisent jusqu'à l'exploration spatiale ; SF contemplative, prix Arthur C. Clarke 2024.
+- **Rossignol** · Audrey Pleynet (2023, novella) · *hybridation et coexistence* · Une station minière accueille des espèces venues de toute la galaxie, dont les descendants se définissent par leur patrimoine génétique mêlé ; cet équilibre est menacé ; prix Utopiales 2023.
 
 ### 2024
 
@@ -547,6 +566,13 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **L'Ost céleste** · Olivier Paquet (2024) · *science-fantasy politique* · GPI 2025 du roman francophone ; La jeune reine Indira IV, contestée par sa cousine, détient un anneau capable d'appeler une force céleste ; la SF ne se dévoile qu'à la fin ; par l'auteur des Machines fantômes.
 - **The Saint of Steel** · T. Kingfisher (2024, 🏆 Locus 2024) · *fantasy paladines* · Une quête hilarante et subversive dans un monde où les saints sont aussi corrompus que les démons qu'ils combattent.
 - **The Spare Man** · Mary Robinette Kowal (2024, 🏆 Nebula 2024) · *SF féministe* · Dans un monde où les femmes sont rares, une riche héritière et son clone masculin sont confrontés à un meurtre à bord de leur vaisseau de luxe.
+- **Les Champs de la Lune** · Catherine Dufour (2024) · *colonisation lunaire au quotidien* · Une fermière sous un dôme lunaire tente de maintenir son exploitation face aux avaries et aux maladies ; sa vie change lorsqu'on lui confie une enfant ; prix Rosny aîné 2025.
+- **Code Ardant** · Marge Nantel (2024) · *périple post-apocalyptique* · Dans une Europe en ruine, un convoyeur accompagne un jeune homme aux dons étranges à la recherche du mystérieux Prieur ; prix Utopiales 2024.
+- **Mademoiselle Robot** · Sierra Greer (2024, fr 2025) · *intelligence émotionnelle et consentement* · Annie, une compagne robot conçue pour satisfaire son propriétaire, apprend à penser par elle-même et à contester ses exigences ; prix Arthur C. Clarke 2025.
+- **Défense d'extinction** · Ray Nayler (2024, fr 2025, novella) · *mémoire animale* · Des mammouths ressuscités par clonage dépérissent faute d'avoir appris à vivre en troupeau ; une éthologue décédée pourrait leur transmettre ce savoir ; Hugo 2025 de la novella.
+- **La Guerre des captifs (La Clémence des dieux)** · James S.A. Corey (2024–en cours, fr depuis 2025) · *humanité captive* · Un empire extraterrestre asservit des espèces entières ; le scientifique Dafyd doit comprendre ses ravisseurs pour sauver les siens ; par les auteurs de The Expanse, finaliste Locus SF 2025 pour le premier tome.
+- **Alien Clay** · Adrian Tchaikovsky (2024, fr 2026) · *exobiologie et dissidence* · Déporté sur une planète pénitentiaire, un biologiste dissident découvre un écosystème dont les règles contredisent la science officielle ; mention spéciale Philip K. Dick 2025.
+- **Les Essaims** · Chloé Chevalier (2024, novella) · *essaimage du vivant* · Tenyka pilote un vaisseau chargé de répandre la vie dans la galaxie ; elle rencontre un système où les humains et les animaux se partagent les mondes à tour de rôle ; GPI 2025 de la novella francophone.
 
 ### 2025
 
@@ -564,5 +590,14 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Wearing the Lion** · John Wiswell (2025, Finaliste Nebula 2026) · *fantasy LGBTQ+* · Une histoire de métamorphose et d'acceptation de soi dans un monde où les apparences sont trompeuses.
 - **Intergalactic Rejects** · Storm Humbert (dir., 2025, 🏆 Aurora Award 2025, anthologie) · *SF disruptive* · Une collection de nouvelles innovantes par des talents émergents de la SF.
 - **Nouvelles de l'anti-monde** · Divers (2020–2025, anthologie) · *SF française engagée* · Des récits courts qui explorent des futurs radicaux et des questions sociales pressantes.
+- **Sintonia** · Audrey Pleynet (2025) · *nanotechnologies et guildes* · En 2354, une Venise aérienne est gouvernée par des guildes qui détiennent chacune un savoir technologique ; une famille d'assassins aux pouvoirs mentaux est décimée ; prix Rosny aîné 2026.
+- **Les Dieux lents** · Claire North (2025, fr 2026) · *identité et temps cosmique* · Un pilote revient d'entre les morts changé par l'espace interstellaire ; ses vies successives le confrontent à un empire et à la menace d'une supernova ; prix Utopiales et Lucioles de l'imaginaire 2026.
+- **La division antimémétique n'existe pas** · qntm (2020, édition remaniée 2025, fr 2026) · *mémoire et information* · Une organisation affronte des entités qui effacent jusqu'au souvenir de leur existence ; comment mener une guerre que l'on oublie sans cesse ? Finaliste Arthur C. Clarke 2026.
+- **Quand les loups reviendront** · E.J. Swift (2025, fr 2026) · *réensauvagement* · En 2070, une militante et une documentariste retracent leurs vies et cinquante ans de crise climatique en Grande-Bretagne ; prix BSFA du roman 2025 et Arthur C. Clarke 2026.
+- **Un rêve dans un rêve** · Ken Liu (2025, fr 2026, t. 1 d'une trilogie prévue) · *cyberpunk et surveillance* · Julia Z, une hackeuse qui vit cachée, enquête sur l'enlèvement d'une artiste qui mêle les rêves du public dans des univers virtuels ; un techno-thriller sur l'IA et la surveillance.
+
+### 2026
+
+- **Au-delà du ciel** · Chloé Chevalier (2026) · *premier contact et progrès* · Deux spationautes dont les convictions ont divergé se retrouvent autour d'une matière pourpre rapportée d'une autre planète ; une exploration spatiale qui interroge ses propres raisons d'être.
 
 ---
