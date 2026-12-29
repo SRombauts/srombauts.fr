@@ -8,7 +8,7 @@ toc_sticky: true
 excerpt: "De la romantasy vers la SF : un parcours pour une lectrice de 13 ans qui aime d'abord les histoires d'amour."
 ---
 
-*Ce parcours accompagne [la liste des meilleurs livres de science-fiction et fantasy](/lectures-sf/), où chaque œuvre est résumée en une ligne.*
+*Ce parcours accompagne [la liste des meilleurs livres de science-fiction et fantasy](/lectures-sf/), où les œuvres de la sélection principale sont résumées en une ligne.*
 
 *Le profil : une lectrice qui dévore déjà les gros cycles, mais que la romance attire d'abord. Bonne nouvelle : la SF et la fantasy regorgent d'histoires d'amour qui comptent parmi les meilleures du genre, et c'est souvent par là qu'on devient lectrice de l'imaginaire pour la vie. Le principe : partir de la romance assumée, glisser vers les romances-dans-l'aventure, et laisser le décor (magie, dystopie, espace) démultiplier l'émotion. Ce parcours déborde volontiers de la liste principale : la romantasy y est peu représentée.*
 
@@ -16,10 +16,11 @@ excerpt: "De la romantasy vers la SF : un parcours pour une lectrice de 13 ans q
 
 - [ ] **La Passe-miroir** · Christelle Dabos (4 tomes) · Ophélie, liseuse d'objets maladroite, est fiancée de force au glacial Thorn sur l'arche du Pôle ; entre illusions, complots et non-dits, LA slow-burn romance de la fantasy française. S'il ne faut en lire qu'un, c'est celui-ci.
 - [x] **Phobos** · Victor Dixen (4 tomes) · Douze prétendants partent coloniser Mars en direct : du speed-dating en orbite, des couples qui se forment sous les caméras, et un complot dans les coulisses. Cliffhangers redoutables.
-- [x] **Hunger Games** · Suzanne Collins (4 tomes) · Katniss se porte volontaire pour mourir à la place de sa sœur dans l'arène télévisée du Capitole ; entre Peeta et Gale, le triangle amoureux qui a défini le genre.
+- [x] **Hunger Games** · Suzanne Collins (3 tomes + 1 préquelle lue) · Katniss se porte volontaire pour mourir à la place de sa sœur dans l'arène télévisée du Capitole ; entre Peeta et Gale, le triangle amoureux qui a défini le genre.
+- [ ] **Hunger Games : Lever de soleil sur la moisson** · Suzanne Collins · Bien avant Katniss, Haymitch est désigné pour les Jeux de l'Expiation ; amitiés, amour et résistance au Capitole donnent une autre perspective sur le personnage.
 - [ ] **La Nuit des temps** · René Barjavel · Sous l'Antarctique, une sphère vieille de 900 000 ans révèle Éléa, endormie ; le monde entier écoute l'histoire de son amour pour Païkan. Le classique français qui fait pleurer depuis trois générations.
 - [-] **Le Pacte des Marchombres (Ellana)** · Pierre Bottero (3 tomes) · Ellana, orpheline élevée dans la voie des Marchombres, apprend que la liberté est un art exigeant ; l'amour y grandit en filigrane, d'autant plus fort qu'il est retenu.
-- [ ] **U4** · collectif (4 tomes) · Le virus U4 a tué 90 % des humains en épargnant les 15-18 ans ; quatre survivants, quatre romans croisés, et des histoires d'amour dans chaque tome. À picorer.
+- [ ] **U4** · collectif (4 tomes + Contagion) · Le virus U4 a tué 90 % des humains en épargnant les 15-18 ans ; quatre survivants, quatre romans croisés, et des histoires d'amour dans chaque tome. À picorer.
 
 ## Phase 2 · Les formats courts entre deux romans
 
@@ -33,7 +34,7 @@ excerpt: "De la romantasy vers la SF : un parcours pour une lectrice de 13 ans q
 ## Phase 3 · Romantasy et fantasy romantique (le cœur de cible)
 
 - [x] **Le Prince cruel** · Holly Black (trilogie) · Jude, mortelle élevée à la cour des fae, veut sa place parmi ceux qui la méprisent, à commencer par le prince Cardan. Le « enemies-to-lovers » de référence, malin et vénéneux ; le carton absolu chez les lectrices de cet âge.
-- [ ] **Chroniques lunaires (Cinder)** · Marissa Meyer (5 tomes) · Cendrillon est une cyborg mécanicienne dans une Nouvelle-Pékin menacée par la peste et par la reine de la Lune ; chaque tome réinvente un conte en SF, avec une romance à chaque fois. Addictif et très bien fait.
+- [ ] **Chroniques lunaires (Cinder)** · Marissa Meyer (4 romans principaux + préquelle Levana) · Cendrillon est une cyborg mécanicienne dans une Nouvelle-Pékin menacée par la peste et par la reine de la Lune ; chaque tome réinvente un conte en SF, avec une romance à chaque fois. Addictif et très bien fait.
 - [x] **Caraval** · Stephanie Garber (trilogie) · Deux sœurs s'échappent de leur île tyrannique pour Caraval, un jeu magique où rien n'est vrai, surtout pas l'amour. Féerique et tourbillonnant.
 - [ ] **Il était une fois un cœur brisé** · Stephanie Garber (trilogie) · Pour empêcher le mariage du garçon qu'elle aime, Évangéline passe un marché avec Jacks, le Prince de Cœur ; les faveurs d'une Fatalité ont un prix. Malédictions et pactes amoureux dans l'univers de Caraval ; à lire après ce cycle pour retrouver ses liens avec Jacks.
 - [ ] **Une braise sous la cendre** · Sabaa Tahir (4 tomes) · Dans un empire inspiré de Rome, une esclave devenue espionne rencontre le soldat d'élite qui rêve de déserter. Romance et rébellion, intense.
@@ -43,7 +44,7 @@ excerpt: "De la romantasy vers la SF : un parcours pour une lectrice de 13 ans q
 - [ ] **Le Château de Hurle** · Diana Wynne Jones (trilogie) · Sophie, changée en vieille dame par une sorcière, s'installe chez le magicien Hurle, vaniteux, insaisissable et plus fragile qu'il ne le montre. L'original derrière le Miyazaki ; romance espiègle et sortilèges.
 - [ ] **Stardust** · Neil Gaiman · Tristran franchit le Mur pour rapporter une étoile filante à sa belle ; l'étoile est une jeune femme furieuse, et des sorcières la convoitent aussi. Conte romantique et malicieux, dans l'esprit de Princess Bride (le film de 2007 en bonus).
 - [ ] **Coraline** · Neil Gaiman · Zéro romance, cent frissons : derrière une porte condamnée, l'« autre mère » aux yeux en boutons veut garder Coraline pour toujours. Court, à glisser entre deux gros cycles.
-- [ ] **Vampyria** · Victor Dixen (4 tomes parus) · Dans un Versailles gothique où Louis XIV, devenu vampire, règne depuis trois siècles, Jeanne infiltre l'école des écuyers du Roy pour venger sa famille. Par l'auteur de Phobos, en plus sombre.
+- [ ] **Vampyria** · Victor Dixen (trilogie initiale, autres cycles dans le même univers) · Dans un Versailles gothique où Louis XIV, devenu vampire, règne depuis trois siècles, Jeanne infiltre l'école des écuyers du Roy pour venger sa famille. Par l'auteur de Phobos, en plus sombre.
 - [ ] **Keleana (Throne of Glass)** · Sarah J. Maas (série complète) · L'assassine la plus célèbre du royaume sort du bagne pour servir le roi qu'elle hait, entre deux amours et mille lames. Plébiscité sur Babelio. Note aux parents : les premiers tomes sont sages, les derniers nettement moins ; mieux vaut le savoir avant.
 
 ## Phase 4 · Romance et SF (la passerelle vers le reste du genre)
