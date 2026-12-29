@@ -8,9 +8,9 @@ toc_sticky: true
 excerpt: "De Niourk à Dune : un parcours SF et fantasy pour un bon lecteur de 12 ans."
 ---
 
-*Ce parcours accompagne [la liste des meilleurs livres de science-fiction et fantasy](/lectures-sf/), où chaque œuvre est résumée en une ligne.*
+*Ce parcours accompagne [la liste des meilleurs livres de science-fiction et fantasy](/lectures-sf/), où les œuvres de la sélection principale sont résumées en une ligne.*
 
-*Limité aux œuvres adaptées à cet âge : pas de violence gratuite, pas de contenu adulte. Mais un bon lecteur peut encaisser de l'émotion forte et des idées complexes, alors le parcours monte vite. L'ordre à l'intérieur de chaque étape est une suggestion.*
+*Les premières étapes privilégient des œuvres accessibles à cet âge ; les romans plus violents ou aux thèmes adultes sont signalés ou réservés aux phases ultérieures. Mais un bon lecteur peut encaisser de l'émotion forte et des idées complexes, alors le parcours monte vite. L'ordre à l'intérieur de chaque étape est une suggestion.*
 
 ## Phase 1 · Confirmer l'appétit (le plaisir immédiat)
 
@@ -18,10 +18,12 @@ excerpt: "De Niourk à Dune : un parcours SF et fantasy pour un bon lecteur de 1
 - [ ] **Virus L.I.V.3 ou la mort des livres** · Christian Grenier · Les Lettrés répliquent à la dictature des écrans par un virus qui efface les textes à mesure qu'on les lit ; une jeune hackeuse part comprendre le mal de l'intérieur. La guerre des livres et des écrans, écrite exactement pour cet âge.
 - [ ] **Le Passeur** · Lois Lowry · Dans une communauté sans couleurs, sans souvenirs et sans douleur, Jonas est choisi pour recevoir la mémoire du monde d'avant, et tout vacille. Le premier grand frisson dystopique ; la suite (3 tomes) attend si ça accroche.
 - [ ] **La Machine à explorer le temps** · H.G. Wells · En l'an 802 701, l'humanité s'est scindée en Eloïs oisifs et en Morlocks souterrains ; l'Explorateur doit comprendre ce monde pour espérer rentrer. Le classique le plus court et le plus accessible ; parfait premier « vieux » livre.
+- [ ] **Cor Serpentis** · Romain Benassaya · Jay se réveille après cinq siècles de sommeil dans un vaisseau dont les autres adolescents ont disparu. Une IA suspecte et une planète à explorer ; du suspense spatial dès 12 ans.
+- [ ] **Station Symbiose** · Noëmie Lemos · Sur une station extraterrestre où les humains occupent les tâches les plus ingrates, Myrina enquête sur l'arrestation de sa mère. Une aventure à hauteur d'enfant dans une société d'aliens.
 
 ## Phase 2 · Les formats courts à picorer
 
-- [ ] **Chroniques martiennes** · Ray Bradbury · Les hommes débarquent sur Mars avec leurs rêves et leurs ravages. Des nouvelles à picorer.
+- [ ] **Chroniques martiennes** · Ray Bradbury · Les hommes débarquent sur Mars avec leurs rêves et leurs ravages. Mars comme miroir poétique et mélancolique de l'Amérique. Des nouvelles à picorer.
 - [ ] **Demain les chiens** · Clifford D. Simak · Autour du feu, les chiens se racontent la légende de l'humanité disparue ; huit contes d'une douceur déchirante.
 - [ ] **La Ménagerie de papier** · Ken Liu · Des origamis animés par l'amour d'une mère ; a raflé Hugo, Nebula et World Fantasy.
 - [ ] **Les Robots** · Isaac Asimov · Susan Calvin, robopsychologue, démêle les paradoxes de machines coincées entre les Trois Lois de la robotique.
@@ -31,11 +33,13 @@ excerpt: "De Niourk à Dune : un parcours SF et fantasy pour un bon lecteur de 1
 - [ ] **Méto** · Yves Grevet (3 tomes) · Dans la Maison, 64 garçons obéissent à des règles absurdes ; ceux qui grandissent trop disparaissent, et Méto veut savoir où. Impossible à lâcher.
 - [ ] **U4** · collectif (4 tomes + Contagion) · Le virus U4 a tué 90 % des humains en épargnant les 15-18 ans ; quatre survivants traversent la France en ruine, chacun dans son roman. À lire dans n'importe quel ordre.
 - [ ] **Phobos** · Victor Dixen (4 tomes) · Douze prétendants partent coloniser Mars en direct à la télévision, speed-dating orbital compris ; le vice est dans les coulisses. Cliffhangers redoutables.
-- [x] **Hunger Games** · Suzanne Collins (3 tomes + préquelle) · Katniss se porte volontaire pour mourir à la place de sa sœur dans l'arène télévisée du Capitole. Violent mais jamais complaisant ; pour un lecteur solide, c'est le bon âge.
+- [x] **Hunger Games** · Suzanne Collins (3 tomes + 1 préquelle lue) · Katniss se porte volontaire pour prendre la place de sa sœur dans l'arène télévisée du Capitole. Violent mais jamais complaisant ; pour un lecteur solide, c'est le bon âge.
+- [ ] **Hunger Games : Lever de soleil sur la moisson** · Suzanne Collins · Cette deuxième préquelle raconte les Jeux d'Haymitch Abernathy, bien avant ceux de Katniss ; elle montre la violence du Capitole et les origines de la révolte.
 - [x] **Divergente** · Veronica Roth (trilogie) · À Chicago, on choisit à seize ans la faction qui correspond à sa personnalité ; Tris est divergente, donc dangereuse, donc traquée. L'engrenage parfait pour enchaîner les tomes.
 - [ ] **Seul sur Mars** · Andy Weir · Abandonné pour mort sur Mars, Mark Watney fait pousser des pommes de terre dans ses propres déjections et « science » sa survie jour après jour. L'humour et la débrouille scientifique ; attention, ça donne des envies de potager.
 - [ ] **Le Labyrinthe (L'Épreuve)** · James Dashner · Thomas se réveille sans souvenirs au milieu d'un groupe d'adolescents, enfermé derrière les murs d'un labyrinthe qui change chaque nuit. Entraide, pièges et fuite ; pour prolonger Hunger Games et Divergente. La survie reste violente, avec des morts parmi les jeunes personnages.
 - [ ] **Legend** · Marie Lu · June, prodige de l'armée, traque Day, jeune fugitif accusé d'avoir tué son frère ; leur rencontre met à l'épreuve ce qu'ils croient savoir de leur pays. Une dystopie où l'enquête et la rébellion avancent avec l'histoire d'amour.
+- [ ] **Skyward (Vers les étoiles)** · Brandon Sanderson (4 romans principaux) · Spensa rêve de piloter pour sauver les siens ; la découverte d'un vaisseau à l'IA bavarde change le cours de sa vie. Des combats spatiaux et des secrets à déchiffrer.
 
 ## Phase 4 · Les classiques qui n'ont pas vieilli
 
@@ -44,7 +48,6 @@ excerpt: "De Niourk à Dune : un parcours SF et fantasy pour un bon lecteur de 1
 - [ ] **Le Monde perdu** · Arthur Conan Doyle · L'irascible professeur Challenger guide une expédition vers un plateau sud-américain où le temps s'est arrêté au jurassique. Dinosaures garantis.
 - [ ] **La Guerre du feu** · J.-H. Rosny aîné · La horde des Oulhamr a perdu le feu ; trois hommes partent le reconquérir parmi les fauves, les mammouths et les tribus ennemies. La préhistoire épique.
 - [ ] **Oms en série** · Stefan Wul · Sur Ygam, les hommes sont les animaux de compagnie des Draags géants, jusqu'à ce qu'un Om savant s'échappe et organise les siens. Le film La Planète sauvage en bonus après lecture.
-- [ ] **Chroniques martiennes** · Ray Bradbury · Les hommes débarquent sur Mars avec leurs rêves et leurs ravages ; Mars comme miroir poétique et mélancolique de l'Amérique. Des nouvelles à picorer.
 - [ ] **Fahrenheit 451** · Ray Bradbury · Le pompier Montag brûle les livres pour le compte de l'État, jusqu'au jour où il en ouvre un. Court et inoubliable.
 
 ## Phase 5 · Les premiers grands romans
@@ -54,7 +57,6 @@ excerpt: "De Niourk à Dune : un parcours SF et fantasy pour un bon lecteur de 1
 - [ ] **Ravage** puis [ ] **La Nuit des temps** · René Barjavel · L'électricité disparaît d'un coup et Paris meurt de soif ; puis, sous l'Antarctique, une sphère vieille de 900 000 ans révèle Éléa, endormie, dont le monde entier écoute l'histoire. L'effondrement, puis la plus belle histoire d'amour de la SF française.
 - [ ] **Le Guide du voyageur galactique (H2G2)** · Douglas Adams (5 tomes + le 6e) · La Terre est détruite pour faire passer une rocade ; Arthur Dent, en robe de chambre, découvre l'auto-stop galactique et la réponse « 42 ». L'humour absurde absolu ; qui rit à la page 10 rira jusqu'au bout.
 - [ ] **Une porte sur l'été** · Robert A. Heinlein · Trahi, congelé et spolié, un inventeur remonte le temps pour tout reconstruire, avec son chat. Voyage temporel et vengeance douce ; le Heinlein le plus attachant.
-- [ ] **Demain les chiens** · Clifford D. Simak · Autour du feu, les chiens se racontent la légende d'une espèce disparue appelée l'Homme, qui leur a légué la Terre. Huit contes d'une douceur déchirante.
 - [ ] **Ready Player One** · Ernest Cline · Dans l'OASIS, refuge virtuel d'un monde épuisé, la chasse aux easter eggs laissée par le fondateur vaut une fortune, et Wade compte bien la gagner. Chasse au trésor et nostalgie geek des années 80.
 
 ## Phase 6 · La fantasy en parallèle
@@ -99,5 +101,8 @@ excerpt: "De Niourk à Dune : un parcours SF et fantasy pour un bon lecteur de 1
 - [ ] **Fondation** · Isaac Asimov · Hari Seldon a calculé la chute de l'Empire galactique et fondé une colonie de savants pour abréger la barbarie à venir. Quand les idées passionneront autant que l'action.
 - [ ] **Je suis une légende** · Richard Matheson · Robert Neville, seul survivant d'une pandémie vampirique, barricade ses nuits, jusqu'au retournement final qui donne son sens au titre. Sombre et excellent ; rien ne presse.
 - [ ] **Le Problème à trois corps** · Liu Cixin · Depuis la Révolution culturelle, un signal est parti vers les étoiles ; la réponse engagera l'humanité entière. Le grand frisson cosmique, à partager en famille.
+- [ ] **Absolu** · Margot Dessenne (trilogie) · De jeunes recrues franchissent le Mur pour affronter une créature née de la science humaine. À essayer après Hunger Games et Divergente, plutôt à partir de 13 ans en raison de la violence.
+- [ ] **Intuition Nexus** · Mélody Gornet · Quatre jeunes gamers mettent au point un jeu capable de matérialiser les peurs de chacun ; des inconnus convoitent le programme. Une enquête sur le pouvoir de la réalité virtuelle, à envisager à 13 ans.
+- [ ] **Oxcean** · Nicolas Michel · Floée, une adolescente mutante adaptée au milieu aquatique, affronte d'autres candidats pour rejoindre une cité sous-marine. Aventure, écologie radicale et manipulation ; une lecture plus longue à garder pour 13-14 ans.
 
 *Règle d'or : si un livre cale, on passe au suivant sans culpabiliser, on y reviendra. Et le plus efficace pour donner envie reste de lire le même livre en même temps, pour pouvoir en parler à table.*

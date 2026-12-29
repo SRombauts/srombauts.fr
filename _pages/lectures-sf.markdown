@@ -8,11 +8,11 @@ toc_sticky: true
 excerpt: "Romans, cycles et recueils de SF et fantasy disponibles en français, avec trois parcours de lecture guidés."
 ---
 
-*English readers: this page is in French. It lists the French editions of over 350 science fiction classics, with three guided reading paths. The story behind it is in [this post](/2026/07/10/a-science-fiction-reading-list/).*
+*English readers: this page is in French. It lists over 400 works of science fiction and fantasy available in French, with three guided reading paths. The story behind it is in [this post](/2026/07/10/a-science-fiction-reading-list/).*
 
-Cette page rassemble 409 romans, cycles et recueils de nouvelles de science-fiction, plus un peu de fantasy de frontière et quelques incontournables du genre voisin ; la liste est née avec 330 entrées et **compte désormais 409 œuvres**, continue de grandir au fil des découvertes. Toutes les œuvres sont disponibles en français, mais certains cycles ne sont pas intégralement traduits. La sélection s'appuie sur les grands prix (Hugo, Nebula, Locus, Arthur C. Clarke, Grand Prix de l'Imaginaire…), sur la critique et sur deux plébiscites de lecteurs : le classement [SF-Fantasy : les mieux notés de Babelio](https://www.babelio.com/liste/12944/SF-Fantasy-les-mieux-notes) et le [sondage NPR de 2011](https://www.npr.org/2011/08/11/139085843/your-picks-top-100-science-fiction-fantasy-books).
+Cette page rassemble **425 œuvres** : romans, cycles et recueils de nouvelles de science-fiction, ainsi qu'un peu de fantasy. Née avec 330 entrées, la liste continue de grandir au fil des découvertes. Toutes les œuvres sont disponibles en français, mais certains cycles ne sont pas intégralement traduits. La sélection s'appuie sur les grands prix (Hugo, Nebula, Locus, Arthur C. Clarke, [Grand Prix de l'Imaginaire](https://gpi.noosfere.org/), [Utopiales](https://www.utopiales.org/), Rosny aîné…), sur la critique (dont les bilans annuels de [L'Épaule d'Orion](https://lepauledorion.com/)) et sur deux plébiscites de lecteurs : le classement [SF-Fantasy : les mieux notés de Babelio](https://www.babelio.com/liste/12944/SF-Fantasy-les-mieux-notes) et le [sondage NPR de 2011](https://www.npr.org/2011/08/11/139085843/your-picks-top-100-science-fiction-fantasy-books).
 
-Chaque entrée donne l'auteur, la date, le thème et un résumé en une ligne. Les cycles et séries comptent pour une seule entrée, avec le nombre de tomes indiqué. Le symbole 🚪 signale une porte d'entrée : une œuvre accessible, idéale pour un adolescent ou pour découvrir le genre. Le marqueur 🎬 signale une adaptation marquante au cinéma ou en série TV.
+Chaque entrée donne l'auteur, la date de parution originale (ou de l'édition indiquée), le thème et un résumé en une ligne. Les cycles et séries comptent généralement pour une seule entrée, avec le nombre de tomes indiqué ; quelques romans sont présentés séparément. Le symbole 🚪 signale une porte d'entrée : une œuvre accessible, idéale pour un adolescent ou pour découvrir le genre. Le marqueur 🎬 signale une adaptation marquante au cinéma ou en série TV.
 
 Par où commencer ? C'est le rôle des trois parcours ci-dessous, chacun sur sa propre page. Le premier s'adresse à un adulte qui a beaucoup lu autrefois et veut s'y remettre ; le deuxième à un bon lecteur de 12 ans ; le troisième à une lectrice de 13 ans que la romance attire d'abord. La liste complète suit, par grandes périodes.
 
@@ -42,7 +42,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Vingt mille lieues sous les mers** · Jules Verne (1870) · *aventure sous-marine* · Prisonniers du Nautilus, trois naufragés découvrent les océans et l'énigmatique capitaine Nemo, génie en guerre contre le monde. 🚪 🎬
 - **L'Île mystérieuse** · Jules Verne (1875) · *robinsonnade scientifique* · Cinq évadés en ballon recréent la civilisation sur une île déserte qu'une présence invisible semble protéger. 🚪
 - **L'Ève future** · Villiers de l'Isle-Adam (1886) · *androïde romantique* · Un Edison fictif construit pour un lord désespéré la réplique idéale de la femme qu'il aime ; naissance de l'« andréide » en littérature.
-- **Les Xipéhuz** · J.-H. Rosny aîné (1888, nouvelle) · *premier contact radical* · Mille ans avant Babylone, les nomades affrontent des formes géométriques vivantes, intelligences absolument étrangères à l'homme.
+- **Les Xipéhuz** · J.-H. Rosny aîné (1887, nouvelle) · *premier contact radical* · Mille ans avant Babylone, les nomades affrontent des formes géométriques vivantes, intelligences absolument étrangères à l'homme.
 - **La Machine à explorer le temps** · H.G. Wells (1895) · *voyage temporel social* · En l'an 802 701, l'humanité s'est scindée en Eloïs oisifs et Morlocks souterrains ; la lutte des classes projetée dans le temps profond. 🚪 🎬
 - **L'Île du docteur Moreau** · H.G. Wells (1896) · *manipulation du vivant* · Sur une île isolée, un chirurgien démiurge transforme des bêtes en presque-hommes ; la loi de Moreau tient à un fil. 🎬
 - **L'Homme invisible** · H.G. Wells (1897) · *science sans conscience* · Griffin a réussi à se rendre invisible, mais pas à revenir en arrière ; l'invisibilité le mène droit à la folie meurtrière. 🎬
@@ -55,11 +55,11 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **La Guerre du feu** · J.-H. Rosny aîné (1911) · *préhistoire épique* · La horde des Oulhamr a perdu le feu ; trois hommes partent le reconquérir parmi les fauves, les mammouths et les tribus ennemies. 🚪 🎬
 - **Le Monde perdu** · Arthur Conan Doyle (1912) · *dinosaures survivants* · L'irascible professeur Challenger guide une expédition vers un plateau sud-américain où le temps s'est arrêté au jurassique. 🚪 🎬
 - **La Peste écarlate** · Jack London (1912) · *effondrement raconté* · Soixante ans après la pandémie de 2013, l'un des derniers témoins de l'ancien monde raconte la chute à ses petits-fils redevenus sauvages ; le post-apo fondateur, bref et saisissant. 🚪
-- **Nous** · Evgueni Zamiatine (1920) · *dystopie mathématique* · Dans l'État Unique aux murs de verre, le constructeur D-503 tient un journal ; jusqu'à ce que l'amour le rende « malade » d'une âme. La matrice de 1984.
+- **Nous** · Evgueni Zamiatine (écrit en 1920, publié en 1924) · *dystopie mathématique* · Dans l'État Unique aux murs de verre, le constructeur D-503 tient un journal ; jusqu'à ce que l'amour le rende « malade » d'une âme. La matrice de 1984.
 - **Le Meilleur des mondes** · Aldous Huxley (1932) · *servitude par le plaisir* · Bébés en bouteilles, castes conditionnées et soma pour tous : une dystopie où personne ne veut se révolter, et c'est bien le pire. 🚪
 - **Quinzinzinzili** · Régis Messac (1935) · *post-apo féroce* · Seul adulte survivant d'une guerre chimique, un précepteur regarde une bande d'enfants réinventer la superstition ; la dystopie française oubliée puis redécouverte.
 - **Les Montagnes hallucinées** · H.P. Lovecraft (1936) · *horreur cosmique* · Une expédition antarctique exhume une cité pré-humaine et l'histoire des Choses très anciennes qui l'ont bâtie ; frontière SF/horreur.
-- **La Guerre des salamandres** · Karel Čapek (1936) · *satire de l'exploitation* · L'humanité découvre, exploite puis arme des salamandres intelligentes ; qui finissent par réclamer la place ; par l'inventeur du mot « robot ».
+- **La Guerre des salamandres** · Karel Čapek (1936) · *satire de l'exploitation* · L'humanité découvre, exploite puis arme des salamandres intelligentes, qui finissent par réclamer la place ; par l'auteur de R.U.R., qui a popularisé le mot « robot ».
 - **Créateur d'étoiles** · Olaf Stapledon (1937) · *cosmogonie* · Un esprit désincarné parcourt l'histoire entière des civilisations galactiques jusqu'à rencontrer leur créateur ; le plus grand vertige du genre, moins un roman qu'une vision.
 - **La Chose (Who Goes There?)** · John W. Campbell (1938, novella) · *huis clos et imposture* · Une base antarctique dégèle une créature capable d'imiter parfaitement toute forme de vie ; qui est encore humain ? Derrière *The Thing* de Carpenter (1982), sommet du genre. 🎬
 
@@ -74,7 +74,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ---
 
-## II. L'âge d'or (1940-1966) · 46 œuvres
+## II. L'âge d'or (1940-1966) · 47 œuvres
 
 ### Robots, empires galactiques et space opera
 
@@ -103,11 +103,12 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Demain les chiens** · Clifford D. Simak (1952, nouvelles) · *légende posthume* · Autour du feu, les chiens se racontent la légende d'une espèce disparue appelée l'Homme ; huit contes d'une douceur déchirante. 🚪
 - **Au carrefour des étoiles** · Clifford D. Simak (1963) · *SF pastorale* · Enoch Wallace, vétéran de la guerre de Sécession, tient une gare intergalactique secrète dans sa ferme du Wisconsin ; prix Hugo, l'humanisme fait roman.
 - **Le Jour des Triffides** · John Wyndham (1951) · *catastrophe végétale* · Une pluie de météores rend l'humanité aveugle, et les plantes carnivores mobiles n'attendaient que ça ; le modèle du « cosy catastrophe » anglais. 🚪
+- **Le Monde vert** · Brian Aldiss (1962) · *Terre végétale* · Sous un soleil gonflé, un banian unique couvre un hémisphère et l'humanité, redevenue minuscule, y grimpe pour survivre ; prix Hugo 1962 pour la série de nouvelles à l'origine du roman.
 - **Je suis une légende** · Richard Matheson (1954) · *dernier homme* · Robert Neville, seul survivant d'une pandémie vampirique, barricade ses nuits ; jusqu'au retournement final qui donne son sens au titre. 🚪 🎬
-- **L'Invasion des profanateurs** · Jack Finney (1955) · *paranoïa et conformisme* · À Santa Mira, les proches ne sont plus tout à fait eux-mêmes : des cosses venues de l'espace les remplacent pendant leur sommeil. Quatre adaptations, dont les classiques de Don Siegel (1956) et Philip Kaufman (1978). 🎬
-- **La Mouche** · George Langelaan (1957, nouvelle) · *téléportation et hubris* · Un chercheur teste son télétransporteur sur lui-même ; une mouche est entrée dans la cabine avec lui. La nouvelle française derrière les films de Kurt Neumann (1958) et de Cronenberg (1986) ; se lit en vingt minutes. 🎬
+- **L'Invasion des profanateurs** · Jack Finney (1955) · *paranoïa et conformisme* · À Mill Valley, les proches ne sont plus tout à fait eux-mêmes : des cosses venues de l'espace les remplacent pendant leur sommeil. Quatre adaptations, dont les classiques de Don Siegel (1956) et Philip Kaufman (1978). 🎬
+- **Nouvelles de l'anti-monde (La Mouche)** · George Langelaan (1962, recueil) · *temps, espace et fantastique* · Treize nouvelles explorent les failles de la réalité et les dangers de la science, dont La Mouche (1957), où une expérience de téléportation tourne au cauchemar ; adaptée par Kurt Neumann et David Cronenberg. 🎬
 - **Simulacron 3** · Daniel F. Galouye (1964) · *réalité simulée* · Un chercheur découvre que le monde virtuel qu'il a créé à des fins d'études de marché… ressemble trop au sien. *Matrix* trente ans avant l'heure ; adapté par Fassbinder (*Le Monde sur le fil*, 1973) puis dans *Passé virtuel* (1999). 🎬
-- **L'Homme qui rétrécit** · Richard Matheson (1956) · *angoisse métaphysique* · Contaminé par un nuage radioactif, Scott Carey perd un centimètre par semaine ; l'infiniment petit comme odyssée intérieure. 🎬
+- **L'Homme qui rétrécit** · Richard Matheson (1956) · *angoisse métaphysique* · Après une exposition à des produits chimiques et à des radiations, Scott Carey rétrécit de jour en jour ; l'infiniment petit comme odyssée intérieure. 🎬
 - **Planète à gogos** · Frederik Pohl & C.M. Kornbluth (1953) · *satire publicitaire* · Un publicitaire star doit vendre la colonisation de Vénus, enfer inhabitable ; la pub au pouvoir, toujours d'actualité.
 - **La Terre demeure** · George R. Stewart (1949) · *effondrement lent* · Après la pandémie, Ish regarde la civilisation s'effacer génération après génération ; le post-apocalyptique fondateur, contemplatif et juste.
 - **Le Dernier Rivage** · Nevil Shute (1957) · *apocalypse nucléaire* · En Australie, derniers mois de l'humanité avant l'arrivée des retombées ; pas de héros, juste la dignité face à l'inéluctable. 🎬
@@ -118,14 +119,14 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ### Mutants, télépathes et humanité transformée
 
-- **Le Voyageur imprudent** · René Barjavel (1944) · *paradoxe temporel* · Pierre Saint-Menoux explore le temps et commet l'irréparable ; le paradoxe du grand-père formulé pour la première fois. 🚪
+- **Le Voyageur imprudent** · René Barjavel (1944) · *paradoxe temporel* · Pierre Saint-Menoux explore le temps et commet l'irréparable ; une formulation marquante du paradoxe du grand-père. 🚪
 - **Cristal qui songe** · Theodore Sturgeon (1950) · *enfance et marginalité* · Horty, enfant martyr enfui dans un cirque, grandit auprès des cristaux rêveurs ; vengeance et métamorphose par le plus grand styliste du genre. 🚪
 - **Les Plus qu'humains** · Theodore Sturgeon (1953) · *gestalt humaine* · Six marginaux ; idiot, jumelles, mongolien, bébé ; fusionnent en un organisme mental unique ; que faire d'un dieu sans morale ?
 - **Mission gravité** · Hal Clement (1954) · *hard SF planétaire* · Sur Mesklin, où la gravité varie de 3 à 700 g, le marchand centipède Barlennan négocie avec les humains la récupération d'une sonde ; la référence de la SF « dure ».
 - **Niourk** · Stefan Wul (1957) · *post-apo initiatique* · Sur une Terre redevenue sauvage, l'enfant noir rejeté par sa tribu marche vers la cité interdite des dieux ; les ruines de New York. 🚪
 - **Oms en série** · Stefan Wul (1957) · *humanité domestiquée* · Sur Ygam, les hommes sont les animaux de compagnie des Draags géants, jusqu'à ce qu'un Om savant s'échappe ; adapté en film (La Planète sauvage). 🚪 🎬
 - **La Patrouille du temps** · Poul Anderson (cycle, 1955-1995, nouvelles, intégrale) · *police temporelle* · Manse Everard répare les accrocs de l'Histoire sans jamais pouvoir sauver ce qu'il aime ; le classique de l'uchronie contrôlée.
-- **Le Gambit des étoiles** · Gérard Klein (1958) · *stratégie cosmique* · Jerg Algan, joueur d'échecs recruté de force, découvre que la galaxie elle-même est un plateau de jeu ; le premier grand Klein.
+- **Le Gambit des étoiles** · Gérard Klein (1958) · *stratégie cosmique* · Jerg Algan, recruté contre son gré pour un voyage spatial, découvre que la galaxie elle-même est un plateau de jeu ; le premier grand Klein.
 - **Des fleurs pour Algernon** · Daniel Keyes (1959/1966) · *intelligence éphémère* · Opéré comme la souris Algernon, le simple d'esprit Charlie Gordon devient génie, puis voit venir la régression ; journal bouleversant, Hugo et Nebula. 🚪 🎬
 
 ### Fantasy fondatrice et frontière
@@ -136,18 +137,18 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 ---
 
-## III. New Wave et renouveau (1965-1980) · 76 œuvres
+## III. New Wave et renouveau (1965-1980) · 75 œuvres
 
 ### Planet opera et space opera
 
 - **Dune** · Frank Herbert (cycle, 1965-1985, 6 tomes) · *écologie, religion et pouvoir* · Sur Arrakis, seule source de l'épice, Paul Atreides devient le messie des Fremen ; le monument du genre, prix Hugo et Nebula. 🚪 🎬
 - **Seigneur de lumière** · Roger Zelazny (1967) · *dieux technologiques* · Sur une planète colonisée, l'équipage originel s'est fait panthéon hindou ; Sam, rebelle, ressuscite le bouddhisme comme arme ; prix Hugo, flamboyant.
 - **Le Cycle des Princes d'Ambre** · Roger Zelazny (1970-1991, 10 tomes) · *mondes-reflets* · Corwin, amnésique sur Terre, redécouvre qu'il est prince d'Ambre, la seule vraie réalité dont tout le reste n'est qu'ombre ; frontière SF/fantasy. 🚪
-- **La Main gauche de la nuit** · Ursula K. Le Guin (1969) · *genre et altérité* · L'envoyé Genly Ai négocie avec la planète Gethen, dont les habitants n'ont de sexe que quelques jours par mois ; prix Hugo et Nebula, un sommet d'intelligence.
+- **La Main gauche de la nuit** · Ursula K. Le Guin (1969) · *genre et altérité* · L'envoyé Genly Ai négocie avec la planète Gethen, dont les habitants sont sexuellement indifférenciés hors de leur période de kemmer ; prix Hugo et Nebula, un sommet d'intelligence.
 - **Les Dépossédés** · Ursula K. Le Guin (1974) · *utopie anarchiste* · Le physicien Shevek quitte sa lune anarchiste pour la planète capitaliste d'en face ; deux mondes imparfaits en miroir ; prix Hugo et Nebula.
 - **Terremer** · Ursula K. Le Guin (cycle, 1968-2001, 6 tomes) · *magie des noms* · Ged, gamin doué et orgueilleux, lâche une ombre sur le monde et passera sa vie à la rattraper ; la fantasy la plus sage qui soit. 🚪
 - **2001, l'odyssée de l'espace** · Arthur C. Clarke (1968 ; cycle des Odyssées, 4 tomes) · *évolution guidée* · Du monolithe des origines à l'Enfant des étoiles, en passant par HAL 9000 ; écrit avec le film de Kubrick, prolongé sur trois suites. 🚪 🎬
-- **Rendez-vous avec Rama** · Arthur C. Clarke (1973 ; cycle de 4 tomes) · *artefact énigmatique* · Un cylindre de cinquante kilomètres traverse le système solaire ; l'humanité a quelques semaines pour l'explorer ; prix Hugo et Nebula. 🚪
+- **Rendez-vous avec Rama** · Arthur C. Clarke (1973 ; cycle de 4 romans dont les 3 suites cosignées avec Gentry Lee) · *artefact énigmatique* · Un cylindre de cinquante kilomètres traverse le système solaire ; l'humanité a quelques semaines pour l'explorer ; prix Hugo et Nebula. 🚪
 - **Les Fontaines du paradis** · Arthur C. Clarke (1979) · *ascenseur spatial* · L'ingénieur Morgan veut ancrer un câble entre la Terre et l'orbite, sur la montagne sacrée d'un monastère millénaire ; prix Hugo et Nebula.
 - **Les Dieux eux-mêmes** · Isaac Asimov (1972) · *énergie et aveuglement* · La Pompe à électrons offre l'énergie gratuite en pompant un univers parallèle ; au risque de faire exploser le Soleil ; ses aliens trisexués sont inoubliables ; Hugo et Nebula.
 - **L'Homme bicentenaire** · Isaac Asimov (1976, nouvelles) · *robot qui veut être homme* · Andrew, robot domestique, conquiert sur deux siècles la créativité, la liberté puis la mortalité ; Hugo et Nebula pour la nouvelle-titre.
@@ -167,7 +168,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 
 - **Le Maître du Haut Château** · Philip K. Dick (1962) · *uchronie* · L'Axe a gagné : Japon et Reich se partagent l'Amérique, où circule un roman interdit décrivant notre monde ; prix Hugo, l'uchronie de référence. 🎬
 - **Le Dieu venu du Centaure** · Philip K. Dick (1965) · *drogues gigognes* · Colons martiens désespérés, deux drogues rivales et l'inquiétant Palmer Eldritch aux trois stigmates : la réalité ne s'en remettra pas.
-- **Les androïdes rêvent-ils de moutons électriques ?** · Philip K. Dick (1966) · *empathie et simulacre* · Le chasseur de primes Deckard « retire » des androïdes de plus en plus humains ; à l'origine de Blade Runner. 🚪 🎬
+- **Les androïdes rêvent-ils de moutons électriques ?** · Philip K. Dick (1968) · *empathie et simulacre* · Le chasseur de primes Deckard « retire » des androïdes de plus en plus humains ; à l'origine de Blade Runner. 🚪 🎬
 - **Ubik** · Philip K. Dick (1969) · *réalité en décomposition* · Après un attentat, le monde de Joe Chip régresse dans le temps et ses collègues meurent un à un ; seul recours : Ubik, en bombe aérosol. Son chef-d'œuvre. 🚪
 - **Coulez mes larmes, dit le policier** · Philip K. Dick (1974) · *identité effacée* · Une star de la télévision se réveille dans un monde où elle n'a jamais existé ; prix John W. Campbell Memorial.
 - **Substance Mort** · Philip K. Dick (1977) · *drogue et dissolution* · L'agent infiltré Fred surveille le dealer Bob Arctor sans plus savoir qu'il est les deux ; le livre le plus intime de Dick, drôle et déchirant. 🎬
@@ -190,7 +191,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Abattoir 5** · Kurt Vonnegut (1969) · *guerre en dérision* · Billy Pilgrim, « décollé du temps », revit en boucle Dresde, sa vie d'opticien et son zoo tralfamadorien ; c'est la vie.
 - **Un bonheur insoutenable** · Ira Levin (1970) · *bienveillance totalitaire* · UniOrd gère l'humanité à coups de traitements mensuels ; Copeau découvre que le bonheur obligatoire se paie de tout le reste. 🚪
 - **Les Monades urbaines** · Robert Silverberg (1971) · *densité urbaine* · Dans des tours de mille étages, 75 milliards d'humains vivent sans tabous ni portes fermées ; le malheur y est un crime.
-- **L'Oreille interne** · Robert Silverberg (1972) · *don déclinant* · Le télépathe David Selig perd son pouvoir comme on perd l'ouïe ; la SF comme roman de la perte ; prix Nebula.
+- **L'Oreille interne** · Robert Silverberg (1972) · *don déclinant* · Le télépathe David Selig perd son pouvoir comme on perd l'ouïe ; la SF comme roman de la perte ; finaliste du Nebula.
 - **Camp de concentration** · Thomas Disch (1968) · *intelligence forcée* · Des prisonniers politiques reçoivent une drogue qui rend génial puis tue ; journal d'un poète cobaye, New Wave à vif.
 - **Le Monde inverti** · Christopher Priest (1974) · *perception faussée* · La ville d'Hyperborée rampe sur des rails vers un « optimum » qui recule toujours ; derrière elle, l'espace se déforme ; un des concepts les plus originaux du genre.
 - **Hier, les oiseaux** · Kate Wilhelm (1976) · *clonage et déclin* · Une famille survit à l'effondrement en se clonant, mais les copies perdent ce qui fait l'individu ; prix Hugo, élégiaque.
@@ -202,7 +203,6 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Le Monde englouti** · J.G. Ballard (1962) · *catastrophe intérieure* · Sous un soleil dément, Londres noyée redevient lagune triasique et le biologiste Kerans descend, fasciné, vers son propre passé reptilien.
 - **Crash !** · J.G. Ballard (1973) · *technologie et désir* · Autour de Vaughan, prophète balafré, une secte érotise l'accident de voiture ; radical, dérangeant, inclassable. 🎬
 - **I.G.H.** · J.G. Ballard (1975) · *jungle verticale* · Une tour de standing coupe tout lien avec l'extérieur et régresse étage par étage vers la tribu ; la violence sociale à l'état pur.
-- **Le Monde vert** · Brian Aldiss (1962) · *Terre végétale* · Sous un soleil gonflé, un banian unique couvre un hémisphère et l'humanité, redevenue minuscule, y grimpe pour survivre ; prix Hugo.
 - **Persistance de la vision** · John Varley (1978, nouvelles) · *corps modifiables* · Les Huit Mondes du clonage et des sexes interchangeables, et la communauté aveugle et sourde de la nouvelle-titre ; Hugo et Nebula.
 - **Titan** · John Varley (trilogie de Gaïa, 1979-1984, 3 tomes) · *monde-anneau vivant* · Un satellite artificiel de Saturne se révèle être une créature consciente et démiurge ; l'exploration en délire contrôlé.
 - **Par-delà les murs du monde** · James Tiptree Jr. (1978) · *identité minée* · Télépathie, espionnage et corps étrangers par Alice Sheldon, qui écrivit dix ans sous masque masculin sans être démasquée.
@@ -245,23 +245,23 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Le Samouraï virtuel (Snow Crash)** · Neal Stephenson (1992) · *métavers* · Hiro Protagonist, livreur de pizzas et hacker d'élite, affronte un virus qui plante les cerveaux dans le Métavers qu'il a inventé ; ironie totale. 🚪
 - **L'Âge de diamant** · Neal Stephenson (1995) · *nanotechnologies* · Un manuel interactif volé éduque en secret une petite fille des bas-fonds ; l'éducation comme arme subversive ; prix Hugo.
 - **Cryptonomicon** · Neal Stephenson (1999, 3 vol. fr) · *cryptographie* · Des briseurs de codes de 1942 aux startuppers du data haven, deux générations autour d'un trésor chiffré ; borderline SF, totalement Stephenson.
-- **La Cité des permutants** · Greg Egan (1994) · *conscience simulée* · Des copies numériques de milliardaires s'offrent un univers auto-cohérent où survivre à la fin du monde réel ; la hard SF la plus radicale.
+- **La Cité des permutants** · Greg Egan (1994) · *conscience simulée* · Paul Durham, qui expérimente sur ses propres copies numériques, cherche à créer un univers virtuel capable d'exister sans support matériel ; la hard SF la plus radicale.
 - **Diaspora** · Greg Egan (1997) · *posthumanité intégrale* · Quand une catastrophe cosmique menace, les consciences numériques de la polis Konishi partent explorer les dimensions supérieures ; Egan sans filet.
 - **Axiomatique** · Greg Egan (1995, nouvelles) · *implants et identité* · Que reste-t-il de « moi » quand un implant peut réécrire mes convictions ? Dix-huit expériences de pensée en fiction.
 
 ### Nouveau space opera
 
-- **La Stratégie Ender** · Orson Scott Card (cycle, 1985-1996, 4 tomes + suites) · *enfant stratège* · À l'École de Guerre, Ender Wiggin gagne tous les jeux ; le dernier n'en était pas un ; Hugo et Nebula. 🚪
-- **La Voix des morts** · Orson Scott Card (1986) · *expiation* · Trois mille ans après son crime, Ender parle pour les morts sur une planète où une nouvelle espèce tue ; supérieur à Ender ; Hugo et Nebula.
-- **La Saga de l'Ombre** · Orson Scott Card (1999-2005, 4 tomes) · *revers géopolitique* · La bataille finale revue par Bean, le surdoué de l'ombre, puis la Terre d'après.
+- **La Stratégie Ender** · Orson Scott Card (1985, t. 1 du cycle d'Ender) · *enfant stratège* · À l'École de Guerre, Ender Wiggin apprend à diriger les forces humaines face à une menace extraterrestre, mais ignore ce que ses instructeurs lui cachent ; Hugo et Nebula. 🚪
+- **La Voix des morts** · Orson Scott Card (1986, t. 2 du cycle d'Ender) · *expiation* · Trois mille ans après les événements de La Stratégie Ender, Ender parle pour les morts sur une planète où une nouvelle espèce tue ; supérieur à Ender ; Hugo et Nebula.
+- **La Saga de l'Ombre** · Orson Scott Card (1999-2021, 6 romans, dont 5 traduits) · *revers géopolitique* · La bataille finale revue par Bean, le surdoué de l'ombre, puis la Terre d'après.
 - **Hypérion** · Dan Simmons (Cantos d'Hypérion, 1989-1997, 4 tomes) · *pèlerinage et Titan* · Sept pèlerins racontent pourquoi ils marchent vers le Gritche, créature qui exauce un vœu et tue les autres ; les Contes de Canterbury dans l'espace ; prix Hugo. 🚪
-- **Le Cycle de la Culture** · Iain M. Banks (1987-2012, 10 tomes) · *utopie post-pénurie* · La Culture, anarchie d'abondance pilotée par des IA facétieuses, fait ses basses œuvres aux frontières ; le space opera réinventé.
+- **Le Cycle de la Culture** · Iain M. Banks (1987-2012, 9 romans et 1 recueil) · *utopie post-pénurie* · La Culture, anarchie d'abondance pilotée par des IA facétieuses, fait ses basses œuvres aux frontières ; le space opera réinventé.
 - **Un feu sur l'abîme** · Vernor Vinge (1992) · *zones de pensée* · La galaxie est stratifiée : plus on monte, plus l'intelligence est possible ; une Puissance maligne s'éveille et deux enfants détiennent l'antidote ; prix Hugo.
 - **Au tréfonds du ciel** · Vernor Vinge (1999) · *commerce et esclavage mental* · Autour de l'étoile clignotante des Araignées, deux flottes humaines s'épient ; la « Concentration » transforme les esprits en outils ; prix Hugo.
 - **La Saga Vorkosigan** · Lois McMaster Bujold (1986-2018, ~16 tomes) · *héros inadapté* · Miles Vorkosigan, 1,45 m d'os fragiles et de génie manipulateur, se crée une flotte mercenaire par accident ; multi-Hugo, très accessible. 🚪
 - **Le Cycle de l'Élévation** · David Brin (1980-1998, 6 tomes) · *tutelle des espèces* · Dans une galaxie où chaque espèce doit son intelligence à un patron, l'humanité orpheline dérange ; dauphins astronautes inclus ; Hugo et Nebula.
 - **Éon** · Greg Bear (1985) · *artefact plus grand dedans* · L'astéroïde en approche contient sept chambres, une cité humaine du futur et un couloir infini ; la guerre froide en toile de fond.
-- **La Musique du sang** · Greg Bear (1985) · *biotech grise* · Un chercheur s'injecte ses lymphocytes intelligents ; l'Amérique entière va changer d'état de la matière ; prix Nebula.
+- **La Musique du sang** · Greg Bear (1985) · *biotech grise* · Un chercheur s'injecte ses lymphocytes intelligents ; l'Amérique entière va changer d'état de la matière ; Hugo et Nebula pour la nouvelle d'origine (1983), développée ici en roman.
 - **L'Aube de la nuit** · Peter F. Hamilton (1996-1999, 3 tomes/6 vol. fr) · *les morts reviennent* · L'ouverture d'une brèche rend les défunts capables de posséder les vivants, à l'échelle galactique ; le space opera-fleuve maximaliste.
 - **La Trilogie de Mars** · Kim Stanley Robinson (1992-1996, 3 tomes) · *terraformation politique* · Des Cent Premiers aux révolutions aréophanes, un siècle et demi pour faire de Mars un monde ; et une société ; Hugo et Nebula.
 - **Un paysage du temps** · Gregory Benford (1980) · *message au passé* · 1998 agonise et envoie par tachyons un avertissement à 1962 ; des physiciens crédibles, enfin ; prix Nebula.
@@ -284,11 +284,11 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **La Servante écarlate** · Margaret Atwood (1985) · *théocratie patriarcale* · Dans la République de Gilead, Defred n'existe que pour porter l'enfant de son Commandant ; devenue icône ; prix Clarke. 🚪 🎬
 - **Liens de sang (Kindred)** · Octavia E. Butler (1979) · *mémoire de l'esclavage* · Dana, écrivaine noire de 1976, est arrachée sans prévenir vers la plantation de son ancêtre blanc ; le voyage temporel le plus nécessaire.
 - **Xénogenèse** · Octavia E. Butler (trilogie, 1987-1989, 3 tomes, complet) · *hybridation imposée* · Les Oankali sauvent l'humanité irradiée au prix d'une fusion génétique non négociable ; consentement, altérité, survie.
-- **La Parabole du semeur** · Octavia E. Butler (1993) · *effondrement et espoir* · Dans la Californie qui brûle, Lauren Olamina, hyperempathe, invente une religion pour semer l'avenir ; d'une actualité brûlante.
+- **La Parabole du semeur** · Octavia E. Butler (diptyque des Paraboles, 1993-1998, 2 tomes) · *effondrement et espoir* · Dans la Californie qui brûle, Lauren Olamina, hyperempathe, invente une religion pour semer l'avenir ; d'une actualité brûlante.
 - **Enig Marcheur** · Russell Hoban (1980, fr 2012) · *langue d'après la chute* · Deux mille ans après l'apocalypse nucléaire, Enig raconte son errance dans un anglais dégénéré réinventé (le « parlénigm », tour de force de traduction) ; culte, exigeant, inoubliable.
 - **Les Fils de l'homme** · P.D. James (1992) · *stérilité et espérance* · Plus aucun enfant ne naît depuis vingt-cinq ans ; l'Angleterre vieillit sous un régime autoritaire quand une femme enceinte apparaît. Transfiguré par Cuarón (2006), mais le roman, plus intérieur, tient debout seul. 🎬
 - **Battle Royale** · Koushun Takami (1999) · *survie imposée* · Une classe de troisième est lâchée sur une île avec ordre de s'entretuer jusqu'au dernier ; satire féroce du contrôle social japonais, avant *Hunger Games*. Film culte de Fukasaku (2000). 🎬
-- **L'Une rêve, l'autre pas** · Nancy Kress (1991) · *transhumanisme* · Les enfants Sans-Sommeil surclassent l'humanité qui dort ; Leisha, née jumelle d'une Dormeuse, vit la fracture de l'intérieur ; Hugo et Nebula.
+- **L'Une rêve, l'autre pas** · Nancy Kress (1991, novella ; version longue de 1993 sans traduction française connue) · *transhumanisme* · Les enfants Sans-Sommeil surclassent l'humanité qui dort ; Leisha, née jumelle d'une Dormeuse, vit la fracture de l'intérieur ; Hugo et Nebula pour la novella d'origine.
 - **Des milliards de tapis de cheveux** · Andreas Eschbach (1995) · *artisanat cosmique* · Des générations de tisserands nouent des tapis de cheveux pour le palais de l'Empereur ; la vérité, découverte planète après planète, est stupéfiante ; GPI. 🚪
 
 ### Humour, aventure et portes d'entrée
@@ -313,8 +313,8 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Les Racines du mal** · Maurice G. Dantec (1995) · *tueurs en série et IA* · Une neuromatrice traque des tueurs que la police ne voit même pas ; polar cyberpunk français halluciné ; GPI.
 - **Babylon Babies** · Maurice G. Dantec (1999) · *chamanisme cyber* · Un mercenaire convoie de Sibérie une jeune femme schizophrène porteuse d'un secret post-humain ; adapté au cinéma.
 - **Les Peaux-Épaisses** · Laurent Genefort (1992) · *parias de l'espace* · Les Peaux-Épaisses, humains modifiés pour le vide, se révoltent contre leur statut d'outils ; premier grand Genefort.
-- **Les Futurs Mystères de Paris** · Roland C. Wagner (cycle, 1996-2010, 6 tomes) · *polar psychosphérique* · Tem, détective à l'aura d'invisibilité, enquête dans un Paris où la psychosphère matérialise les peurs ; drôle et tendre.
-- **La Compagnie des glaces** · G.-J. Arnaud (1980-2005, 62+ tomes) · *Terre gelée* · Sous un ciel voilé par l'explosion de la Lune, les compagnies ferroviaires règnent sur les glaces ; la saga populaire française du grand froid.
+- **Les Futurs Mystères de Paris** · Roland C. Wagner (cycle, 1996-2006, 9 romans) · *polar psychosphérique* · Tem, détective à l'aura d'invisibilité, enquête dans un Paris où la psychosphère matérialise les peurs ; drôle et tendre.
+- **La Compagnie des glaces** · G.-J. Arnaud (1980-2005, 62 tomes du cycle initial, 11 des Chroniques glaciaires et 24 de la Nouvelle Époque) · *Terre gelée* · Sous un ciel voilé par l'explosion de la Lune, les compagnies ferroviaires règnent sur les glaces ; la saga populaire française du grand froid.
 - **F.A.U.S.T.** · Serge Lehman (trilogie, 1996-1997, 3 tomes) · *super-États privés* · 2095 : les nations ont cédé aux méta-entreprises ; l'agent Chan Coray découvre le programme F.A.U.S.T. ; la SF politique française des années 90 ; GPI.
 - **Chroniques du Pays des Mères** · Élisabeth Vonarburg (1992) · *société post-masculine* · Dans un futur où les hommes se font rares, Lisbeï l'exploratrice questionne mythes et archives de Maerlande ; GPI, chef-d'œuvre québécois.
 - **Le Silence de la Cité** · Élisabeth Vonarburg (1981) · *fin d'un monde clos* · Élisa, élevée par les machines d'une Cité souterraine mourante, choisit de remonter vers les hommes ; GPI.
@@ -333,34 +333,34 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Stardust** · Neil Gaiman (1999) · *étoile tombée* · Tristran franchit le Mur pour rapporter une étoile filante à sa belle ; l'étoile est une jeune femme furieuse, et des sorcières la veulent aussi. Conte de fées pour adultes, film culte de Matthew Vaughn (2007). 🚪 🎬
 - **Les Lions d'Al-Rassan** · Guy Gavriel Kay (1995) · *fantasy historique* · Une Espagne mauresque à peine déguisée, deux héros de camps ennemis, une même femme ; la fantasy à son plus littéraire et poignant.
 - **Harry Potter** · J.K. Rowling (1997-2007, 7 tomes) · *école de sorciers* · L'orphelin du placard sous l'escalier découvre Poudlard et son destin ; le phénomène absolu, porte d'entrée de toute une génération. 🚪 🎬
-- **La Roue du temps** · Robert Jordan (1990-2013, 14 tomes) · *fantasy-fleuve* · Rand al'Thor apprend qu'il est le Dragon Réincarné, voué à sauver et briser le monde ; le monument américain, n°12 du sondage NPR. 🎬
+- **La Roue du temps** · Robert Jordan & Brandon Sanderson (1990-2013, 14 romans principaux) · *fantasy-fleuve* · Rand al'Thor apprend qu'il est le Dragon Réincarné, voué à sauver et briser le monde ; le monument américain, n°12 du sondage NPR. 🎬
 - **Le Trône de fer** · George R.R. Martin (1996-, 5 intégrales parues) · *fantasy politique* · L'été s'achève à Westeros ; les maisons s'entretuent pour un trône pendant que les morts marchent au nord ; personne n'est à l'abri, surtout pas les héros. 🎬
 - **L'Assassin royal** · Robin Hobb (1995-2017, 19 vol. fr) · *bâtard royal* · Fitz, bâtard au sang royal, est formé comme assassin du roi et lié en secret au loup Œil-de-Nuit ; la plus grande fresque intime de la fantasy ; complet.
 - **La Belgariade** · David Eddings (1982-1984, 5 tomes) · *quête initiatique* · Garion, garçon de ferme, suit son grand-père sorcier vers un destin écrit depuis sept mille ans ; l'archétype assumé et chaleureux de la quête. 🚪
 - **À la croisée des mondes** · Philip Pullman (1995-2000, 3 tomes) · *mondes parallèles* · Lyra et son dæmon poursuivent la Poussière à travers les univers, contre une Église qui mutile les enfants ; la fantasy la plus subversive du rayon jeunesse. 🚪 🎬
-- **Le Sorceleur (The Witcher)** · Andrzej Sapkowski (1990-2013, intégrale) · *chasseur de monstres* · Geralt de Riv tue les monstres que les contes enjolivent, dans un monde où l'humain est souvent pire ; la fantasy slave devenue mondiale. 🎬
+- **Le Sorceleur (The Witcher)** · Andrzej Sapkowski (1990-2024, saga et romans indépendants ; La Croisée des corbeaux, fr 2025) · *chasseur de monstres* · Geralt de Riv tue les monstres que les contes enjolivent, dans un monde où l'humain est souvent pire ; la fantasy slave devenue mondiale. 🎬
 
 ---
 
-## V. SF contemporaine (2000-aujourd'hui) · 132 œuvres
+## V. SF contemporaine (2000-aujourd'hui) · 146 œuvres
 
 ### Space opera contemporain
 
 - **Le Problème à trois corps** · Liu Cixin (trilogie, 2008-2010, 3 tomes) · *contact et forêt sombre* · Depuis la Révolution culturelle, un signal est parti vers Trisolaris ; la réponse engage quatre siècles de stratégie cosmique ; prix Hugo, phénomène mondial. 🚪 🎬
-- **L'Espace de la révélation** · Alastair Reynolds (cycle des Inhibiteurs, 2000-2007, 4 tomes traduits) · *archéologie galactique* · Pourquoi toutes les civilisations anciennes sont-elles mortes ? Dan Sylveste exhume la réponse que les Inhibiteurs protègent ; space opera gothique ; complet en français (The Prefect, non traduit, s'y rattache).
-- **La Maison des Soleils** · Alastair Reynolds (2008, 2 vol. fr) · *clones mémoriels* · Les mille clones d'Abigail Gentian se retrouvent tous les 200 000 ans pour partager leurs souvenirs ; jusqu'à l'embuscade ; six millions d'années d'exploration.
+- **L'Espace de la révélation** · Alastair Reynolds (cycle des Inhibiteurs, depuis 2000, 4 romans traduits dont La Cité du gouffre) · *archéologie galactique* · Pourquoi toutes les civilisations anciennes sont-elles mortes ? Dan Sylveste exhume la réponse que les Inhibiteurs protègent ; space opera gothique ; Inhibitor Phase (2021) reste inédit en français.
+- **La Maison des Soleils** · Alastair Reynolds (2008, première traduction fr 2024) · *clones mémoriels* · Les mille clones d'Abigail Gentian parcourent la galaxie depuis six millions d'années et se retrouvent tous les 200 000 ans pour partager leurs souvenirs, jusqu'à ce qu'une embuscade brise ce rituel ; GPI 2025 du roman étranger.
 - **Janus** · Alastair Reynolds (2005) · *lune fugitive* · Janus, lune de Saturne, quitte son orbite : c'était une machine ; le Rockhopper la poursuit vers l'inconnu.
 - **Éversion** · Alastair Reynolds (2022) · *huis clos gothique* · Le docteur Coade revit la même expédition dans des époques différentes, et chaque mort le rapproche de la vérité ; vertigineux.
 - **L'Étoile de Pandore** · Peter F. Hamilton (2004-2005, intégrale fr) · *enclos stellaire* · Une étoile disparaît derrière une barrière artificielle ; le Commonwealth des trains à trous de ver va voir, et libère l'ennemi absolu.
 - **Ilium / Olympos** · Dan Simmons (2003-2005, 2 tomes) · *Iliade rejouée* · Sur Mars, des post-humains devenus dieux grecs font rejouer la guerre de Troie sous l'œil d'un professeur ressuscité ; prix Locus.
 - **Lumière** · M. John Harrison (2002) · *space opera quantique* · Un tueur en série physicien, une pilote fusionnée à son vaisseau et un accro à la réalité virtuelle convergent vers le Tract de Kefahuchi ; le space opera littéraire.
 - **L'Éveil du Léviathan (The Expanse)** · James S.A. Corey (2011-2021, 9 tomes) · *guerre froide solaire* · Un transporteur de glace découvre le vaisseau fantôme qui mettra Terre, Mars et Ceinture au bord de la guerre ; adapté en série. 🚪 🎬
-- **Le Vieil Homme et la guerre** · John Scalzi (cycle, depuis 2005, 7 tomes traduits) · *SF militaire malicieuse* · À 75 ans, on peut s'engager : corps neuf, guerres stellaires, aller simple ; Heinlein revisité avec humour. 🚪
+- **Le Vieil Homme et la guerre** · John Scalzi (cycle, depuis 2005, 7 tomes traduits) · *SF militaire malicieuse* · À 75 ans, on peut s'engager : corps neuf, guerres stellaires, aller simple ; Heinlein revisité avec humour ; Hugo 2026 de la meilleure série. 🚪
 - **Les Chroniques du Radch (La Justice de l'ancillaire)** · Ann Leckie (trilogie, 2013-2015, 3 tomes) · *IA amputée* · Breq était un vaisseau aux mille corps ; il n'en reste qu'un, décidé à se venger du maître de l'empire. Une société où le féminin tient lieu de genre générique ; prix Hugo, Nebula et Arthur C. Clarke pour le premier tome.
 - **Un souvenir nommé empire** · Arkady Martine (Teixcalaan, 2019-2021, 2 tomes, complet) · *empire et mémoire* · L'ambassadrice Mahit arrive au cœur de l'empire avec l'implant défaillant de son prédécesseur assassiné ; 2× prix Hugo.
 - **L'Espace d'un an** · Becky Chambers (Voyageurs, 2014-2021, 4 tomes, complet) · *vaisseau-famille* · L'équipage bigarré du Voyageur creuse des tunnels spatiaux et apprend surtout à vivre ensemble ; le space opera qui fait du bien. 🚪
-- **Journal d'un AssaSynth** · Martha Wells (2017-2023, 7 tomes) · *robot introverti* · Un SecUnit qui a piraté son module de contrôle préférerait regarder ses séries plutôt que sauver ses humains ; il fait les deux ; Hugo et Nebula. 🚪 🎬
-- **Dans la toile du temps** · Adrian Tchaikovsky (2015, trilogie 3 tomes, complet) · *évolution arachnide* · Un virus d'élévation raté fait d'araignées les héritières d'une planète terraformée ; la dernière arche humaine approche ; prix Clarke.
+- **Journal d'un AssaSynth** · Martha Wells (2017-2026, 8 tomes ; en cours) · *robot introverti* · Un SecUnit qui a piraté son module de contrôle préférerait regarder ses séries plutôt que sauver ses humains ; il fait les deux ; Hugo et Nebula. 🚪 🎬
+- **Dans la toile du temps** · Adrian Tchaikovsky (2015-en cours, 4 romans parus, 3 traduits) · *évolution arachnide* · Un virus d'élévation raté fait d'araignées les héritières d'une planète terraformée ; la dernière arche humaine approche ; prix Clarke.
 - **Trop semblable à l'éclair** · Ada Palmer (Terra Ignota, 2016-2021, cycle complet) · *utopie du XXVe siècle* · Un monde sans nations ni genres affiché, gouverné par sept Ruches, raconté par un criminel repenti au style XVIIIe ; le cycle le plus ambitieux de la décennie.
 - **Vision aveugle** · Peter Watts (2006) · *conscience inutile* · L'équipage envoyé au contact de Rorschach comprend que l'intelligence n'a pas besoin de conscience ; et que c'est nous l'anomalie ; hard SF radicale.
 - **Accelerando** · Charles Stross (2005) · *Singularité en direct* · Manfred Macx, sa fille et son chat robot traversent l'émergence des IA et le démontage du système solaire ; dense et halluciné.
@@ -382,8 +382,8 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Rosewater** · Tade Thompson (trilogie, 2016-2019, 3 tomes, complet) · *invasion lente* · Autour d'un dôme extraterrestre posé au Nigeria, une ville prospère grâce aux guérisons miraculeuses ; Kaaro, télépathe réticent, sait qu'il ne faut pas s'en réjouir ; prix Clarke.
 - **La Tour de Babylone** · Ted Chiang (2002, nouvelles) · *rigueur et émotion* · Dont « L'histoire de ta vie » (le film Premier Contact) : apprendre une langue qui change le rapport au temps ; chaque nouvelle est un bijou. 🚪 🎬
 - **Expiration** · Ted Chiang (2019, nouvelles) · *libre arbitre et mémoire* · Un anatomiste robot dissèque son propre cerveau ; un gadget prouve que le libre arbitre n'existe pas ; la SF la plus intelligente du siècle. 🚪
-- **La Ménagerie de papier** · Ken Liu (2015, nouvelles) · *mémoire et déracinement* · La nouvelle-titre ; des origamis animés par l'amour d'une mère ; a raflé Hugo, Nebula et World Fantasy ; l'autre grand recueil contemporain. 🚪
-- **Protectorats** · Ray Nayler (2023, nouvelles) · *uchronie de la soucoupe* · Quatorze nouvelles dans un monde où une soucoupe s'est écrasée aux États-Unis en 1938, rebattant guerre mondiale et Guerre froide ; IA conscientes, corps interchangeables, espionnage mélancolique ; recueil composé pour le lectorat français ; GPI 2024.
+- **La Ménagerie de papier** · Ken Liu (2015, recueil français) · *mémoire et déracinement* · La nouvelle-titre, où des origamis sont animés par l'amour d'une mère, a raflé Hugo, Nebula et World Fantasy ; l'autre grand recueil contemporain. 🚪
+- **Protectorats** · Ray Nayler (2023, nouvelles) · *uchronies et identités* · Quatorze nouvelles, dont des récits liés à une uchronie où une soucoupe s'est écrasée aux États-Unis en 1938 ; IA conscientes, corps interchangeables, espionnage mélancolique ; recueil composé pour le lectorat français ; GPI 2024.
 
 ### Thrillers spéculatifs
 
@@ -406,7 +406,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **World War Z** · Max Brooks (2006) · *pandémie zombie* · Dix ans après la guerre contre les morts, un enquêteur de l'ONU recueille les témoignages, de la Chine au Colorado ; l'histoire orale comme genre. 🎬
 - **Métro 2033** · Dmitri Glukhovsky (trilogie, 2005-2015, 3 tomes) · *survie souterraine* · Dans le métro de Moscou, dernières poches d'humanité, le jeune Artyom traverse les stations-États pour prévenir d'une menace nouvelle ; le post-apo russe culte.
 - **Cartographie des nuages (Cloud Atlas)** · David Mitchell (2004) · *âmes en écho* · Six récits gigognes, de 1849 à l'après-chute, liés par une même âme réincarnée ; virtuose. 🎬
-- **Annihilation** · Jeff VanderMeer (trilogie du Rempart Sud, 2014, 3 tomes) · *nature altérée* · La douzième expédition entre dans la Zone X, où la biologie ne suit plus les règles ; prix Nebula, le new weird au sommet. 🎬
+- **Annihilation** · Jeff VanderMeer (cycle du Rempart Sud, 2014-2024, 4 tomes traduits, dont Absolution) · *nature altérée* · La douzième expédition entre dans la Zone X, où la biologie ne suit plus les règles ; prix Nebula, le new weird au sommet. 🎬
 - **Perdido Street Station** · China Miéville (2000, 2 vol. fr) · *ville-monstre* · À La Nouvelle-Crobuzon, un savant marginal libère par erreur des papillons qui dévorent les rêves ; baroque, politique, inclassable ; frontière SF/fantasy.
 - **La Ville et la Ville** · China Miéville (2009) · *frontière mentale* · Deux villes occupent le même espace et s'ignorent par dressage ; un meurtre force l'inspecteur Borlú à « voir » ; prix Hugo.
 - **Ready Player One** · Ernest Cline (2011) · *chasse au trésor virtuelle* · Dans l'OASIS, refuge d'un monde épuisé, la chasse aux easter eggs du fondateur vaut une fortune ; nostalgie geek des années 80. 🚪 🎬
@@ -430,7 +430,7 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Jonathan Strange & Mr Norrell** · Susanna Clarke (2004) · *magie anglaise* · Deux magiciens ressuscitent la magie pendant les guerres napoléoniennes, en mode Austen avec notes de bas de page ; prix Hugo. 🎬
 - **L'Homme qui savait la langue des serpents** · Andrus Kivirähk (2007, fr 2013) · *conte estonien crépusculaire* · GPI 2014 ; Le dernier homme à parler la langue des serpents voit son monde forestier s'effacer devant la modernité ; drôle, féroce, inclassable.
 - **L'Affaire Jane Eyre (Thursday Next)** · Jasper Fforde (2001, cycle 5+ tomes) · *SF littéraire loufoque* · Dans une Angleterre uchronique, la détective Thursday Next poursuit un criminel qui kidnappe des personnages de romans ; l'esprit de H2G2 appliqué à la littérature.
-- **La Maison au milieu de la mer céruléenne** · T.J. Klune (2020) · *fantasy réconfortante* · Un inspecteur des orphelinats magiques découvre une maisonnée d'enfants « dangereux », dont l'Antéchrist, six ans ; le feel-good assumé, dans la veine de Becky Chambers.
+- **La Maison au milieu de la mer céruléenne** · T.J. Klune (2020-2024, 2 tomes) · *fantasy réconfortante* · Un inspecteur des orphelinats magiques découvre six enfants jugés dangereux et s'attache à leur directeur ; une histoire de famille choisie et de lutte contre les préjugés.
 - **Piranesi** · Susanna Clarke (2020) · *labyrinthe habité* · Piranesi vit seul dans une Maison infinie aux marées intérieures, et tient le journal de sa propre énigme ; Women's Prize, envoûtant.
 
 ### SF francophone contemporaine
@@ -471,17 +471,17 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **Le Cycle de Syffe** · Patrick K. Dewdney (2018-, 4 tomes parus sur 7) · *destin d'un orphelin* · Syffe, enfant des rues de Corne-Brune, traverse guerres, peste et servitude dans un monde pré-médiéval d'une dureté superbe ; la grande fantasy française contemporaine, à hauteur d'homme.
 - **L'Héritage (Eragon)** · Christopher Paolini (2003-2011, 4 tomes) · *dragonnier* · Un garçon de ferme trouve un œuf de dragon et devient le dernier espoir contre l'empire ; écrit à quinze ans, dévoré par des millions. 🚪
 - **Le Pacte des Marchombres (Ellana)** · Pierre Bottero (trilogie, 2006-2008, 3 tomes) · *liberté et harmonie* · Ellana, orpheline élevée dans la voie des Marchombres, apprend que la liberté est un art exigeant ; la grande fantasy jeunesse française. 🚪
-- **Les Mensonges de Locke Lamora** · Scott Lynch (2006, cycle 3 tomes, complet) · *heist fantasy* · Dans une Venise fantasmée, une bande d'escrocs gentilshommes monte des arnaques somptueuses jusqu'à ce qu'un adversaire plus cruel s'invite ; brillant.
+- **Les Mensonges de Locke Lamora** · Scott Lynch (2006-en cours, 3 tomes parus) · *heist fantasy* · Dans une Venise fantasmée, une bande d'escrocs gentilshommes monte des arnaques somptueuses jusqu'à ce qu'un adversaire plus cruel s'invite ; brillant.
 - **La Première Loi** · Joe Abercrombie (trilogie, 2006-2008, intégrale) · *dark fantasy cynique* · Un barbare fatigué, un tortionnaire lucide et un noble vaniteux dans une guerre qui n'a rien d'héroïque ; la grande fantasy grise moderne.
 - **Le Livre des martyrs (Malazan)** · Steven Erikson (1999-2011, 10 tomes) · *fantasy monumentale* · La fresque militaire et cosmologique la plus ambitieuse du genre ; exigeante, pour une décennie de lecture.
 - **La Voie des rois (Les Archives de Roshar)** · Brandon Sanderson (2010-, 5+ tomes) · *fantasy épique moderne* · Sur un monde balayé par les hautes tempêtes, un esclave porteur de pont refuse de mourir ; la grande cathédrale de Sanderson.
 - **Le Paris des merveilles** · Pierre Pevel (trilogie, 2003-2015) · *Belle Époque féerique* · Un Paris 1900 où les fées tiennent salon et où les mages enquêtent ; la fantasy française élégante et joueuse.
-- **Les Maîtres enlumineurs** · Robert Jackson Bennett (trilogie, 2018-2023) · *magie industrielle* · Dans une cité dominée par des maisons marchandes, la magie se programme comme du code ; par l'auteur d'Une larme de poison.
+- **Les Maîtres enlumineurs** · Robert Jackson Bennett (trilogie, 2018-2022) · *magie industrielle* · Dans une cité dominée par des maisons marchandes, la magie se programme comme du code ; par l'auteur d'Une larme de poison.
 
 ### Jeunesse et young adult · portes d'entrée idéales
 
-- **Hunger Games** · Suzanne Collins (2008-2020, 4 tomes) · *jeux du cirque télévisés* · Katniss se porte volontaire pour mourir à la place de sa sœur dans l'arène télévisée du Capitole ; série complète avec la préquelle. 🚪 🎬
-- **Le Labyrinthe** · James Dashner (2009-2016, 5 tomes) · *piège mouvant* · Thomas se réveille amnésique au centre d'un labyrinthe peuplé de monstres, avec d'autres garçons ; puis une fille arrive, dernière de la liste. 🚪 🎬
+- **Hunger Games** · Suzanne Collins (2008-2025, 5 tomes dont 2 préquelles) · *jeux du cirque télévisés* · Katniss se porte volontaire pour prendre la place de sa sœur dans l'arène télévisée du Capitole ; trilogie complétée par La Ballade du serpent et de l'oiseau chanteur et Lever de soleil sur la moisson. 🚪 🎬
+- **Le Labyrinthe** · James Dashner (L'Épreuve, 2009-2016, trilogie principale et 2 préquelles ; trilogie de suite Le Rivage des survivants, 2022-2025) · *piège mouvant* · Thomas se réveille amnésique au centre d'un labyrinthe peuplé de monstres, avec d'autres garçons ; puis une fille arrive, dernière de la liste. 🚪 🎬
 - **Divergente** · Veronica Roth (trilogie, 2011-2013, 3 tomes, complet) · *castes psychologiques* · À Chicago, on choisit sa faction à seize ans ; Tris est divergente, donc dangereuse, donc traquée. 🚪 🎬
 - **La 5e Vague** · Rick Yancey (trilogie, 2013-2016, 3 tomes) · *invasion par vagues* · Quatre vagues ont presque tout tué ; Cassie survit seule et la 5e vague a un visage humain. 🚪
 - **Le Chaos en marche** · Patrick Ness (trilogie, 2008-2010, 3 tomes) · *pensées audibles* · Sur un monde où l'on entend le Bruit des pensées des hommes, Todd fuit avec une fille au silence inexplicable. 🚪
@@ -499,70 +499,89 @@ Chaque parcours a sa propre page, pour garder un lien direct sous la main :
 - **La Sélection** · Kiera Cass (2012-2016, 5 tomes) · *dystopie et bal des prétendantes* · Dans l'Illéa d'après-guerre, 35 jeunes filles tirées au sort concourent devant les caméras pour épouser le prince Maxon ; America Singer y entre à contrecœur, le cœur déjà pris. La télé-réalité royale croisée avec la dystopie de castes ; un phénomène chez les lectrices. 🚪
 - **La Passe-miroir** · Christelle Dabos (2013-2019, 4 tomes) · *arches et illusions* · Ophélie, liseuse d'objets maladroite, est fiancée de force au glacial Thorn sur l'arche du Pôle ; GPI, phénomène français. 🚪
 - **Coraline** · Neil Gaiman (2002) · *l'autre famille* · Derrière une porte condamnée, Coraline trouve des parents « améliorés » aux yeux en boutons, qui veulent la garder. Frisson parfait, porté à l'écran par Laika (2009). 🚪 🎬
+- **Cor Serpentis** · Romain Benassaya (2025) · *colonisation et vaisseau mystérieux* · Jay sort de cinq siècles d'hibernation ; ses compagnons ont disparu, l'IA semble altérée et la planète recèle une présence hostile ; Utopiales jeunesse 2026. 🚪
+- **Station Symbiose** · Noëmie Lemos (2025) · *coexistence extraterrestre* · Myrina, jeune humaine d'une station où son espèce est méprisée, enquête sur l'arrestation de sa mère avec l'aide d'un alien ; GPI jeunesse 2026. 🚪
+- **Nous** · Christelle Dabos (2024) · *instinct et conformisme* · Chacun doit mettre son Instinct au service de la société ; Goliath, protecteur, et Claire, confidente, découvrent des failles dans le système ; Utopiales jeunesse 2025. 🚪
+- **Oxcean** · Nicolas Michel (2023) · *humanité aquatique* · Des humains naissent avec des mutations adaptées à la vie maritime ; Floée participe à une compétition pour rejoindre une cité sous-marine fondée par un gourou écologiste ; Pépite Fiction ados 2023 et Utopiales jeunesse 2024.
+- **Fêlures bleues** · Jérôme Leroy (2024) · *amour et voyage temporel* · Une expérimentation ouvre des brèches temporelles qui séparent Tristan et Anna ; il tente de la retrouver dans un monde bouleversé par la catastrophe. 🚪
+- **Skyward (Vers les étoiles)** · Brandon Sanderson (2018-2023, 4 romans principaux, fr complet en 2024) · *pilote et mystères spatiaux* · Spensa rêve de piloter un chasseur pour défendre les derniers humains sur une planète assiégée ; elle découvre un vaisseau abandonné à l'IA bavarde. 🚪
+- **Absolu** · Margot Dessenne (2023-2024, trilogie complète) · *survie et dystopie* · Trois jeunes recrues sont envoyées dans une Zone interdite pour combattre une créature née de l'expérimentation humaine ; prix des Halliennales 2023 pour le premier tome.
+- **Au large des Vîles** · Lucie Pierrat-Pajot (2024-2026, diptyque) · *cités flottantes et monde virtuel* · Bunny vit sur une île-décharge et Adam dans une cité flottante de privilégiés ; un enlèvement et un piratage d'implant rapprochent leurs destins. 🚪
+- **Entrer dans le monde** · Claire Duvivier (2024) · *société close* · Xabi et vingt-cinq autres adolescents vivent dans un domaine souterrain où tout est réglé à l'avance ; une visite inattendue bouleverse leur préparation au monde extérieur ; finaliste Utopiales jeunesse 2025. 🚪
+- **Intuition Nexus** · Mélody Gornet (2024) · *jeu vidéo et inconscient* · Quatre jeunes gamers créent un programme qui matérialise les peurs de ses utilisateurs ; leur invention suscite des convoitises ; finaliste Utopiales jeunesse 2025.
+- **Une nuit infinie** · Eliot Schrefer (2021, fr 2024) · *huis clos spatial et romance* · Ambrose se réveille sans souvenir du décollage à bord d'un vaisseau avec un autre astronaute ; l'ordinateur de bord semble leur cacher quelque chose.
+- **Dissidentes** · Tosca Noury (2025-2026, diptyque complet) · *dystopie et oppression* · Après une extinction qui a rendu les naissances féminines rares, une milice asservit les femmes ; des fugitifs rejoignent la résistance ; prix des Halliennales 2025 et Babelio Jeune Adulte 2026, à partir de 15 ans.
+- **Chroniques lunaires (Cinder)** · Marissa Meyer (2012-2015, 4 romans principaux et la préquelle Levana) · *contes et cyborgs* · Cinder, mécanicienne cyborg de Nouvelle-Pékin, se retrouve mêlée aux intrigues de la reine de la Lune ; les contes de fées revisités en SF, avec romances et rébellion. 🚪
+- **Legend** · Marie Lu (2011-2013, trilogie principale) · *dystopie et rébellion* · June, jeune prodige de l'armée, traque Day, un fugitif accusé de meurtre ; leur rencontre révèle les mensonges de la République. 🚪
 
 ---
 
-## VI. 2020-2026 : Nouvelles voix et œuvres majeures · 40 œuvres
+## VI. 2008-2026 : Sélection complémentaire et œuvres majeures · 42 œuvres
 
-### 2007–2019
+### 2008–2019
 
-- **La Trame** · Mélanie Fazi (2007) · *fantasy onirique* · Un univers tissé de rêves où chaque choix modifie la réalité ; une œuvre littéraire et envoûtante.
-- **Le Chant de l'Espace** · Thomas Day (2013, 🏆 Grand Prix de l'Imaginaire) · *space opera poétique* · Un opéra spatial où les chanteurs manipulent les lois de la physique ; une œuvre unique mêlant SF dure et art lyrique.
-- **Malronce** · Jean-Christophe Chaumette (2015) · *fantasy sombre* · Dans un monde post-apocalyptique, des chevaliers maudits luttent contre une malédiction qui transforme leur royaume en cauchemar.
-- **Le Cycle des Dames** · Jean-Laurent Del Socorro (2015–en cours, 3 tomes parus) · *SF alternative steampunk* · Dans un XIXe siècle uchronique, des femmes dotées de pouvoirs magiques luttent contre une société patriarcale ; mélange de *League of Extraordinary Gentlemen* et de féminisme radical.
-- **Les Voies d'Anubis** · Timothée Rey (2016) · *fantasy historique* · Dans l'Égypte antique, des mages voyagent entre les mondes des morts et des vivants ; une réinterprétation originale de la mythologie égyptienne.
-- **Revenant Gun** · Yoon Ha Lee (2018, 🏆 Locus 2019, Machineries of Empire, t. 3) · *space opera asiatique* · Un soldat trahi doit affronter un complot galactique en manipulant les lois de la physique et de la magie ; conclut le cycle.
-- **The City of Brass** · S.A. Chakraborty (2018, 🏆 Locus 2019, The Daevabad Trilogy, t. 1) · *fantasy historique islamique* · Nahri, une voleuse du Caire, invoque par accident un djinn et se retrouve propulsée dans la cité mythique de Daevabad, déchirée par les tensions politiques. 🚪
-- **La Saga des Contrées rêvées** · Bernard Werber (2018–en cours, 3 tomes parus) · *fantasy philosophique* · Des explorateurs voyagent entre des mondes oniriques, chacun incarnant une question existentielle ; une œuvre ambitieuse et métaphysique.
-- **The Light Brigade** · Kameron Hurley (2019, 🏆 Locus 2020) · *guerre interstellaire et réalité fragmentée* · Des soldats transformés en armes vivantes découvrent que leur guerre est une illusion ; critique féroce du militarisme.
-- **The Priory of the Orange Tree** · Samantha Shannon (2019, 🏆 Locus 2020) · *fantasy épique féministe* · Une reine, une espionne et une dragonnière doivent unir leurs forces contre un dragon millénaire ; *Game of Thrones* avec des femmes aux commandes. 🚪
-- **The Starless Sea** · Erin Morgenstern (2019, 🏆 Locus 2020) · *fantasy onirique* · Zachary Ezar découvre une porte vers un monde souterrain de livres, d'idées et de destins entrelacés ; suite spirituelle de *The Night Circus*.
-- **The Ten Thousand Doors of January** · Alix E. Harrow (2019) · *fantasy portails* · January Scaller découvre des portes vers d'autres mondes et la vérité sur son passé ; une ode aux voyageurs et aux rêveurs.
+- **Autre-Monde (L'Alliance des Trois)** · Maxime Chattam (cycle, 2008-2016, 7 tomes) · *survie et nature sauvage* · Après une tempête qui a bouleversé la Terre, Matt et Tobias cherchent les autres survivants ; les enfants doivent réinventer leur société dans un monde rendu méconnaissable. 🚪
+- **Les Machineries de l'Empire (Le Gambit du renard)** · Yoon Ha Lee (trilogie, 2016-2018, 2 tomes traduits) · *mathématiques et guerre galactique* · Pour combattre une hérésie qui menace l'Hexarcat, l'officière Kel Cheris doit partager son esprit avec celui d'un stratège défunt, génial et dangereux ; Locus 2017 du premier roman.
+- **Daevabad (La Cité de laiton)** · S.A. Chakraborty (trilogie, 2017-2020) · *fantasy historique et djinns* · Nahri, une voleuse du Caire, invoque un djinn et gagne la cité légendaire de Daevabad, où rivalités dynastiques et antagonismes entre peuples menacent sa vie. 🚪
+- **Le Prieuré de l'oranger** · Samantha Shannon (2019 ; préquelle Un jour de nuit tombée, 2023) · *fantasy épique et dragons* · Une reine sans héritière, une mage secrète et une apprentie dragonnière voient leurs destins converger tandis qu'un dragon destructeur menace de se réveiller.
+- **La Mer sans étoiles** · Erin Morgenstern (2019) · *fantasy onirique* · Zachary Ezra Rawlins découvre dans un livre un épisode de sa propre enfance ; l'enquête le mène vers un monde souterrain de récits, de passages secrets et de destins entrelacés.
+- **Les Dix Mille Portes de January** · Alix E. Harrow (2019, fr 2021) · *fantasy de portails* · January découvre un livre qui révèle l'existence de portes vers d'autres mondes et l'histoire de sa propre famille ; une aventure sur la liberté et le pouvoir des récits.
+- **Le Livre des passages** · Alex Landragin (2019, fr 2025) · *âmes migrantes* · GPI 2026 du roman étranger ; trois récits enchâssés, de Baudelaire à la Seconde Guerre mondiale, liés par des âmes qui changent de corps ; le livre propose deux ordres de lecture.
 
 ### 2020
 
-- **The House in the Cerulean Sea** · TJ Klune (2020, 🏆 Hugo 2023, Locus 2023) · *fantasy feel-good* · Un employé d'un orphelinat pour enfants magiques découvre l'amour et une famille improbable ; un roman chaleureux et inclusif. 🚪
-- **The Once and Future Witches** · Alix E. Harrow (2020) · *sororité et révolution* · Trois sœurs séparent par la magie le matriarcat dans une Amérique du XIXe siècle misogyne ; hymne féministe et conte de fées sombre.
-- **The Invisible Life of Addie LaRue** · V.E. Schwab (2020) · *fantasy historique* · Addie LaRue, condamnée à l'immortalité, est oubliée par tous ceux qu'elle rencontre ; une méditation sur l'amour, l'art et le temps.
+- **Scholomance (Éducation meurtrière)** · Naomi Novik (trilogie, 2020-2022, complète en français) · *magie et survie* · El, une apprentie sorcière aux pouvoirs redoutables, tente de survivre à une école infestée de monstres sans céder à la magie noire ; alliances et inégalités en déterminent autant l'issue que les sorts.
+- **Le Temps des sorcières** · Alix E. Harrow (2020, fr 2022) · *sororité et émancipation* · En 1893, trois sœurs retrouvent les savoirs magiques oubliés et rallient les suffragistes de New Salem ; leur lutte pour les droits des femmes devient une lutte pour la magie elle-même.
+- **La Vie invisible d'Addie LaRue** · V.E. Schwab (2020, fr 2021) · *fantasy historique* · Addie LaRue obtient l'immortalité au prix d'être oubliée de tous ceux qu'elle rencontre, jusqu'au jour où un jeune libraire se souvient d'elle.
 
 ### 2021
 
-- **Babel, or The Necessity of Violence** · R.F. Kuang (2022, 🏆 Nebula 2023) · *fantasy historique* · À Oxford, dans un XIXe siècle où la magie du langage est réelle, un étudiant chinois se rebelle contre le colonialisme britannique.
-- **A Master of Djinn** · P. Djèlí Clark (2022, 🏆 Nebula 2022, Dead Djinn Universe, t. 1) · *fantasy steampunk* · Dans un Caire alternatif des années 1910, une enquêtrice et un djinn affrontent un mystérieux meurtrier ; premier volet de la trilogie.
+- **Maître des djinns** · P. Djèlí Clark (2021, fr 2022) · *fantasy steampunk* · Dans le Caire alternatif de 1912, l'enquêtrice Fatma el-Sha'arawi poursuit le responsable du massacre d'une confrérie secrète, qui prétend être le mystique ayant ouvert l'Égypte aux djinns ; Nebula du roman et Locus 2022 du premier roman.
+- **La Migration annuelle des nuages / Ce qui se dit par la montagne** · Premee Mohamed (2021-2024, fr 2025, deux novellas) · *reconstruction post-apocalyptique* · Dans les ruines du Canada, Reid hésite entre sa communauté et une université abritée sous un dôme ; un parasite semi-conscient l'accompagne ; prix Julia Verlanger 2025 et GPI 2026 des novellas étrangères.
 
 ### 2022
 
-- **The Kaiju Preservation Society** · John Scalzi (2022, 🏆 Hugo 2024, Locus 2024) · *kaijus et écologie* · Dans un monde où les monstres géants sont protégés, un homme découvre que leur survie menace l'humanité. 🚪
+- **L'Homme superflu** · Mary Robinette Kowal (2022, fr 2024) · *énigme policière spatiale* · Tesla Crane, riche inventrice en voyage de noces entre la Lune et Mars, doit innocenter son mari accusé de meurtre ; un huis clos à bord d'un paquebot spatial, finaliste Hugo 2023.
+- **Babel** · R.F. Kuang (2022, fr 2023) · *fantasy historique et colonialisme* · À Oxford, Robin Swift étudie une magie fondée sur les écarts entre les langues ; en découvrant son rôle dans l'expansion de l'Empire britannique, il doit choisir entre sa carrière et la révolte ; prix Nebula du roman (décerné en 2023).
+- **La Société protectrice des kaijus** · John Scalzi (2022, fr 2023) · *kaijus et écologie* · Jamie rejoint une organisation qui protège les immenses créatures d'une Terre parallèle ; des intérêts humains menacent bientôt leur fragile écosystème ; Locus SF 2023. 🚪
+- **La Montagne dans la mer** · Ray Nayler (2022, fr 2024) · *intelligence animale* · Au large du Vietnam, une biologiste et un androïde tentent de déchiffrer le langage d'une communauté de poulpes ; le premier contact à deux pas de chez nous ; Locus 2023 du premier roman.
+- **Poisson poison** · Ned Beauman (2022, fr 2025) · *marché de l'extinction* · Une biologiste et un cadre d'une compagnie minière cherchent un poisson que l'on croit disparu, dans une Europe où l'extinction se monnaye ; satire écologique, prix Arthur C. Clarke 2023.
 
 ### 2023
 
-- **The Golden Enclaves** · Naomi Novik (2023, 🏆 Locus 2023, Schomance, t. 3) · *magie systémique* · Conclusion de la trilogie : El et ses alliés doivent sauver leur école de magie d'une menace existentielle.
-- **The Will of the Many** · James Islington (2023, The Age of Bronze, t. 1) · *fantasy philosophique* · Dans une école de magie où les élèves apprennent à manipuler la réalité, un jeune homme découvre des vérités troublantes sur le pouvoir et la morale.
-- **The Adventures of Amina al-Sirafi** · Shannon Chakraborty (2023, The Daevabad Trilogy, suite) · *fantasy aventure* · Une capitaine pirate à la retraite est rappelée pour une dernière quête ; une aventure pleine de magie, de trahisons et de rédemption.
-- **La gloire à tout prix** · Emily Tesh (2023, fr 2024) · *endoctrinement et vengeance* · prix Hugo 2024 ; Kyr a grandi sur la station Gaea, entraînée pour venger la Terre détruite ; sa loyauté fanatique va se fissurer face à la vérité ; space opera coup de poing.
+- **Hiérarchie (The Will of the Many)** · James Islington (2023-en cours, 2 tomes traduits, fr depuis 2025) · *fantasy politique* · Vis dissimule son passé au sein d'une république dont les dominants tirent leurs pouvoirs de la Volonté, l'énergie mentale prélevée sur les castes inférieures ; infiltré dans une académie d'élite, il cherche à percer les secrets du système.
+- **Les Aventures d'Amina al-Sirafi** · S.A. Chakraborty (2023, fr 2025) · *piraterie et fantasy historique* · Une capitaine autrefois redoutée reprend la mer pour secourir une jeune disparue ; sur les routes de l'océan Indien, magie et menaces surnaturelles compliquent le retour à sa vie de pirate.
+- **La Gloire à tout prix** · Emily Tesh (2023, fr 2024) · *endoctrinement et vengeance* · prix Hugo 2024 ; Kyr a grandi sur la station Gaïa, entraînée pour venger la Terre détruite ; sa loyauté fanatique va se fissurer face à la vérité ; space opera coup de poing.
+- **Ascension** · Martin MacInnes (2023, fr 2024) · *origines du vivant* · Une microbiologiste explore une fosse atlantique dont les anomalies la conduisent jusqu'à l'exploration spatiale ; SF contemplative, prix Arthur C. Clarke 2024.
+- **Rossignol** · Audrey Pleynet (2023, novella) · *hybridation et coexistence* · Une station minière accueille des espèces venues de toute la galaxie, dont les descendants se définissent par leur patrimoine génétique mêlé ; cet équilibre est menacé ; prix Utopiales 2023.
 
 ### 2024
 
 - **Une larme de poison (À l'ombre du léviathan, t. 1)** · Robert Jackson Bennett (2024, fr 2026) · *enquête et léviathans* · prix Hugo 2025 ; Dans un empire dont les murailles retiennent des léviathans marins, l'enquêtrice excentrique Ana Dolabra et son assistant à la mémoire modifiée élucident un meurtre botanique ; Sherlock Holmes en fantasy biopunk.
-- **L'Ost céleste** · Olivier Paquet (2024) · *science-fantasy politique* · GPI 2025 du roman francophone ; La jeune reine Indira IV, contestée par sa cousine, détient un anneau capable d'appeler une force céleste ; la SF ne se dévoile qu'à la fin ; par l'auteur des Machines fantômes.
-- **The Saint of Steel** · T. Kingfisher (2024, 🏆 Locus 2024) · *fantasy paladines* · Une quête hilarante et subversive dans un monde où les saints sont aussi corrompus que les démons qu'ils combattent.
-- **The Spare Man** · Mary Robinette Kowal (2024, 🏆 Nebula 2024) · *SF féministe* · Dans un monde où les femmes sont rares, une riche héritière et son clone masculin sont confrontés à un meurtre à bord de leur vaisseau de luxe.
+- **L'Ost céleste** · Olivier Paquet (2024) · *science-fantasy politique* · GPI 2025 du roman francophone ; la jeune reine Indira IV, contestée par sa cousine, détient un anneau capable d'appeler une force céleste ; ses pouvoirs l'entraînent dans une lutte politique ; par l'auteur des Machines fantômes.
+- **Les Champs de la Lune** · Catherine Dufour (2024) · *colonisation lunaire au quotidien* · Une fermière sous un dôme lunaire tente de maintenir son exploitation face aux avaries et aux maladies ; sa vie change lorsqu'on lui confie une enfant ; prix Rosny aîné 2025.
+- **Code Ardant** · Marge Nantel (2024) · *périple post-apocalyptique* · Dans une Europe en ruine, un convoyeur accompagne un jeune homme aux dons étranges à la recherche du mystérieux Prieur ; prix Utopiales 2024.
+- **Mademoiselle Robot** · Sierra Greer (2024, fr 2025) · *intelligence émotionnelle et consentement* · Annie, une compagne robot conçue pour satisfaire son propriétaire, apprend à penser par elle-même et à contester ses exigences ; prix Arthur C. Clarke 2025.
+- **Défense d'extinction** · Ray Nayler (2024, fr 2025, novella) · *mémoire animale* · Des mammouths ressuscités par clonage dépérissent faute d'avoir appris à vivre en troupeau ; une éthologue décédée pourrait leur transmettre ce savoir ; Hugo 2025 de la novella.
+- **La Guerre des captifs (La Clémence des dieux)** · James S.A. Corey (2024-en cours, 2 romans traduits, fr depuis 2025) · *humanité captive* · Sur la planète Anjiin, une invasion extraterrestre réduit une population humaine en captivité ; le scientifique Dafyd doit comprendre ses ravisseurs pour sauver les siens ; par les auteurs de The Expanse, finaliste Locus SF 2025 pour le premier tome.
+- **Alien Clay** · Adrian Tchaikovsky (2024, fr 2026) · *exobiologie et dissidence* · Déporté sur une planète pénitentiaire, un biologiste dissident découvre un écosystème dont les règles contredisent la science officielle ; mention spéciale Philip K. Dick 2025.
+- **Les Essaims** · Chloé Chevalier (2024, novella) · *essaimage du vivant* · Tenyka pilote un vaisseau chargé de répandre la vie dans la galaxie ; elle rencontre un système où les humains et les animaux se partagent les mondes à tour de rôle ; GPI 2025 de la novella francophone.
 
 ### 2025
 
 - **La Dernière Tentation de Judas** · Philippe Battaglia (2025) · *fantastique biblique* · Immortel depuis deux mille ans, Judas recherche les trente deniers de sa trahison pour retrouver Jésus, son ancien amant ; une réécriture irrévérencieuse des Évangiles, prix Utopiales et Gargantua 2025.
-- **Death of the Author** · Nnedi Okorafor (2025, 🏆 Nebula 2026, Locus 2026) · *SF africaine et métanarratif* · Une écrivaine nigériane découvre que son roman peut changer la réalité ; une réflexion sur le pouvoir des histoires.
-- **The Everlasting** · Alix E. Harrow (2025, 🏆 Locus 2026) · *fantasy littéraire et immortalité* · Quatre destins entrelacés sur mille ans, de l'Empire romain à un futur post-apocalyptique, liés par un mystérieux manuscrit.
+- **La Mort de l'auteur** · Nnedi Okorafor (2025, fr 2025) · *afrofuturisme et métarécit* · Zelu, écrivaine américano-nigériane handicapée, connaît enfin le succès en imaginant une civilisation de robots après la disparition des humains ; réalité et fiction se répondent jusqu'à brouiller leurs frontières ; Locus SF 2026.
+- **Les Mille Morts d'Una l'Éternelle** · Alix E. Harrow (2025, fr 2026) · *légende et voyage temporel* · L'universitaire Owen Mallory découvre une chronique de la chevalière Una, figure fondatrice de son pays ; projeté mille ans dans le passé, à l'époque d'Una, il doit écrire son histoire et affronter la répétition de son destin ; Hugo et Locus fantasy 2026.
 - **Aatea** · Anouck Faure (2025) · *odyssée océanienne* · GPI 2026 du roman francophone ; Navigateur paria né sans le filament qui lie son peuple aux îles vivantes, Aatea fuit sur les océans suspendus de la Nuée, sur les traces de sa grand-mère exploratrice.
-- **Le Livre des passages** · Alex Landragin (fr 2025) · *âmes migrantes* · GPI 2026 du roman étranger ; Trois récits enchâssés, de Baudelaire à la Seconde Guerre mondiale, liés par des âmes qui changent de corps ; à lire dans l'ordre.
-- **Bloody Child** · Stephen Graham Jones (2025, 🏆 Nebula 2026 Horreur) · *SF horrifique Native American* · Une exploration dérangeante de la violence et de la mémoire dans une communauté amérindienne.
-- **The Buffalo Hunter Hunter** · Stephen Graham Jones (2025, 🏆 Locus 2026 Horreur) · *SF Native American* · Une quête troublante où la frontière entre réalité et mythe s'estompe.
-- **When We Were Real** · Daryl Gregory (2025, Finaliste Nebula 2026) · *réalité virtuelle et identité* · Dans un monde où la réalité est malléable, une femme découvre que sa mémoire a été manipulée ; une réflexion sur ce qui nous définit.
-- **Katabasis** · R.F. Kuang (2025, Finaliste Nebula 2026) · *fantasy historique* · Une réécriture mythologique audacieuse qui explore les thèmes de la colonne et de la rédemption.
-- **The Incandescent** · Emily Tesh (2025, Finaliste Nebula 2026) · *SF biologiste* · Une exploration de l'évolution humaine à travers plusieurs générations dans un futur post-humain.
-- **Sour Cherry** · Natalia Theodoridou (2025, Finaliste Nebula 2026) · *SF expérimentale* · Un récit non linéaire qui explore les thèmes de l'identité et de la perception.
-- **Wearing the Lion** · John Wiswell (2025, Finaliste Nebula 2026) · *fantasy LGBTQ+* · Une histoire de métamorphose et d'acceptation de soi dans un monde où les apparences sont trompeuses.
-- **Intergalactic Rejects** · Storm Humbert (dir., 2025, 🏆 Aurora Award 2025, anthologie) · *SF disruptive* · Une collection de nouvelles innovantes par des talents émergents de la SF.
-- **Nouvelles de l'anti-monde** · Divers (2020–2025, anthologie) · *SF française engagée* · Des récits courts qui explorent des futurs radicaux et des questions sociales pressantes.
+- **Katabasis** · R.F. Kuang (2025, fr 2026) · *fantasy universitaire et descente aux enfers* · Alice Law et Peter Murdoch, doctorants rivaux en magie à Cambridge, descendent en enfer pour ramener leur directeur de thèse mort ; finaliste du Nebula décerné en 2026.
+- **Sintonia** · Audrey Pleynet (2025) · *nanotechnologies et guildes* · En 2354, une Venise aérienne est gouvernée par des guildes qui détiennent chacune un savoir technologique ; une famille d'assassins aux pouvoirs mentaux est décimée ; prix Rosny aîné 2026.
+- **Les Dieux lents** · Claire North (2025, fr 2026) · *identité et temps cosmique* · Un pilote revient d'entre les morts changé par l'espace interstellaire ; ses vies successives le confrontent à un empire et à la menace d'une supernova ; prix Utopiales et Lucioles de l'imaginaire 2026.
+- **La division antimémétique n'existe pas** · qntm (2020, édition remaniée 2025, fr 2026) · *mémoire et information* · Une organisation affronte des entités qui effacent jusqu'au souvenir de leur existence ; comment mener une guerre que l'on oublie sans cesse ? Finaliste Arthur C. Clarke 2026.
+- **Quand les loups reviendront** · E.J. Swift (2025, fr 2026) · *réensauvagement* · En 2070, une militante et une documentariste retracent leurs vies et cinquante ans de crise climatique en Grande-Bretagne ; prix BSFA du roman 2025 et Arthur C. Clarke 2026.
+- **Un rêve dans un rêve** · Ken Liu (2025, fr 2026, t. 1 d'une trilogie prévue) · *cyberpunk et surveillance* · Julia Z, une hackeuse qui vit cachée, enquête sur l'enlèvement d'une artiste qui mêle les rêves du public dans des univers virtuels ; un techno-thriller sur l'IA et la surveillance.
+
+### 2026
+
+- **Au-delà du ciel** · Chloé Chevalier (2026) · *premier contact et progrès* · Deux spationautes dont les convictions ont divergé se retrouvent autour d'une matière pourpre rapportée d'une autre planète ; une exploration spatiale qui interroge ses propres raisons d'être.
 
 ---
